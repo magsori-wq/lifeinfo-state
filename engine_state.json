@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 05:42:42",
+ "at": "2026-11-29 05:45:44",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,20 +11,19 @@
     "code": "C4-12",
     "title": "맹장수술 환자부담 122만→87만 원 — 2027 포괄",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-11-29",
@@ -516,7 +515,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 3,
+   "last_min": 6,
    "cur": "✍️ C2-33 초안 — 국가건강검진 흉부 엑스레이, 2027",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -525,7 +524,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1776,
+   "last_min": 1779,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -563,7 +562,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 3,
+   "last_min": 6,
    "cur": "✍️ C2-33 초안 — 국가건강검진 흉부 엑스레이, 2027",
    "lvl": "ok"
   },
@@ -571,7 +570,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 2,
-   "last_min": 212,
+   "last_min": 215,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -579,7 +578,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1776,
+   "last_min": 1779,
    "cur": "",
    "lvl": "ok"
   },
@@ -587,7 +586,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 8,
+   "last_min": 11,
    "cur": "[이부장 접수 05:33] 05:15 이대리 승인 회수 4건(",
    "lvl": "ok"
   },
@@ -870,6 +869,13 @@
   "insta": {
    "done": [
     {
+     "code": "C4-12",
+     "title": "맹장수술 환자부담 122만→87만 원 — 2027 포괄",
+     "url": "https://www.instagram.com/p/DgTJGyUE6L3/",
+     "at": "2026-11-29",
+     "who": ""
+    },
+    {
      "code": "A2-38",
      "title": "긴급복지 우선드림 30만 원 2027 — 시군구 결정 ",
      "url": "https://www.instagram.com/magsori8975/p/DgRSfqREZe0/",
@@ -975,12 +981,7 @@
      "who": ""
     }
    ],
-   "wait": [
-    {
-     "code": "C4-12",
-     "title": "맹장수술 환자부담 122만→87만 원 — 2027 포괄"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -1141,6 +1142,13 @@
    "at": "2026-11-29 05:38:41",
    "src": "now_log 게시 URL",
    "who": "lee"
+  },
+  {
+   "code": "C4-12",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": ""
   },
   {
    "code": "C4-12",
@@ -1322,8 +1330,8 @@
   "stale": 0,
   "bad": 0,
   "na": 0,
-  "at": "2026-11-29 05:38:47",
-  "age_min": 3
+  "at": "2026-11-29 05:45:26",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
