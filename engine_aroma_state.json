@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 06:30:53",
+ "at": "2026-11-29 06:33:19",
  "errors": [],
  "rows": [],
  "old_inflight": [],
@@ -25,23 +25,7 @@
    "last_file_at": "2026-11-29 06:24",
    "stage": "published",
    "label": "게시됨",
-   "detail": "2026-11-29T06:2x"
-  },
-  {
-   "code": "AM-DG-023",
-   "approvals": [
-    {
-     "id": "aroma-am-dg-023-1129",
-     "state": "done",
-     "kind": "1129",
-     "at": "2026-11-29"
-    }
-   ],
-   "title": "몬스터헌터 와일즈 스위치2 가격 45,800원, 12/3까지 할인가 34,350원",
-   "last_file_at": "2026-11-29 06:01",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-11-29T06:1x"
+   "detail": "2026-11-29T06:25:54"
   },
   {
    "code": "AM-SP-028",
@@ -57,7 +41,23 @@
    "last_file_at": "2026-11-29 05:41",
    "stage": "published",
    "label": "게시됨",
-   "detail": "2026-11-29T06:1x"
+   "detail": "2026-11-29T06:13:18"
+  },
+  {
+   "code": "AM-DG-023",
+   "approvals": [
+    {
+     "id": "aroma-am-dg-023-1129",
+     "state": "done",
+     "kind": "1129",
+     "at": "2026-11-29"
+    }
+   ],
+   "title": "몬스터헌터 와일즈 스위치2 가격 45,800원, 12/3까지 할인가 34,350원",
+   "last_file_at": "2026-11-29 06:01",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-11-29T06:09:25"
   },
   {
    "code": "AM-BO-017",
@@ -73,7 +73,7 @@
    "last_file_at": "2026-11-29 05:42",
    "stage": "published",
    "label": "게시됨",
-   "detail": "2026-11-29T06:0x"
+   "detail": "2026-11-29T05:46:13"
   },
   {
    "code": "AM-DG-022",
@@ -235,7 +235,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-11-29 06:30:42",
+   "last_at": "2026-11-29 06:33:12",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -307,10 +307,10 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "대기",
+  "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 56,
-  "cur": "[이부장 접수 05:33] 05:15 이대리 승인 회수 4건(",
+  "last_min": 1,
+  "cur": "📝 CLAUDE.md 방향 절에 「제휴 링크마다 상품 이미지+",
   "lvl": "ok"
  },
  "open_requests": [],
@@ -364,14 +364,14 @@
      "url": "https://blog.naver.com/aroma-mag/224496546796"
     },
     {
-     "code": "AM-DG-023",
-     "title": "몬스터헌터 와일즈 스위치2 가격 45,800원, 12/3까지 할인가 34,350원",
-     "url": "https://blog.naver.com/aroma-mag/224496541711"
-    },
-    {
      "code": "AM-SP-028",
      "title": "프로배구 순위 남녀 1·2위 승점 동률 — 11/29 삼성화재 vs 현대캐피탈",
      "url": "https://blog.naver.com/aroma-mag/224496542829"
+    },
+    {
+     "code": "AM-DG-023",
+     "title": "몬스터헌터 와일즈 스위치2 가격 45,800원, 12/3까지 할인가 34,350원",
+     "url": "https://blog.naver.com/aroma-mag/224496541711"
     },
     {
      "code": "AM-BO-017",
@@ -854,16 +854,16 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 0,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 56,
-   "cur": "[이부장 접수 05:33] 05:15 이대리 승인 회수 4건(",
+   "last_min": 1,
+   "cur": "📝 CLAUDE.md 방향 절에 「제휴 링크마다 상품 이미지+",
    "lvl": "ok"
   },
   {
@@ -875,10 +875,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 56,
-   "cur": "[이부장 접수 05:33] 05:15 이대리 승인 회수 4건(",
+   "last_min": 1,
+   "cur": "📝 CLAUDE.md 방향 절에 「제휴 링크마다 상품 이미지+",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -937,6 +937,12 @@
  "edits": [],
  "today_events": [
   {
+   "code": "AM-DG-023",
+   "stage": "proc",
+   "at": "2026-11-29 05:41:16",
+   "src": "파일 수정 시각"
+  },
+  {
    "code": "AM-BO-017",
    "stage": "proc",
    "at": "2026-11-29 05:41:09",
@@ -946,12 +952,6 @@
    "code": "AM-SP-028",
    "stage": "proc",
    "at": "2026-11-29 05:16:56",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-DG-023",
-   "stage": "proc",
-   "at": "2026-11-29 05:41:16",
    "src": "파일 수정 시각"
   },
   {
@@ -991,13 +991,13 @@
    "src": "db.json published(날짜만)"
   },
   {
-   "code": "AM-DG-023",
+   "code": "AM-SP-028",
    "stage": "naver",
    "at": "",
    "src": "db.json published(날짜만)"
   },
   {
-   "code": "AM-SP-028",
+   "code": "AM-DG-023",
    "stage": "naver",
    "at": "",
    "src": "db.json published(날짜만)"
@@ -1042,7 +1042,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-11-29 06:30:42",
+     "chip": "2026-11-29 06:33:12",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1179,14 +1179,14 @@
      "sub": "2027 골든디스크 후보 음원·음반 둘 다 4팀, 집계 11/30 마감"
     },
     {
-     "head": "AM-DG-023",
-     "chip": "2026-11-29",
-     "sub": "몬스터헌터 와일즈 스위치2 가격 45,800원, 12/3까지 할인가 34,350원"
-    },
-    {
      "head": "AM-SP-028",
      "chip": "2026-11-29",
      "sub": "프로배구 순위 남녀 1·2위 승점 동률 — 11/29 삼성화재 vs 현대캐피탈"
+    },
+    {
+     "head": "AM-DG-023",
+     "chip": "2026-11-29",
+     "sub": "몬스터헌터 와일즈 스위치2 가격 45,800원, 12/3까지 할인가 34,350원"
     },
     {
      "head": "AM-BO-017",
