@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 06:19:42",
+ "at": "2026-11-29 06:21:41",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,7 +7,7 @@
    {
     "code": "C2-33",
     "title": "흉부 엑스레이 건강검진 2027년부터 50세 이상 — ",
-    "min": 11,
+    "min": 13,
     "lvl": "ok"
    }
   ],
@@ -512,7 +512,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 15,
+   "last_min": 17,
    "cur": "",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -521,7 +521,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1813,
+   "last_min": 1815,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -560,7 +560,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 15,
+   "last_min": 17,
    "cur": "",
    "lvl": "ok"
   },
@@ -568,7 +568,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 2,
-   "last_min": 249,
+   "last_min": 251,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -576,7 +576,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1813,
+   "last_min": 1815,
    "cur": "",
    "lvl": "ok"
   },
@@ -584,7 +584,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 45,
+   "last_min": 47,
    "cur": "[이부장 접수 05:33] 05:15 이대리 승인 회수 4건(",
    "lvl": "ok"
   },
@@ -1350,7 +1350,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-11-29 06:19:03",
-  "age_min": 0
+  "age_min": 2
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1451,7 +1451,7 @@
  "fired": [
   {
    "day": "2026-11-29",
-   "total": 79,
+   "total": 80,
    "kinds": [
     [
      "REPORT_UNACKED",
@@ -1475,7 +1475,7 @@
     ],
     [
      "TOWER_OWED",
-     4
+     5
     ],
     [
      "CONFIRM_BACKLOG",
