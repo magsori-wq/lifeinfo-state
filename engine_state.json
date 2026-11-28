@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 02:28:58",
+ "at": "2026-11-29 02:31:17",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,7 +7,7 @@
    {
     "code": "C4-12",
     "title": "맹장수술 환자부담 122만→87만 원 — 2027 포괄",
-    "min": 104,
+    "min": 107,
     "lvl": "amber"
    }
   ],
@@ -391,7 +391,7 @@
   {
    "p": 1,
    "what": "사장님 결재 대기 C4-12 맹장수술 환자부담 122만→87만 원 — 2027 포괄",
-   "min": 104,
+   "min": 107,
    "owner": "사장님"
   },
   {
@@ -554,7 +554,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 86,
+   "last_min": 88,
    "cur": "",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -563,7 +563,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1582,
+   "last_min": 1585,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -601,7 +601,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 86,
+   "last_min": 88,
    "cur": "",
    "lvl": "ok"
   },
@@ -609,7 +609,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 18,
+   "last_min": 20,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -617,7 +617,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1582,
+   "last_min": 1585,
    "cur": "",
    "lvl": "ok"
   },
@@ -625,7 +625,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 80,
+   "last_min": 83,
    "cur": "[이부장 접수 01:08] 이대리 결재 4건 상정 접수 — 사",
    "lvl": "ok"
   },
@@ -1362,12 +1362,12 @@
  "exec_error": "",
  "reflect": {
   "state": "bad",
-  "ok": 5,
-  "stale": 1,
+  "ok": 6,
+  "stale": 0,
   "bad": 1,
   "na": 0,
-  "at": "2026-11-29 02:20:40",
-  "age_min": 8
+  "at": "2026-11-29 02:30:18",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1467,19 +1467,19 @@
  "fired": [
   {
    "day": "2026-11-29",
-   "total": 41,
+   "total": 42,
    "kinds": [
     [
      "REPORT_UNACKED",
      8
     ],
     [
-     "NEW_BOSS_ITEM",
+     "CHKMON_REPORT",
      7
     ],
     [
-     "CHKMON_REPORT",
-     6
+     "NEW_BOSS_ITEM",
+     7
     ],
     [
      "ASIDE_ALERT",
