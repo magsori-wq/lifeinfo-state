@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 19:23:21",
+ "at": "2026-11-29 19:25:43",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -615,7 +615,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 166,
+   "last_min": 168,
    "cur": "",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -666,15 +666,15 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 166,
+   "last_min": 168,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "3.세션",
-   "state": "대기(상시 업무만)",
+   "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 190,
+   "last_min": 0,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -690,7 +690,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 14,
+   "last_min": 17,
    "cur": "[이부장 접수 19:08] 이대리 SP-007 37R 결과 박",
    "lvl": "ok"
   },
@@ -1796,7 +1796,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-11-29 19:16:05",
-  "age_min": 7
+  "age_min": 9
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1898,7 +1898,7 @@
  "fired": [
   {
    "day": "2026-11-29",
-   "total": 257,
+   "total": 261,
    "kinds": [
     [
      "REPORT_UNACKED",
@@ -1914,7 +1914,7 @@
     ],
     [
      "ASIDE_ALERT",
-     23
+     25
     ],
     [
      "BOSS_APPROVAL",
