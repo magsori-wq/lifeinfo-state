@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 13:40:30",
+ "at": "2026-11-29 13:42:30",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -400,8 +400,8 @@
   "lvl": "ok"
  },
  "index": {
-  "requested": 169,
-  "todo": 85,
+  "requested": 170,
+  "todo": 84,
   "indexed": 0
  },
  "limit": {
@@ -579,7 +579,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12,
+   "last_min": 0,
    "cur": "",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -588,7 +588,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2254,
+   "last_min": 2256,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -628,7 +628,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12,
+   "last_min": 0,
    "cur": "",
    "lvl": "ok"
   },
@@ -636,7 +636,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 15,
+   "last_min": 17,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -644,7 +644,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2254,
+   "last_min": 2256,
    "cur": "",
    "lvl": "ok"
   },
@@ -652,7 +652,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 6,
+   "last_min": 8,
    "cur": "결재 상정 aroma-disc-fix-1129: 대가성 지정 ",
    "lvl": "ok"
   },
@@ -1114,18 +1114,18 @@
   "threads": {
    "done": [
     {
-     "code": "C4-12",
-     "title": "맹장수술 환자부담 122만→87만 원 — 2027 포괄",
-     "url": "https://www.threads.com/@magsori8975/post/DgTJdYFkl1C",
-     "at": "2026-11-29",
-     "who": ""
-    },
-    {
      "code": "C2-33",
      "title": "흉부 엑스레이 건강검진 2027년부터 50세 이상 — ",
      "url": "https://www.threads.com/@magsori8975/post/DgT-iyfAdUU",
      "at": "2026-11-29",
      "who": "lee"
+    },
+    {
+     "code": "C4-12",
+     "title": "맹장수술 환자부담 122만→87만 원 — 2027 포괄",
+     "url": "https://www.threads.com/@magsori8975/post/DgTJdYFkl1C",
+     "at": "2026-11-29",
+     "who": ""
     },
     {
      "code": "A2-38",
@@ -1370,8 +1370,8 @@
   {
    "code": "C2-33",
    "stage": "threads",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
+   "at": "2026-11-29 13:42:05",
+   "src": "now_log 게시 URL",
    "who": "lee"
   },
   {
@@ -1603,8 +1603,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-11-29 13:33:18",
-  "age_min": 7
+  "at": "2026-11-29 13:41:16",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
