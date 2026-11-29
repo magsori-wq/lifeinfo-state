@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 13:45:09",
+ "at": "2026-11-29 13:47:29",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,24 +11,24 @@
     "code": "A2-41",
     "title": "교육급여 2027 금액 — 고등학생 94만5천 원, 3",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "",
-    "last_at": "",
+    "last_at": "2026-11-29",
     "lvl": "amber"
    }
   ],
@@ -579,7 +579,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -588,7 +588,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2259,
+   "last_min": 2261,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -628,7 +628,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "",
    "lvl": "ok"
   },
@@ -636,7 +636,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 19,
+   "last_min": 22,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -644,7 +644,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2259,
+   "last_min": 2261,
    "cur": "",
    "lvl": "ok"
   },
@@ -652,8 +652,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 11,
-   "cur": "결재 상정 aroma-disc-fix-1129: 대가성 지정 ",
+   "last_min": 0,
+   "cur": "[이부장 접수 13:46] 이대리 자가점검 13:30(오늘 4",
    "lvl": "ok"
   },
   {
@@ -870,6 +870,13 @@
      "who": "lee"
     },
     {
+     "code": "A2-41",
+     "title": "교육급여 2027 금액 — 고등학생 94만5천 원, 3",
+     "url": "https://blog.naver.com/magsori8975/224496871504",
+     "at": "2026-11-29",
+     "who": "lee"
+    },
+    {
      "code": "A2-38",
      "title": "긴급복지 우선드림 30만 원 2027 — 시군구 결정 ",
      "url": "https://blog.naver.com/magsori8975/224495750923",
@@ -975,12 +982,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "A2-41",
-     "title": "교육급여 2027 금액 — 고등학생 94만5천 원, 3"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1375,6 +1377,13 @@
    "who": "lee"
   },
   {
+   "code": "A2-41",
+   "stage": "naver",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
    "code": "C2-33",
    "stage": "blog",
    "at": "",
@@ -1603,8 +1612,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-11-29 13:43:48",
-  "age_min": 1
+  "at": "2026-11-29 13:46:57",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1705,14 +1714,14 @@
  "fired": [
   {
    "day": "2026-11-29",
-   "total": 147,
+   "total": 148,
    "kinds": [
     [
-     "CHKMON_REPORT",
-     23
+     "REPORT_UNACKED",
+     24
     ],
     [
-     "REPORT_UNACKED",
+     "CHKMON_REPORT",
      23
     ],
     [
