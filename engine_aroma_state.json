@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30 04:32:15",
+ "at": "2026-11-30 04:34:32",
  "errors": [],
  "rows": [
   {
@@ -346,7 +346,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 5,
+  "last_min": 7,
   "cur": "이부장 ack r89b027 — 04:0x 결재 커밋 0df9",
   "lvl": "ok"
  },
@@ -356,25 +356,25 @@
    {
     "code": "AM-BO-018",
     "title": "디즈니플러스12월공개일",
-    "min": 141,
+    "min": 143,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-024",
     "title": "seg1",
-    "min": 3,
+    "min": 5,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-025",
     "title": "오페라의유령40주년회차",
-    "min": 148,
+    "min": 150,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-029",
     "title": "seg1",
-    "min": 9,
+    "min": 11,
     "lvl": "ok"
    }
   ],
@@ -916,15 +916,15 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 5,
-  "lvl": "amber"
+  "age_min": 1,
+  "lvl": "ok"
  },
  "units": [
   {
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 5,
+   "last_min": 7,
    "cur": "이부장 ack r89b027 — 04:0x 결재 커밋 0df9",
    "lvl": "ok"
   },
@@ -939,7 +939,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 5,
+   "last_min": 7,
    "cur": "이부장 ack r89b027 — 04:0x 결재 커밋 0df9",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -999,9 +999,9 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-PE-025",
+   "code": "AM-BO-018",
    "stage": "proc",
-   "at": "2026-11-30 02:04:38",
+   "at": "2026-11-30 02:11:12",
    "src": "파일 수정 시각"
   },
   {
@@ -1017,9 +1017,9 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-BO-018",
+   "code": "AM-PE-025",
    "stage": "proc",
-   "at": "2026-11-30 02:11:12",
+   "at": "2026-11-30 02:04:38",
    "src": "파일 수정 시각"
   },
   {
