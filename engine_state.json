@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 13:21:29",
+ "at": "2026-11-29 13:23:56",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -585,7 +585,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 8,
+   "last_min": 11,
    "cur": "🚀 C2-33 발행 — 흉부 엑스레이 건강검진 2027년부터 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -594,7 +594,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2235,
+   "last_min": 2237,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -634,7 +634,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 8,
+   "last_min": 11,
    "cur": "🚀 C2-33 발행 — 흉부 엑스레이 건강검진 2027년부터 ",
    "lvl": "ok"
   },
@@ -642,7 +642,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 1,
+   "last_min": 4,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -650,7 +650,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2235,
+   "last_min": 2237,
    "cur": "",
    "lvl": "ok"
   },
@@ -658,7 +658,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 79,
+   "last_min": 81,
    "cur": "[이부장 접수 12:02] 관련 검색어 태그 4회차 15편 반",
    "lvl": "ok"
   },
@@ -1581,7 +1581,7 @@
   "bad": 1,
   "na": 0,
   "at": "2026-11-29 13:21:40",
-  "age_min": 0
+  "age_min": 2
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1682,15 +1682,15 @@
  "fired": [
   {
    "day": "2026-11-29",
-   "total": 140,
+   "total": 141,
    "kinds": [
     [
-     "REPORT_UNACKED",
+     "CHKMON_REPORT",
      22
     ],
     [
-     "CHKMON_REPORT",
-     21
+     "REPORT_UNACKED",
+     22
     ],
     [
      "NEW_BOSS_ITEM",
