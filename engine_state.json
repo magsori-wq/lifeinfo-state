@@ -1,12 +1,12 @@
 {
- "at": "2026-11-29 14:58:14",
+ "at": "2026-11-29 15:03:54",
  "nodes": {
   "draft": [],
   "v0": [
    {
     "code": "B4-43",
     "title": "상생임대 특례 12월 31일 계약 마감 — 거주 안 해",
-    "min": 898,
+    "min": 903,
     "lvl": "red"
    }
   ],
@@ -18,20 +18,19 @@
     "code": "A2-42",
     "title": "주거급여 선정기준 50% — 2027년은 48%, 우리",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": "lee"
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-11-29",
@@ -456,7 +455,7 @@
   {
    "p": 1,
    "what": "V0 지연 B4-43 상생임대 특례 12월 31일 계약 마감 — 거주 안 해",
-   "min": 898,
+   "min": 903,
    "owner": "이부장"
   },
   {
@@ -535,8 +534,8 @@
    "who": "3.세션",
    "kind": "글감",
    "ran": true,
-   "at": "14:54",
-   "note": "⛽ E 후보 재탐색(14:5x) — 「통신사기피해환급법 개정 — 통신정보 활용·환급 절차·시행일」(dupcheck 🟢 신규; ",
+   "at": "15:02",
+   "note": "cadaily 재시도 1회: creator-advisor 여전히 네이버 ERROR 화면 — 가져온 값 0. 16:00 기준 관",
    "today": 2,
    "order": null,
    "lvl": "ok"
@@ -610,7 +609,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2332,
+   "last_min": 2337,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -660,7 +659,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 3,
+   "last_min": 1,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -668,7 +667,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2332,
+   "last_min": 2337,
    "cur": "",
    "lvl": "ok"
   },
@@ -676,7 +675,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 5,
+   "last_min": 11,
    "cur": "[이부장 접수 14:52] 14:00 권한 막힘 보고 — 14",
    "lvl": "ok"
   },
@@ -1026,6 +1025,13 @@
   "insta": {
    "done": [
     {
+     "code": "A2-42",
+     "title": "주거급여 선정기준 50% — 2027년은 48%, 우리",
+     "url": "https://www.instagram.com/p/DgUIllpkffe/",
+     "at": "2026-11-29",
+     "who": "lee"
+    },
+    {
      "code": "A2-41",
      "title": "교육급여 2027 금액 — 고등학생 94만5천 원, 3",
      "url": "https://www.instagram.com/p/DgUBFm9EQZa/",
@@ -1152,12 +1158,7 @@
      "who": ""
     }
    ],
-   "wait": [
-    {
-     "code": "A2-42",
-     "title": "주거급여 선정기준 50% — 2027년은 48%, 우리"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -1451,6 +1452,13 @@
    "who": "lee"
   },
   {
+   "code": "A2-42",
+   "stage": "insta",
+   "at": "2026-11-29 15:02:05",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "A2-41",
    "stage": "threads",
    "at": "",
@@ -1692,8 +1700,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-11-29 14:55:25",
-  "age_min": 2
+  "at": "2026-11-29 15:00:44",
+  "age_min": 3
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1794,15 +1802,15 @@
  "fired": [
   {
    "day": "2026-11-29",
-   "total": 202,
+   "total": 204,
    "kinds": [
     [
      "REPORT_UNACKED",
-     31
+     32
     ],
     [
      "CHKMON_REPORT",
-     28
+     29
     ],
     [
      "ASIDE_ALERT",
