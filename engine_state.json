@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 13:26:34",
+ "at": "2026-11-29 13:28:47",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -35,20 +35,19 @@
     "code": "C2-33",
     "title": "흉부 엑스레이 건강검진 2027년부터 50세 이상 — ",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": "lee"
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-11-29",
@@ -585,7 +584,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 1,
+   "last_min": 0,
    "cur": "🚀 C2-33 발행 — 흉부 엑스레이 건강검진 2027년부터 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -594,7 +593,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2240,
+   "last_min": 2242,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -634,7 +633,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 1,
+   "last_min": 0,
    "cur": "🚀 C2-33 발행 — 흉부 엑스레이 건강검진 2027년부터 ",
    "lvl": "ok"
   },
@@ -642,7 +641,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -650,7 +649,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2240,
+   "last_min": 2242,
    "cur": "",
    "lvl": "ok"
   },
@@ -658,7 +657,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 84,
+   "last_min": 86,
    "cur": "[이부장 접수 12:02] 관련 검색어 태그 4회차 15편 반",
    "lvl": "ok"
   },
@@ -990,6 +989,13 @@
   "insta": {
    "done": [
     {
+     "code": "C2-33",
+     "title": "흉부 엑스레이 건강검진 2027년부터 50세 이상 — ",
+     "url": "https://www.instagram.com/magsori8975/p/DgT9908keA1/",
+     "at": "2026-11-29",
+     "who": "lee"
+    },
+    {
      "code": "C4-12",
      "title": "맹장수술 환자부담 122만→87만 원 — 2027 포괄",
      "url": "https://www.instagram.com/p/DgTJGyUE6L3/",
@@ -1106,10 +1112,6 @@
     {
      "code": "A2-41",
      "title": "교육급여 2027 금액 — 고등학생 94만5천 원, 3"
-    },
-    {
-     "code": "C2-33",
-     "title": "흉부 엑스레이 건강검진 2027년부터 50세 이상 — "
     }
    ]
   },
@@ -1361,6 +1363,13 @@
   },
   {
    "code": "C2-33",
+   "stage": "insta",
+   "at": "2026-11-29 13:28:12",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
+   "code": "C2-33",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -1575,13 +1584,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "bad",
-  "ok": 5,
+  "state": "stale",
+  "ok": 6,
   "stale": 1,
-  "bad": 1,
+  "bad": 0,
   "na": 0,
-  "at": "2026-11-29 13:21:40",
-  "age_min": 4
+  "at": "2026-11-29 13:27:27",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
