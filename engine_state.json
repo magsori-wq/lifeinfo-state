@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 13:35:49",
+ "at": "2026-11-29 13:37:49",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -586,7 +586,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7,
+   "last_min": 9,
    "cur": "",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -595,7 +595,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2249,
+   "last_min": 2251,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -635,7 +635,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7,
+   "last_min": 9,
    "cur": "",
    "lvl": "ok"
   },
@@ -643,7 +643,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 10,
+   "last_min": 12,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -651,7 +651,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2249,
+   "last_min": 2251,
    "cur": "",
    "lvl": "ok"
   },
@@ -659,7 +659,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "결재 상정 aroma-disc-fix-1129: 대가성 지정 ",
    "lvl": "ok"
   },
@@ -1611,7 +1611,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-11-29 13:33:18",
-  "age_min": 2
+  "age_min": 4
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
