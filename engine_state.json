@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 14:38:33",
+ "at": "2026-11-29 14:40:52",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,7 +9,7 @@
    {
     "code": "A2-42",
     "title": "주거급여 선정기준 50% — 2027년은 48%, 우리",
-    "min": 3,
+    "min": 5,
     "lvl": "ok"
    }
   ],
@@ -552,7 +552,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "이과장 B4-43 상생임대 초안",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -561,7 +561,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2312,
+   "last_min": 2314,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -602,7 +602,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "이과장 B4-43 상생임대 초안",
    "lvl": "ok"
   },
@@ -610,7 +610,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 7,
+   "last_min": 9,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -618,16 +618,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2312,
+   "last_min": 2314,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "⏸ 대기(남의 차례)",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 18,
-   "cur": "⏸ 대기 — aroma-disc-fix-1129 승인 완료·미",
+   "last_min": 0,
+   "cur": "[이부장 접수 14:40] aroma 대기 보고 다수(사장님 ",
    "lvl": "ok"
   },
   {
@@ -1604,13 +1604,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
-  "ok": 6,
-  "stale": 1,
+  "state": "ok",
+  "ok": 7,
+  "stale": 0,
   "bad": 0,
   "na": 0,
-  "at": "2026-11-29 14:37:51",
-  "age_min": 0
+  "at": "2026-11-29 14:39:16",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1711,7 +1711,7 @@
  "fired": [
   {
    "day": "2026-11-29",
-   "total": 186,
+   "total": 189,
    "kinds": [
     [
      "REPORT_UNACKED",
@@ -1727,7 +1727,7 @@
     ],
     [
      "BOSS_APPROVAL",
-     17
+     18
     ],
     [
      "NEW_BOSS_ITEM",
@@ -1735,7 +1735,7 @@
     ],
     [
      "TOWER_OWED",
-     12
+     14
     ],
     [
      "CONFIRM_BACKLOG",
