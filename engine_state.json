@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 18:00:56",
+ "at": "2026-11-29 18:03:09",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -592,7 +592,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 83,
+   "last_min": 86,
    "cur": "",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -601,7 +601,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2514,
+   "last_min": 2517,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -643,7 +643,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 83,
+   "last_min": 86,
    "cur": "",
    "lvl": "ok"
   },
@@ -651,7 +651,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 2,
-   "last_min": 107,
+   "last_min": 109,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -659,7 +659,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2514,
+   "last_min": 2517,
    "cur": "",
    "lvl": "ok"
   },
@@ -667,7 +667,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 66,
+   "last_min": 69,
    "cur": "이부장 ack r016d78 — 16:33 verify ✅(D",
    "lvl": "ok"
   },
@@ -1755,8 +1755,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-11-29 17:55:14",
-  "age_min": 5
+  "at": "2026-11-29 18:02:18",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
