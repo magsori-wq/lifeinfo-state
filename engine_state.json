@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 16:16:21",
+ "at": "2026-11-29 16:18:55",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,7 +9,7 @@
    {
     "code": "B4-43",
     "title": "상생임대 특례 12월 31일 계약 마감 — 거주 안 해",
-    "min": 1,
+    "min": 3,
     "lvl": "ok"
    }
   ],
@@ -577,18 +577,18 @@
  "drivers": [
   {
    "who": "이과장",
-   "state": "지연·확인 필요",
+   "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 53,
-   "cur": "",
-   "lvl": "amber",
+   "last_min": 2,
+   "cur": "🚀 B4-43 발행 — 상생임대 특례 12월 31일 계약 마감",
+   "lvl": "ok",
    "role": "②처리·④발행 운전"
   },
   {
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2410,
+   "last_min": 2412,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -628,17 +628,17 @@
  "units": [
   {
    "who": "이과장",
-   "state": "지연·확인 필요",
+   "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 53,
-   "cur": "",
-   "lvl": "amber"
+   "last_min": 2,
+   "cur": "🚀 B4-43 발행 — 상생임대 특례 12월 31일 계약 마감",
+   "lvl": "ok"
   },
   {
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -646,7 +646,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2410,
+   "last_min": 2412,
    "cur": "",
    "lvl": "ok"
   },
@@ -654,7 +654,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 10,
+   "last_min": 12,
    "cur": "이부장 ack re04b2c — 결재함 2번 상정 — 사장님 ",
    "lvl": "ok"
   },
@@ -1695,13 +1695,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 6,
-  "stale": 1,
-  "bad": 0,
+  "stale": 0,
+  "bad": 1,
   "na": 0,
-  "at": "2026-11-29 16:05:53",
-  "age_min": 10
+  "at": "2026-11-29 16:18:18",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1802,7 +1802,7 @@
  "fired": [
   {
    "day": "2026-11-29",
-   "total": 230,
+   "total": 232,
    "kinds": [
     [
      "REPORT_UNACKED",
@@ -1817,11 +1817,11 @@
      31
     ],
     [
-     "ASIDE_ALERT",
-     20
+     "BOSS_APPROVAL",
+     22
     ],
     [
-     "BOSS_APPROVAL",
+     "ASIDE_ALERT",
      20
     ],
     [
