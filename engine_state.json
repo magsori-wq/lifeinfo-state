@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 16:18:55",
+ "at": "2026-11-29 16:21:16",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,7 +9,7 @@
    {
     "code": "B4-43",
     "title": "상생임대 특례 12월 31일 계약 마감 — 거주 안 해",
-    "min": 3,
+    "min": 6,
     "lvl": "ok"
    }
   ],
@@ -579,7 +579,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 2,
+   "last_min": 1,
    "cur": "🚀 B4-43 발행 — 상생임대 특례 12월 31일 계약 마감",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -588,7 +588,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2412,
+   "last_min": 2415,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -630,7 +630,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 2,
+   "last_min": 1,
    "cur": "🚀 B4-43 발행 — 상생임대 특례 12월 31일 계약 마감",
    "lvl": "ok"
   },
@@ -638,7 +638,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 5,
+   "last_min": 8,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -646,7 +646,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2412,
+   "last_min": 2415,
    "cur": "",
    "lvl": "ok"
   },
@@ -654,7 +654,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 12,
+   "last_min": 15,
    "cur": "이부장 ack re04b2c — 결재함 2번 상정 — 사장님 ",
    "lvl": "ok"
   },
@@ -1695,13 +1695,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "bad",
-  "ok": 6,
+  "state": "ok",
+  "ok": 7,
   "stale": 0,
-  "bad": 1,
+  "bad": 0,
   "na": 0,
-  "at": "2026-11-29 16:18:18",
-  "age_min": 0
+  "at": "2026-11-29 16:19:25",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1802,11 +1802,11 @@
  "fired": [
   {
    "day": "2026-11-29",
-   "total": 232,
+   "total": 234,
    "kinds": [
     [
      "REPORT_UNACKED",
-     35
+     36
     ],
     [
      "CHKMON_REPORT",
