@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 19:00:21",
+ "at": "2026-11-29 19:02:38",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -615,7 +615,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 143,
+   "last_min": 145,
    "cur": "",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -624,7 +624,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 39,
+   "last_min": 41,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -666,7 +666,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 143,
+   "last_min": 145,
    "cur": "",
    "lvl": "ok"
   },
@@ -674,7 +674,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 2,
-   "last_min": 167,
+   "last_min": 169,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -682,7 +682,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 39,
+   "last_min": 41,
    "cur": "",
    "lvl": "ok"
   },
@@ -690,7 +690,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 8,
+   "last_min": 10,
    "cur": "SP-007 37R 결과(K리그 공식 18:47: 대전·울산 ",
    "lvl": "ok"
   },
@@ -1796,7 +1796,7 @@
   "bad": 1,
   "na": 0,
   "at": "2026-11-29 18:59:14",
-  "age_min": 1
+  "age_min": 3
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
