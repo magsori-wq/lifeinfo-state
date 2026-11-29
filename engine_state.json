@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 19:28:01",
+ "at": "2026-11-29 19:30:21",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -549,8 +549,8 @@
    "who": "3.세션",
    "kind": "글감",
    "ran": true,
-   "at": "19:27",
-   "note": "[3.] 19:40 점검 — 20:00 추천 0건(보류). 위험성평가 과태료: 고용노동부 보도자료(moel news_seq=2",
+   "at": "19:28",
+   "note": "[3.] 19:3x 덧지시 접수 — 시행령 별표 source 에이전트 1회 가동(law.go.kr→Aside). 결과 확정이면",
    "today": 2,
    "order": null,
    "lvl": "ok"
@@ -615,7 +615,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 171,
+   "last_min": 173,
    "cur": "",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -624,7 +624,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2,
+   "last_min": 5,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -666,7 +666,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 171,
+   "last_min": 173,
    "cur": "",
    "lvl": "ok"
   },
@@ -674,7 +674,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 0,
+   "last_min": 1,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -682,7 +682,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2,
+   "last_min": 5,
    "cur": "",
    "lvl": "ok"
   },
@@ -690,7 +690,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 19,
+   "last_min": 21,
    "cur": "[이부장 접수 19:08] 이대리 SP-007 37R 결과 박",
    "lvl": "ok"
   },
@@ -1796,7 +1796,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-11-29 19:27:05",
-  "age_min": 0
+  "age_min": 3
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
