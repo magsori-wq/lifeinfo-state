@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 16:46:54",
+ "at": "2026-11-29 16:49:16",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -424,8 +424,8 @@
   "lvl": "ok"
  },
  "index": {
-  "requested": 172,
-  "todo": 84,
+  "requested": 173,
+  "todo": 83,
   "indexed": 0
  },
  "limit": {
@@ -592,7 +592,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 9,
+   "last_min": 12,
    "cur": "",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -601,7 +601,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2440,
+   "last_min": 2443,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -643,7 +643,7 @@
    "who": "이과장",
    "state": "대기",
    "jobs": 0,
-   "last_min": 9,
+   "last_min": 12,
    "cur": "",
    "lvl": "ok"
   },
@@ -651,7 +651,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 2,
-   "last_min": 33,
+   "last_min": 36,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -659,7 +659,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2440,
+   "last_min": 2443,
    "cur": "",
    "lvl": "ok"
   },
@@ -667,7 +667,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 15,
+   "last_min": 17,
    "cur": "✅ 이부장 확인 16:33 aroma-nocoop-fix-11",
    "lvl": "ok"
   },
@@ -1755,8 +1755,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-11-29 16:40:20",
-  "age_min": 6
+  "at": "2026-11-29 16:49:17",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
