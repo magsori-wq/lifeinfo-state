@@ -1,7 +1,16 @@
 {
- "at": "2026-12-01 01:38:40",
+ "at": "2026-12-01 01:41:16",
  "errors": [],
  "rows": [
+  {
+   "code": "AM-BO-019",
+   "approvals": [],
+   "title": "티빙동시시청2월변경계산",
+   "last_file_at": "2026-12-01 01:41",
+   "stage": "v0",
+   "label": "V0 단계",
+   "detail": "_v0_AM-BO-019_20261201.md · REVISE"
+  },
   {
    "code": "AM-DG-025",
    "approvals": [],
@@ -12,22 +21,13 @@
    "detail": "_v0_AM-DG-025_20261201.md · 판정 미확인"
   },
   {
-   "code": "AM-BO-019",
-   "approvals": [],
-   "title": "티빙동시시청2월변경계산",
-   "last_file_at": "2026-12-01 00:54",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "1개 파일"
-  },
-  {
    "code": "AM-SP-030",
    "approvals": [],
    "title": "K리그2준플레이오프무승부승격조건",
-   "last_file_at": "2026-12-01 00:51",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "1개 파일"
+   "last_file_at": "2026-12-01 01:38",
+   "stage": "v0",
+   "label": "V0 단계",
+   "detail": "_v0_AM-SP-030_20261201.md · REVISE"
   }
  ],
  "old_inflight": [],
@@ -302,31 +302,30 @@
   "who": "이대리",
   "state": "대기(보고 완료·다음 지시 기다림)",
   "jobs": 0,
-  "last_min": 3,
+  "last_min": 6,
   "cur": "✅ PE-026 성시경 연말콘서트 게시 01:32 https:",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
-  "draft": [
+  "draft": [],
+  "v0": [
    {
     "code": "AM-BO-019",
     "title": "티빙동시시청2월변경계산",
-    "min": 44,
+    "min": 0,
+    "lvl": "ok"
+   },
+   {
+    "code": "AM-DG-025",
+    "title": "seg1",
+    "min": 4,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-030",
     "title": "K리그2준플레이오프무승부승격조건",
-    "min": 47,
-    "lvl": "ok"
-   }
-  ],
-  "v0": [
-   {
-    "code": "AM-DG-025",
-    "title": "seg1",
-    "min": 1,
+    "min": 3,
     "lvl": "ok"
    }
   ],
@@ -892,7 +891,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 0,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
@@ -900,7 +899,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 6,
    "cur": "✅ PE-026 성시경 연말콘서트 게시 01:32 https:",
    "lvl": "ok"
   },
@@ -915,7 +914,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 6,
    "cur": "✅ PE-026 성시경 연말콘서트 게시 01:32 https:",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -944,7 +943,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "01:37",
+   "at": "01:41",
    "today": 4,
    "lvl": "ok",
    "order": null,
@@ -975,9 +974,9 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-SP-030",
+   "code": "AM-BO-019",
    "stage": "proc",
-   "at": "2026-12-01 00:51:01",
+   "at": "2026-12-01 00:54:11",
    "src": "파일 수정 시각"
   },
   {
@@ -993,9 +992,9 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-BO-019",
+   "code": "AM-SP-030",
    "stage": "proc",
-   "at": "2026-12-01 00:54:11",
+   "at": "2026-12-01 00:51:01",
    "src": "파일 수정 시각"
   },
   {
