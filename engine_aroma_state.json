@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 01:32:20",
+ "at": "2026-12-01 01:34:34",
  "errors": [],
  "rows": [
   {
@@ -10,15 +10,6 @@
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-DG-025_20261201.md · 판정 미확인"
-  },
-  {
-   "code": "AM-PE-026",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-01 00:54",
-   "stage": "v0",
-   "label": "V0 단계",
-   "detail": "_v0_AM-PE-026_20261201.md · 판정 미확인"
   },
   {
    "code": "AM-BO-019",
@@ -48,6 +39,15 @@
   }
  ],
  "recent_published": [
+  {
+   "code": "AM-PE-026",
+   "approvals": [],
+   "title": "성시경 연말콘서트 가격, 4매 48만4천~66만 원 · 무통장 12/15부터",
+   "last_file_at": "2026-12-01 00:54",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-01 01:32"
+  },
   {
    "code": "AM-BO-018",
    "approvals": [],
@@ -99,25 +99,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-11-29T06:25:54"
-  },
-  {
-   "code": "AM-SP-028",
-   "approvals": [
-    {
-     "id": "aroma-am-sp-028-1129",
-     "state": "done",
-     "kind": "1129",
-     "at": "2026-11-29"
-    }
-   ],
-   "title": "프로배구 순위 남녀 1·2위 승점 동률 — 11/29 삼성화재 vs 현대캐피탈",
-   "last_file_at": "2026-11-30 09:23",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-11-29T06:13:18"
   }
  ],
- "published_total": 97,
+ "published_total": 98,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -318,7 +302,7 @@
   "who": "이대리",
   "state": "⏸ 대기(남의 차례)",
   "jobs": 0,
-  "last_min": 22,
+  "last_min": 24,
   "cur": "⏸ PE-026 게시 대기 — 00:5x _pubtag 118",
   "lvl": "ok"
  },
@@ -328,13 +312,13 @@
    {
     "code": "AM-BO-019",
     "title": "티빙동시시청2월변경계산",
-    "min": 38,
+    "min": 40,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-030",
     "title": "K리그2준플레이오프무승부승격조건",
-    "min": 41,
+    "min": 43,
     "lvl": "ok"
    }
   ],
@@ -342,13 +326,7 @@
    {
     "code": "AM-DG-025",
     "title": "닌텐도12월신작발매표",
-    "min": 44,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-PE-026",
-    "title": "seg1",
-    "min": 38,
+    "min": 46,
     "lvl": "ok"
    }
   ],
@@ -393,6 +371,11 @@
   },
   "naver": {
    "done": [
+    {
+     "code": "AM-PE-026",
+     "title": "성시경 연말콘서트 가격, 4매 48만4천~66만 원 · 무통장 12/15부터",
+     "url": "https://blog.naver.com/aroma-mag/224499047066"
+    },
     {
      "code": "AM-BO-018",
      "title": "디즈니플러스 12월 신작 공개일 — 공식 날짜는 8일·23일 2편, 1월 3편",
@@ -891,8 +874,8 @@
  },
  "kpi": {
   "today": "2026-12-01",
-  "done_today": 0,
-  "published_today": 0,
+  "done_today": 1,
+  "published_today": 1,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -917,7 +900,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 22,
+   "last_min": 24,
    "cur": "⏸ PE-026 게시 대기 — 00:5x _pubtag 118",
    "lvl": "ok"
   },
@@ -932,7 +915,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 22,
+   "last_min": 24,
    "cur": "⏸ PE-026 게시 대기 — 00:5x _pubtag 118",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -979,7 +962,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 4편",
+   "made": "오늘 새 글 게시 1편 · 파일이 움직인 글 4편",
    "codes": [
     "AM-BO-019",
     "AM-DG-025",
@@ -1004,15 +987,15 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-BO-019",
-   "stage": "proc",
-   "at": "2026-12-01 00:54:11",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-PE-026",
    "stage": "proc",
    "at": "2026-12-01 00:43:18",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-019",
+   "stage": "proc",
+   "at": "2026-12-01 00:54:11",
    "src": "파일 수정 시각"
   },
   {
@@ -1026,6 +1009,12 @@
    "stage": "boss",
    "at": "2026-12-01 00:51:19",
    "src": "결재 커밋 시각"
+  },
+  {
+   "code": "AM-PE-026",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1189,9 +1178,14 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 97편",
+   "title": "✅ 최근 게시 · 전체 98편",
    "empty": "게시 기록 없음",
    "rows": [
+    {
+     "head": "AM-PE-026",
+     "chip": "2026-12-01",
+     "sub": "성시경 연말콘서트 가격, 4매 48만4천~66만 원 · 무통장 12/15부터"
+    },
     {
      "head": "AM-BO-018",
      "chip": "2026-11-30",
@@ -1216,11 +1210,6 @@
      "head": "AM-PE-024",
      "chip": "2026-11-29",
      "sub": "2027 골든디스크 후보 음원·음반 둘 다 4팀, 집계 11/30 마감"
-    },
-    {
-     "head": "AM-SP-028",
-     "chip": "2026-11-29",
-     "sub": "프로배구 순위 남녀 1·2위 승점 동률 — 11/29 삼성화재 vs 현대캐피탈"
     }
    ]
   }
