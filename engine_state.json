@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30 14:51:56",
+ "at": "2026-11-30 14:54:15",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -344,8 +344,8 @@
   "lvl": "ok"
  },
  "index": {
-  "requested": 168,
-  "todo": 84,
+  "requested": 169,
+  "todo": 83,
   "indexed": 0
  },
  "limit": {
@@ -505,7 +505,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 4,
+   "last_min": 6,
    "cur": "사이트 단위 원인규명 — 화면 읽기",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -514,7 +514,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1166,
+   "last_min": 1168,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -553,7 +553,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 4,
+   "last_min": 6,
    "cur": "사이트 단위 원인규명 — 화면 읽기",
    "lvl": "ok"
   },
@@ -561,7 +561,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": -1,
+   "last_min": 2,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -569,7 +569,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1166,
+   "last_min": 1168,
    "cur": "",
    "lvl": "ok"
   },
@@ -577,7 +577,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 36,
+   "last_min": 38,
    "cur": "이부장 ack r9a9b18 — 반영 완료 접수·verify ",
    "lvl": "ok"
   },
@@ -1329,11 +1329,11 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 6,
-  "stale": 1,
+  "ok": 5,
+  "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-11-30 14:51:21",
+  "at": "2026-11-30 14:53:28",
   "age_min": 0
  },
  "design_signals": [
