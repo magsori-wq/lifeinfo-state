@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30 13:28:27",
+ "at": "2026-11-30 13:36:02",
  "errors": [],
  "rows": [],
  "old_inflight": [],
@@ -207,7 +207,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-11-30 13:28:25",
+   "last_at": "2026-11-30 13:35:56",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -252,7 +252,7 @@
   {
    "name": "ASIDE_ALERT",
    "node": "이대리 🙋·⏸·👤 → 이부장 즉시",
-   "last_at": "2026-11-30 09:24:54",
+   "last_at": "2026-11-30 13:32:12",
    "src": "now_log(bid=aroma)",
    "today_n": 12,
    "note": "횟수는 전체 세션",
@@ -279,10 +279,10 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "대기(보고 완료·다음 지시 기다림)",
+  "state": "⏸ 대기(남의 차례)",
   "jobs": 0,
-  "last_min": 91,
-  "cur": "[이부장 접수 11:56] 이대리 aroma-kwtags-11",
+  "last_min": 3,
+  "cur": "⏸ 대기 — aroma-sp028-disc-1130: watc",
   "lvl": "ok"
  },
  "open_requests": [],
@@ -830,7 +830,7 @@
   "today": "2026-11-30",
   "done_today": 4,
   "published_today": 4,
-  "boss_wait": 1,
+  "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -846,16 +846,16 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 1,
-  "lvl": "ok"
+  "age_min": 7,
+  "lvl": "amber"
  },
  "units": [
   {
    "who": "이대리",
-   "state": "대기(보고 완료·다음 지시 기다림)",
+   "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 91,
-   "cur": "[이부장 접수 11:56] 이대리 aroma-kwtags-11",
+   "last_min": 3,
+   "cur": "⏸ 대기 — aroma-sp028-disc-1130: watc",
    "lvl": "ok"
   },
   {
@@ -867,10 +867,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "대기(보고 완료·다음 지시 기다림)",
+   "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 91,
-   "cur": "[이부장 접수 11:56] 이대리 aroma-kwtags-11",
+   "last_min": 3,
+   "cur": "⏸ 대기 — aroma-sp028-disc-1130: watc",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -890,7 +890,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 1건"
+   "state": "대기"
   }
  ],
  "suppliers": [
@@ -926,23 +926,9 @@
    ]
   }
  ],
- "approvals": [
-  {
-   "kind": "aroma",
-   "id": "aroma-sp028-disc-1130",
-   "what": "【권고】AM-SP-028 프로배구 순위 글(224496542829) 맨 끝에 쇼핑커넥트 대가성 지정 문구 1줄 추가(11-29 8편과 같은 방식",
-   "by": "이대리",
-   "waited": ""
-  }
- ],
+ "approvals": [],
  "edits": [],
  "today_events": [
-  {
-   "code": "AM-PE-025",
-   "stage": "proc",
-   "at": "2026-11-30 02:04:38",
-   "src": "파일 수정 시각"
-  },
   {
    "code": "AM-SP-029",
    "stage": "proc",
@@ -965,6 +951,12 @@
    "code": "AM-DG-024",
    "stage": "proc",
    "at": "2026-11-30 02:01:00",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-PE-025",
+   "stage": "proc",
+   "at": "2026-11-30 02:04:38",
    "src": "파일 수정 시각"
   },
   {
@@ -1001,6 +993,12 @@
    "code": "aroma-bo018-new-1130",
    "stage": "boss",
    "at": "2026-11-30 04:08:32",
+   "src": "결재 커밋 시각"
+  },
+  {
+   "code": "aroma-sp028-disc-1130",
+   "stage": "boss",
+   "at": "2026-11-30 13:31:41",
    "src": "결재 커밋 시각"
   },
   {
@@ -1061,7 +1059,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-11-30 13:28:25",
+     "chip": "2026-11-30 13:35:56",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1091,7 +1089,7 @@
     {
      "head": "ASIDE_ALERT",
      "lvl": "ok",
-     "chip": "2026-11-30 09:24:54",
+     "chip": "2026-11-30 13:32:12",
      "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 12회 · 횟수는 전체 세션"
     },
     {
