@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 01:02:46",
+ "at": "2026-12-01 01:05:33",
  "errors": [],
  "rows": [
   {
@@ -291,7 +291,7 @@
    "node": "이대리 🙋·⏸·👤 → 이부장 즉시",
    "last_at": "2026-11-30 23:38:58",
    "src": "now_log(bid=aroma)",
-   "today_n": 2,
+   "today_n": 3,
    "note": "횟수는 전체 세션",
    "at_node": ""
   },
@@ -318,7 +318,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 12,
+  "last_min": 15,
   "cur": "결재 카드 상정 aroma-dg025-1201 — AM-DG-",
   "lvl": "ok"
  },
@@ -328,13 +328,13 @@
    {
     "code": "AM-BO-019",
     "title": "티빙동시시청2월변경계산",
-    "min": 8,
+    "min": 11,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-030",
     "title": "K리그2준플레이오프무승부승격조건",
-    "min": 11,
+    "min": 14,
     "lvl": "ok"
    }
   ],
@@ -342,13 +342,13 @@
    {
     "code": "AM-DG-025",
     "title": "닌텐도12월신작발매표",
-    "min": 14,
+    "min": 17,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-026",
     "title": "seg1",
-    "min": 8,
+    "min": 11,
     "lvl": "ok"
    }
   ],
@@ -909,7 +909,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 0,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
@@ -917,7 +917,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 12,
+   "last_min": 15,
    "cur": "결재 카드 상정 aroma-dg025-1201 — AM-DG-",
    "lvl": "ok"
   },
@@ -932,7 +932,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 12,
+   "last_min": 15,
    "cur": "결재 카드 상정 aroma-dg025-1201 — AM-DG-",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -992,12 +992,6 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-PE-026",
-   "stage": "proc",
-   "at": "2026-12-01 00:43:18",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-BO-019",
    "stage": "proc",
    "at": "2026-12-01 00:54:11",
@@ -1007,6 +1001,12 @@
    "code": "AM-SP-030",
    "stage": "proc",
    "at": "2026-12-01 00:51:01",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-PE-026",
+   "stage": "proc",
+   "at": "2026-12-01 00:43:18",
    "src": "파일 수정 시각"
   },
   {
@@ -1092,7 +1092,7 @@
      "head": "ASIDE_ALERT",
      "lvl": "ok",
      "chip": "2026-11-30 23:38:58",
-     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 2회 · 횟수는 전체 세션"
+     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 3회 · 횟수는 전체 세션"
     },
     {
      "head": "ROUTINE_DONE",
