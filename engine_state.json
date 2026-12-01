@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 13:20:40",
+ "at": "2026-12-01 13:22:41",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -690,7 +690,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "승인 6편 연속 발행 (사장님 00:52 지시)",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -699,7 +699,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 65,
+   "last_min": 67,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -744,7 +744,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "승인 6편 연속 발행 (사장님 00:52 지시)",
    "lvl": "ok"
   },
@@ -752,7 +752,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 15,
+   "last_min": 17,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -760,7 +760,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 65,
+   "last_min": 67,
    "cur": "",
    "lvl": "ok"
   },
@@ -768,7 +768,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 63,
+   "last_min": 65,
    "cur": "[이부장 접수 12:16] AM-BO-019 제휴 3건 모델명",
    "lvl": "ok"
   },
@@ -2530,7 +2530,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-01 13:19:35",
-  "age_min": 1
+  "age_min": 3
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2637,11 +2637,11 @@
  "fired": [
   {
    "day": "2026-12-01",
-   "total": 214,
+   "total": 215,
    "kinds": [
     [
      "REPORT_UNACKED",
-     45
+     46
     ],
     [
      "TOWER_OWED",
