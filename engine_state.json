@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 15:14:52",
+ "at": "2026-12-01 15:17:13",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,13 +7,13 @@
    {
     "code": "C4-13",
     "title": "65세 임플란트 지원 2027년 1월부터 치아 없어도 ",
-    "min": 23,
+    "min": 25,
     "lvl": "ok"
    },
    {
     "code": "G3-40",
     "title": "서울체력장 예약 12월 20일 끝 — 측정만 해도 1,",
-    "min": 15,
+    "min": 18,
     "lvl": "ok"
    }
   ],
@@ -48,20 +48,19 @@
     "code": "C1-26",
     "title": "도수치료 2027년 1월부터 바뀌는 3가지 — 횟수 재",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": "lee"
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-01",
@@ -726,7 +725,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 4,
+   "last_min": 6,
    "cur": "🚀 C1-26 발행 — 도수치료 2027년 1월부터 바뀌는 3",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -735,7 +734,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 179,
+   "last_min": 182,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -782,7 +781,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 4,
+   "last_min": 6,
    "cur": "🚀 C1-26 발행 — 도수치료 2027년 1월부터 바뀌는 3",
    "lvl": "ok"
   },
@@ -790,7 +789,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 3,
-   "last_min": 36,
+   "last_min": 39,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -798,7 +797,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 179,
+   "last_min": 182,
    "cur": "",
    "lvl": "ok"
   },
@@ -806,7 +805,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 15,
+   "last_min": 18,
    "cur": "📋 aroma 12-01 현황(15:0x): 오늘 4칸 게시 ",
    "lvl": "ok"
   },
@@ -1443,6 +1442,13 @@
      "who": "lee"
     },
     {
+     "code": "C1-26",
+     "title": "도수치료 2027년 1월부터 바뀌는 3가지 — 횟수 재",
+     "url": "https://www.instagram.com/p/DgZUId_kY7H/",
+     "at": "2026-12-01",
+     "who": "lee"
+    },
+    {
      "code": "A5-25",
      "title": "육아휴직급여 계산 — 월 250만원은 첫 3개월뿐입니다",
      "url": "https://www.instagram.com/p/DgWqwCdESAw/",
@@ -1538,10 +1544,6 @@
     {
      "code": "A3-20",
      "title": "국민연금 보험료율 2027년 10.0% — 2025년보"
-    },
-    {
-     "code": "C1-26",
-     "title": "도수치료 2027년 1월부터 바뀌는 3가지 — 횟수 재"
     },
     {
      "code": "G1-41",
@@ -2140,6 +2142,13 @@
   },
   {
    "code": "C1-26",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
+   "code": "C1-26",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -2648,8 +2657,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-01 15:09:50",
-  "age_min": 5
+  "at": "2026-12-01 15:17:16",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
