@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 13:09:42",
+ "at": "2026-12-01 13:11:41",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -710,7 +710,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 4,
+   "last_min": 1,
    "cur": "🚀 C1-24 발행 — 본인부담금 지역 가산분 면제 2027년",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -719,7 +719,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 54,
+   "last_min": 56,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -764,7 +764,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 4,
+   "last_min": 1,
    "cur": "🚀 C1-24 발행 — 본인부담금 지역 가산분 면제 2027년",
    "lvl": "ok"
   },
@@ -772,7 +772,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 4,
+   "last_min": 6,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -780,7 +780,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 54,
+   "last_min": 56,
    "cur": "",
    "lvl": "ok"
   },
@@ -788,7 +788,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 52,
+   "last_min": 54,
    "cur": "[이부장 접수 12:16] AM-BO-019 제휴 3건 모델명",
    "lvl": "ok"
   },
@@ -1328,6 +1328,13 @@
   "insta": {
    "done": [
     {
+     "code": "C1-24",
+     "title": "본인부담금 지역 가산분 면제 2027년 1월(예정) —",
+     "url": "https://www.instagram.com/p/DgZFiqEEbH3/",
+     "at": "2026-12-01",
+     "who": "lee"
+    },
+    {
      "code": "D3-19",
      "title": "카드포인트 지역사랑상품권 전환 2027년 5월 개통 목",
      "url": "https://www.instagram.com/magsori8975/p/DgZC7_4kSZ2/",
@@ -1366,13 +1373,6 @@
      "code": "G4-17",
      "title": "함양창녕고속도로 12월 2일 개통 — 합천 15.7㎞는",
      "url": "https://www.instagram.com/magsori8975/p/DgY8-y7kSZs/",
-     "at": "2026-12-01",
-     "who": "lee"
-    },
-    {
-     "code": "C1-24",
-     "title": "본인부담금 지역 가산분 면제 2027년 1월(예정) —",
-     "url": "https://www.instagram.com/p/DgZFiqEEbH3/",
      "at": "2026-12-01",
      "who": "lee"
     },
@@ -1969,6 +1969,13 @@
    "who": "lee"
   },
   {
+   "code": "C1-24",
+   "stage": "insta",
+   "at": "2026-12-01 13:10:04",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "C1-21",
    "stage": "threads",
    "at": "",
@@ -1980,13 +1987,6 @@
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
-  },
-  {
-   "code": "C1-24",
-   "stage": "insta",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": "lee"
   },
   {
    "code": "C1-24",
@@ -2511,7 +2511,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-01 13:09:44",
-  "age_min": 0
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
