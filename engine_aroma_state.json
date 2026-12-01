@@ -1,12 +1,12 @@
 {
- "at": "2026-12-01 11:28:21",
+ "at": "2026-12-01 11:30:35",
  "errors": [],
  "rows": [
   {
    "code": "AM-BO-019",
    "approvals": [],
-   "title": "티빙동시시청2월변경계산",
-   "last_file_at": "2026-12-01 02:02",
+   "title": "seg1",
+   "last_file_at": "2026-12-01 11:29",
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-BO-019_20261201_r3.md · PASS"
@@ -203,7 +203,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-01 11:27:58",
+   "last_at": "2026-12-01 11:30:28",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -277,7 +277,7 @@
   "who": "이대리",
   "state": "대기(보고 완료·다음 지시 기다림)",
   "jobs": 0,
-  "last_min": 4,
+  "last_min": 6,
   "cur": "✅ AM-SP-030 게시 https://blog.naver.",
   "lvl": "ok"
  },
@@ -287,8 +287,8 @@
   "v0": [
    {
     "code": "AM-BO-019",
-    "title": "티빙동시시청2월변경계산",
-    "min": 566,
+    "title": "seg1",
+    "min": 1,
     "lvl": "ok"
    }
   ],
@@ -864,7 +864,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 1,
+  "age_min": 0,
   "lvl": "ok"
  },
  "units": [
@@ -872,7 +872,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 4,
+   "last_min": 6,
    "cur": "✅ AM-SP-030 게시 https://blog.naver.",
    "lvl": "ok"
   },
@@ -887,7 +887,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 4,
+   "last_min": 6,
    "cur": "✅ AM-SP-030 게시 https://blog.naver.",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -916,7 +916,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "11:23",
+   "at": "11:29",
    "today": 5,
    "lvl": "ok",
    "order": null,
@@ -948,15 +948,9 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-DG-025",
+   "code": "AM-SP-030",
    "stage": "proc",
-   "at": "2026-12-01 00:48:07",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-BO-019",
-   "stage": "proc",
-   "at": "2026-12-01 01:41:15",
+   "at": "2026-12-01 01:38:59",
    "src": "파일 수정 시각"
   },
   {
@@ -966,15 +960,21 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-SP-030",
-   "stage": "proc",
-   "at": "2026-12-01 01:38:59",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-SP-024",
    "stage": "proc",
    "at": "2026-12-01 01:58:56",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-025",
+   "stage": "proc",
+   "at": "2026-12-01 00:48:07",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-019",
+   "stage": "proc",
+   "at": "2026-12-01 01:41:15",
    "src": "파일 수정 시각"
   },
   {
@@ -1059,7 +1059,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-01 11:27:58",
+     "chip": "2026-12-01 11:30:28",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
