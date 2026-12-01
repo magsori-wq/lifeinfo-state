@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 16:51:51",
+ "at": "2026-12-01 16:53:51",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -703,7 +703,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "✍️ 승인 글감 4편 초안(D2-23·H1-50·E4-18·A",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -712,7 +712,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 276,
+   "last_min": 278,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -759,7 +759,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "✍️ 승인 글감 4편 초안(D2-23·H1-50·E4-18·A",
    "lvl": "ok"
   },
@@ -767,7 +767,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 3,
-   "last_min": 133,
+   "last_min": 135,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -775,7 +775,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 276,
+   "last_min": 278,
    "cur": "",
    "lvl": "ok"
   },
@@ -783,7 +783,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 80,
+   "last_min": 82,
    "cur": "[이부장 접수 15:31] 이대리 12-01 현황 접수(4칸 ",
    "lvl": "ok"
   },
@@ -2811,7 +2811,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-01 16:50:45",
-  "age_min": 1
+  "age_min": 3
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2918,15 +2918,15 @@
  "fired": [
   {
    "day": "2026-12-01",
-   "total": 332,
+   "total": 335,
    "kinds": [
     [
      "REPORT_UNACKED",
-     65
+     66
     ],
     [
      "TOWER_OWED",
-     37
+     38
     ],
     [
      "CHKMON_REPORT",
@@ -2934,7 +2934,7 @@
     ],
     [
      "ASIDE_ALERT",
-     28
+     29
     ],
     [
      "NEW_BOSS_ITEM",
