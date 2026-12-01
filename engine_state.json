@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 16:13:51",
+ "at": "2026-12-01 16:15:56",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,24 +11,24 @@
     "code": "C4-13",
     "title": "65세 임플란트 지원 2027년 1월부터 치아 없어도 ",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-01",
-    "last_at": "",
+    "last_at": "2026-12-01",
     "lvl": "amber"
    },
    {
@@ -724,7 +724,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 5,
+   "last_min": 0,
    "cur": "승인 6편 연속 발행 (사장님 00:52 지시)",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -733,7 +733,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 238,
+   "last_min": 240,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -780,7 +780,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 5,
+   "last_min": 0,
    "cur": "승인 6편 연속 발행 (사장님 00:52 지시)",
    "lvl": "ok"
   },
@@ -788,7 +788,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 3,
-   "last_min": 95,
+   "last_min": 97,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -796,7 +796,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 238,
+   "last_min": 240,
    "cur": "",
    "lvl": "ok"
   },
@@ -804,7 +804,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 42,
+   "last_min": 44,
    "cur": "[이부장 접수 15:31] 이대리 12-01 현황 접수(4칸 ",
    "lvl": "ok"
   },
@@ -1234,6 +1234,13 @@
   "naver": {
    "done": [
     {
+     "code": "C4-13",
+     "title": "65세 임플란트 지원 2027년 1월부터 치아 없어도 ",
+     "url": "https://blog.naver.com/magsori8975/224499886416",
+     "at": "2026-12-01",
+     "who": "lee"
+    },
+    {
      "code": "G1-41",
      "title": "광복로 트리축제 2026 — 12월 4일 17:30 점",
      "url": "https://blog.naver.com/magsori8975/224499848983",
@@ -1403,10 +1410,6 @@
     }
    ],
    "wait": [
-    {
-     "code": "C4-13",
-     "title": "65세 임플란트 지원 2027년 1월부터 치아 없어도 "
-    },
     {
      "code": "G3-40",
      "title": "서울체력장 예약 12월 20일 끝 — 측정만 해도 1,"
@@ -2217,6 +2220,13 @@
    "who": ""
   },
   {
+   "code": "C4-13",
+   "stage": "naver",
+   "at": "2026-12-01 16:15:13",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "A3-20",
    "stage": "threads",
    "at": "",
@@ -2772,7 +2782,7 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-01 16:12:48",
+  "at": "2026-12-01 16:14:20",
   "age_min": 1
  },
  "design_signals": [
@@ -2880,7 +2890,7 @@
  "fired": [
   {
    "day": "2026-12-01",
-   "total": 322,
+   "total": 323,
    "kinds": [
     [
      "REPORT_UNACKED",
@@ -2895,12 +2905,12 @@
      32
     ],
     [
-     "NEW_BOSS_ITEM",
+     "ASIDE_ALERT",
      26
     ],
     [
-     "ASIDE_ALERT",
-     25
+     "NEW_BOSS_ITEM",
+     26
     ],
     [
      "BOSS_APPROVAL",
