@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 13:14:02",
+ "at": "2026-12-01 13:16:20",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,24 +11,24 @@
     "code": "D3-20",
     "title": "초등돌봄 정부24 한 번에 신청 — 12월 1일 8시부",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-01",
-    "last_at": "",
+    "last_at": "2026-12-01",
     "lvl": "amber"
    }
   ],
@@ -701,8 +701,8 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 3,
-   "cur": "승인 6편 연속 발행 (사장님 00:52 지시)",
+   "last_min": 1,
+   "cur": "🚀 D3-20 발행 — 초등돌봄 정부24 한 번에 신청 — 1",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
   },
@@ -710,7 +710,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 59,
+   "last_min": 61,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -755,15 +755,15 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 3,
-   "cur": "승인 6편 연속 발행 (사장님 00:52 지시)",
+   "last_min": 1,
+   "cur": "🚀 D3-20 발행 — 초등돌봄 정부24 한 번에 신청 — 1",
    "lvl": "ok"
   },
   {
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 9,
+   "last_min": 11,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -771,7 +771,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 59,
+   "last_min": 61,
    "cur": "",
    "lvl": "ok"
   },
@@ -779,7 +779,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 57,
+   "last_min": 59,
    "cur": "[이부장 접수 12:16] AM-BO-019 제휴 3건 모델명",
    "lvl": "ok"
   },
@@ -1170,6 +1170,13 @@
   "naver": {
    "done": [
     {
+     "code": "D3-20",
+     "title": "초등돌봄 정부24 한 번에 신청 — 12월 1일 8시부",
+     "url": "https://blog.naver.com/magsori8975/224499622421",
+     "at": "2026-12-01",
+     "who": "lee"
+    },
+    {
      "code": "C1-24",
      "title": "본인부담금 지역 가산분 면제 2027년 1월(예정) —",
      "url": "https://blog.naver.com/magsori8975/224499609162",
@@ -1310,12 +1317,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "D3-20",
-     "title": "초등돌봄 정부24 한 번에 신청 — 12월 1일 8시부"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1971,6 +1973,13 @@
    "who": "lee"
   },
   {
+   "code": "D3-20",
+   "stage": "naver",
+   "at": "2026-12-01 13:15:11",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "C1-21",
    "stage": "threads",
    "at": "",
@@ -2512,8 +2521,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-01 13:13:37",
-  "age_min": 0
+  "at": "2026-12-01 13:14:55",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
