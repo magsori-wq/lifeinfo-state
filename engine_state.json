@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02 03:44:53",
+ "at": "2026-12-02 03:46:53",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,19 +7,19 @@
    {
     "code": "H1-49",
     "title": "2026 예술의전당 제야음악회 12월 31일 22시 —",
-    "min": 529,
+    "min": 531,
     "lvl": "red"
    },
    {
     "code": "F4-41",
     "title": "겨울 국립공원 야영장 문 닫는다 — 12월 1일부터 3",
-    "min": 367,
+    "min": 369,
     "lvl": "red"
    },
    {
     "code": "D5-18",
     "title": "생명안전기본법 12월 3일 시행 — 사고정보 요청 가능",
-    "min": 79,
+    "min": 81,
     "lvl": "amber"
    }
   ],
@@ -581,19 +581,19 @@
   {
    "p": 1,
    "what": "사장님 결재 대기 H1-49 2026 예술의전당 제야음악회 12월 31일 22시 —",
-   "min": 529,
+   "min": 531,
    "owner": "사장님"
   },
   {
    "p": 1,
    "what": "사장님 결재 대기 F4-41 겨울 국립공원 야영장 문 닫는다 — 12월 1일부터 3",
-   "min": 367,
+   "min": 369,
    "owner": "사장님"
   },
   {
    "p": 1,
    "what": "사장님 결재 대기 D5-18 생명안전기본법 12월 3일 시행 — 사고정보 요청 가능",
-   "min": 79,
+   "min": 81,
    "owner": "사장님"
   },
   {
@@ -748,7 +748,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 16,
+   "last_min": 0,
    "cur": "🚀 E4-17 발행 — KT 휴대폰 일시정지 요금 12월 7일",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -757,7 +757,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 501,
+   "last_min": 503,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -797,7 +797,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 16,
+   "last_min": 0,
    "cur": "🚀 E4-17 발행 — KT 휴대폰 일시정지 요금 12월 7일",
    "lvl": "ok"
   },
@@ -805,7 +805,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 3,
-   "last_min": 126,
+   "last_min": 128,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -813,7 +813,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 501,
+   "last_min": 503,
    "cur": "",
    "lvl": "ok"
   },
@@ -821,7 +821,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 185,
+   "last_min": 187,
    "cur": "[이부장 접수 00:39] 이대리 루틴10 지시문 보강(씨앗 ",
    "lvl": "ok"
   },
@@ -1074,16 +1074,16 @@
   "naver": {
    "done": [
     {
-     "code": "D2-23",
-     "title": "긴급차량 양보 안 하면 벌점 10점 — 1월 1일 아니",
-     "url": "https://blog.naver.com/magsori8975/224500586975",
+     "code": "H1-50",
+     "title": "보험 판매수수료 한도 2027년 1월 강화 — 12월·",
+     "url": "https://blog.naver.com/magsori8975/224500595541",
      "at": "2026-12-02",
      "who": "lee"
     },
     {
-     "code": "H1-50",
-     "title": "보험 판매수수료 한도 2027년 1월 강화 — 12월·",
-     "url": "https://blog.naver.com/magsori8975/224500595541",
+     "code": "D2-23",
+     "title": "긴급차량 양보 안 하면 벌점 10점 — 1월 1일 아니",
+     "url": "https://blog.naver.com/magsori8975/224500586975",
      "at": "2026-12-02",
      "who": "lee"
     },
@@ -1242,16 +1242,16 @@
   "insta": {
    "done": [
     {
-     "code": "D2-23",
-     "title": "긴급차량 양보 안 하면 벌점 10점 — 1월 1일 아니",
-     "url": "https://www.instagram.com/p/Dgam3HQE8Oj/",
+     "code": "H1-50",
+     "title": "보험 판매수수료 한도 2027년 1월 강화 — 12월·",
+     "url": "https://www.instagram.com/p/DgapF2iE-6V/",
      "at": "2026-12-02",
      "who": "lee"
     },
     {
-     "code": "H1-50",
-     "title": "보험 판매수수료 한도 2027년 1월 강화 — 12월·",
-     "url": "https://www.instagram.com/p/DgapF2iE-6V/",
+     "code": "D2-23",
+     "title": "긴급차량 양보 안 하면 벌점 10점 — 1월 1일 아니",
+     "url": "https://www.instagram.com/p/Dgam3HQE8Oj/",
      "at": "2026-12-02",
      "who": "lee"
     },
@@ -1410,16 +1410,16 @@
   "threads": {
    "done": [
     {
-     "code": "D2-23",
-     "title": "긴급차량 양보 안 하면 벌점 10점 — 1월 1일 아니",
-     "url": "https://www.threads.com/@magsori8975/post/DganP6HkpJt",
+     "code": "H1-50",
+     "title": "보험 판매수수료 한도 2027년 1월 강화 — 12월·",
+     "url": "https://www.threads.com/@magsori8975/post/Dgapbjtkpj6",
      "at": "2026-12-02",
      "who": "lee"
     },
     {
-     "code": "H1-50",
-     "title": "보험 판매수수료 한도 2027년 1월 강화 — 12월·",
-     "url": "https://www.threads.com/@magsori8975/post/Dgapbjtkpj6",
+     "code": "D2-23",
+     "title": "긴급차량 양보 안 하면 벌점 10점 — 1월 1일 아니",
+     "url": "https://www.threads.com/@magsori8975/post/DganP6HkpJt",
      "at": "2026-12-02",
      "who": "lee"
     },
@@ -1671,31 +1671,31 @@
    "who": "lee"
   },
   {
-   "code": "D2-23",
-   "stage": "blog",
-   "at": "",
-   "src": "pub_dates(날짜뿐)"
-  },
-  {
    "code": "H1-50",
    "stage": "naver",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
+   "at": "2026-12-02 03:46:35",
+   "src": "now_log 게시 URL",
    "who": "lee"
   },
   {
    "code": "H1-50",
    "stage": "insta",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
+   "at": "2026-12-02 03:46:35",
+   "src": "now_log 게시 URL",
    "who": "lee"
   },
   {
    "code": "H1-50",
    "stage": "threads",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
+   "at": "2026-12-02 03:46:35",
+   "src": "now_log 게시 URL",
    "who": "lee"
+  },
+  {
+   "code": "D2-23",
+   "stage": "blog",
+   "at": "",
+   "src": "pub_dates(날짜뿐)"
   }
  ],
  "approvals": [
@@ -2051,8 +2051,8 @@
   "stale": 0,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-02 03:42:37",
-  "age_min": 2
+  "at": "2026-12-02 03:45:09",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
