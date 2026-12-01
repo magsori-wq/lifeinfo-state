@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 13:16:20",
+ "at": "2026-12-01 13:18:22",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,20 +11,19 @@
     "code": "D3-20",
     "title": "초등돌봄 정부24 한 번에 신청 — 12월 1일 8시부",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": "lee"
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-01",
@@ -701,7 +700,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 1,
+   "last_min": 0,
    "cur": "🚀 D3-20 발행 — 초등돌봄 정부24 한 번에 신청 — 1",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -710,7 +709,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 61,
+   "last_min": 63,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -755,7 +754,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 1,
+   "last_min": 0,
    "cur": "🚀 D3-20 발행 — 초등돌봄 정부24 한 번에 신청 — 1",
    "lvl": "ok"
   },
@@ -763,7 +762,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 11,
+   "last_min": 13,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -771,7 +770,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 61,
+   "last_min": 63,
    "cur": "",
    "lvl": "ok"
   },
@@ -779,7 +778,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 59,
+   "last_min": 61,
    "cur": "[이부장 접수 12:16] AM-BO-019 제휴 3건 모델명",
    "lvl": "ok"
   },
@@ -1322,6 +1321,13 @@
   "insta": {
    "done": [
     {
+     "code": "D3-20",
+     "title": "초등돌봄 정부24 한 번에 신청 — 12월 1일 8시부",
+     "url": "https://www.instagram.com/p/DgZGZggEUtS/",
+     "at": "2026-12-01",
+     "who": "lee"
+    },
+    {
      "code": "C1-24",
      "title": "본인부담금 지역 가산분 면제 2027년 1월(예정) —",
      "url": "https://www.instagram.com/p/DgZFiqEEbH3/",
@@ -1462,12 +1468,7 @@
      "who": ""
     }
    ],
-   "wait": [
-    {
-     "code": "D3-20",
-     "title": "초등돌봄 정부24 한 번에 신청 — 12월 1일 8시부"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -1976,6 +1977,13 @@
    "code": "D3-20",
    "stage": "naver",
    "at": "2026-12-01 13:15:11",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
+   "code": "D3-20",
+   "stage": "insta",
+   "at": "2026-12-01 13:17:24",
    "src": "now_log 게시 URL",
    "who": "lee"
   },
@@ -2521,7 +2529,7 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-01 13:14:55",
+  "at": "2026-12-01 13:17:04",
   "age_min": 1
  },
  "design_signals": [
