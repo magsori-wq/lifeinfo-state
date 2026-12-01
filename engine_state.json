@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 13:03:10",
+ "at": "2026-12-01 13:05:04",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,24 +11,24 @@
     "code": "C1-24",
     "title": "본인부담금 지역 가산분 면제 2027년 1월(예정) —",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-01",
-    "last_at": "",
+    "last_at": "2026-12-01",
     "lvl": "amber"
    },
    {
@@ -645,8 +645,8 @@
    "who": "3.세션",
    "kind": "글감",
    "ran": true,
-   "at": "12:43",
-   "note": "12:36 부족분 실측: A3-20 추천 등록(중복 🟢0.38, A1-30 drop) · 후보 F4-41 등록(🟡0.50 F4",
+   "at": "13:04",
+   "note": "중복 원인(실측): A3-20 두 줄 = 백그라운드 add(bn8p8hzz4)가 실제로는 성공(exit 0·[제안 등록] 확인",
    "today": 28,
    "order": null,
    "lvl": "ok"
@@ -711,7 +711,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 10,
+   "last_min": -1,
    "cur": "🚀 C1-24 발행 — 본인부담금 지역 가산분 면제 2027년",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -720,7 +720,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 48,
+   "last_min": 50,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -765,7 +765,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 10,
+   "last_min": -1,
    "cur": "🚀 C1-24 발행 — 본인부담금 지역 가산분 면제 2027년",
    "lvl": "ok"
   },
@@ -773,7 +773,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 19,
+   "last_min": 0,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -781,7 +781,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 48,
+   "last_min": 50,
    "cur": "",
    "lvl": "ok"
   },
@@ -789,7 +789,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 46,
+   "last_min": 48,
    "cur": "[이부장 접수 12:16] AM-BO-019 제휴 3건 모델명",
    "lvl": "ok"
   },
@@ -1179,6 +1179,13 @@
   "naver": {
    "done": [
     {
+     "code": "C1-24",
+     "title": "본인부담금 지역 가산분 면제 2027년 1월(예정) —",
+     "url": "https://blog.naver.com/magsori8975/224499609162",
+     "at": "2026-12-01",
+     "who": "lee"
+    },
+    {
      "code": "D3-19",
      "title": "카드포인트 지역사랑상품권 전환 2027년 5월 개통 목",
      "url": "https://blog.naver.com/magsori8975/224499505111",
@@ -1313,10 +1320,6 @@
     }
    ],
    "wait": [
-    {
-     "code": "C1-24",
-     "title": "본인부담금 지역 가산분 면제 2027년 1월(예정) —"
-    },
     {
      "code": "D3-20",
      "title": "초등돌봄 정부24 한 번에 신청 — 12월 1일 8시부"
@@ -1957,6 +1960,13 @@
    "src": "topicprop 선별"
   },
   {
+   "code": "C1-24",
+   "stage": "naver",
+   "at": "2026-12-01 13:05:09",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "C1-21",
    "stage": "threads",
    "at": "",
@@ -2491,8 +2501,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-01 12:59:37",
-  "age_min": 3
+  "at": "2026-12-01 13:04:27",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
