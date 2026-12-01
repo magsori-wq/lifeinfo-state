@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 12:45:39",
+ "at": "2026-12-01 12:47:40",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -35,20 +35,19 @@
     "code": "D3-19",
     "title": "카드포인트 지역사랑상품권 전환 2027년 5월 개통 목",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-01",
@@ -721,8 +720,8 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 3,
-   "cur": "승인 6편 연속 발행 (사장님 00:52 지시)",
+   "last_min": 0,
+   "cur": "🚀 D3-19 발행 — 카드포인트 지역사랑상품권 전환 2027",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
   },
@@ -730,7 +729,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 30,
+   "last_min": 32,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -775,15 +774,15 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 3,
-   "cur": "승인 6편 연속 발행 (사장님 00:52 지시)",
+   "last_min": 0,
+   "cur": "🚀 D3-19 발행 — 카드포인트 지역사랑상품권 전환 2027",
    "lvl": "ok"
   },
   {
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -791,15 +790,15 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 30,
+   "last_min": 32,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기",
    "jobs": 0,
-   "last_min": 28,
+   "last_min": 30,
    "cur": "[이부장 접수 12:16] AM-BO-019 제휴 3건 모델명",
    "lvl": "ok"
   },
@@ -1335,6 +1334,13 @@
   "insta": {
    "done": [
     {
+     "code": "D3-19",
+     "title": "카드포인트 지역사랑상품권 전환 2027년 5월 개통 목",
+     "url": "https://www.instagram.com/magsori8975/p/DgZC7_4kSZ2/",
+     "at": "2026-12-01",
+     "who": ""
+    },
+    {
      "code": "H1-48",
      "title": "이호선 상담소 방청 신청 12월 9일 마감 — 녹화 1",
      "url": "https://www.instagram.com/magsori8975/p/DgZCXtdEWyR/",
@@ -1465,10 +1471,6 @@
     {
      "code": "C1-24",
      "title": "본인부담금 지역 가산분 면제 2027년 1월(예정) —"
-    },
-    {
-     "code": "D3-19",
-     "title": "카드포인트 지역사랑상품권 전환 2027년 5월 개통 목"
     },
     {
      "code": "D3-20",
@@ -1939,6 +1941,13 @@
    "at": "2026-12-01 12:42:15",
    "src": "now_log 게시 URL",
    "who": "lee"
+  },
+  {
+   "code": "D3-19",
+   "stage": "insta",
+   "at": "2026-12-01 12:47:12",
+   "src": "now_log 게시 URL",
+   "who": ""
   },
   {
    "code": "C1-21",
@@ -2468,8 +2477,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-01 12:44:34",
-  "age_min": 1
+  "at": "2026-12-01 12:46:54",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
