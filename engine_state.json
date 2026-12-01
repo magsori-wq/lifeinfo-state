@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 12:39:00",
+ "at": "2026-12-01 12:41:23",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -731,7 +731,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 2,
+   "last_min": 1,
    "cur": "승인 6편 연속 발행 (사장님 00:52 지시)",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -740,7 +740,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 24,
+   "last_min": 26,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -785,7 +785,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 2,
+   "last_min": 1,
    "cur": "승인 6편 연속 발행 (사장님 00:52 지시)",
    "lvl": "ok"
   },
@@ -793,7 +793,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 4,
+   "last_min": 6,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -801,7 +801,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 24,
+   "last_min": 26,
    "cur": "",
    "lvl": "ok"
   },
@@ -809,7 +809,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 22,
+   "last_min": 24,
    "cur": "[이부장 접수 12:16] AM-BO-019 제휴 3건 모델명",
    "lvl": "ok"
   },
@@ -1471,6 +1471,13 @@
   "threads": {
    "done": [
     {
+     "code": "E4-17",
+     "title": "KT 휴대폰 일시정지 요금 12월 7일부터 월 4,40",
+     "url": "https://www.threads.com/@magsori8975/post/DgZBn-RAdnH",
+     "at": "2026-12-01",
+     "who": "lee"
+    },
+    {
      "code": "C1-21",
      "title": "림카토주·하임파지 12월 1일 급여 — 누가 해당되나 ",
      "url": "https://www.threads.com/@magsori8975/post/DgZA4azAYna",
@@ -1481,13 +1488,6 @@
      "code": "D3-18",
      "title": "정부24 혜택알리미 자동 신청 시작 — 19개 중 부산",
      "url": "https://www.threads.com/@magsori8975/post/DgY-fDKgUGD",
-     "at": "2026-12-01",
-     "who": "lee"
-    },
-    {
-     "code": "E4-17",
-     "title": "KT 휴대폰 일시정지 요금 12월 7일부터 월 4,40",
-     "url": "https://www.threads.com/@magsori8975/post/DgZBn-RAdnH",
      "at": "2026-12-01",
      "who": "lee"
     },
@@ -1904,6 +1904,13 @@
    "src": "topicprop 제안"
   },
   {
+   "code": "E4-17",
+   "stage": "threads",
+   "at": "2026-12-01 12:39:38",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "C1-21",
    "stage": "threads",
    "at": "",
@@ -1946,13 +1953,6 @@
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
-  },
-  {
-   "code": "E4-17",
-   "stage": "threads",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": "lee"
   },
   {
    "code": "E4-17",
@@ -2415,8 +2415,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-01 12:35:48",
-  "age_min": 3
+  "at": "2026-12-01 12:40:48",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
