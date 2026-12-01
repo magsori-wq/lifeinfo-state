@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02 04:22:34",
+ "at": "2026-12-02 04:24:35",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,19 +7,19 @@
    {
     "code": "H1-49",
     "title": "2026 예술의전당 제야음악회 12월 31일 22시 —",
-    "min": 567,
+    "min": 569,
     "lvl": "red"
    },
    {
     "code": "F4-41",
     "title": "겨울 국립공원 야영장 문 닫는다 — 12월 1일부터 3",
-    "min": 405,
+    "min": 407,
     "lvl": "red"
    },
    {
     "code": "D5-18",
     "title": "생명안전기본법 12월 3일 시행 — 사고정보 요청 가능",
-    "min": 116,
+    "min": 118,
     "lvl": "amber"
    }
   ],
@@ -30,20 +30,19 @@
     "code": "A1-29",
     "title": "메가스터디 무료 인강 1년 — 도약ON 학습지원 12월",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": "lee"
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-02",
@@ -577,19 +576,19 @@
   {
    "p": 1,
    "what": "사장님 결재 대기 H1-49 2026 예술의전당 제야음악회 12월 31일 22시 —",
-   "min": 567,
+   "min": 569,
    "owner": "사장님"
   },
   {
    "p": 1,
    "what": "사장님 결재 대기 F4-41 겨울 국립공원 야영장 문 닫는다 — 12월 1일부터 3",
-   "min": 405,
+   "min": 407,
    "owner": "사장님"
   },
   {
    "p": 1,
    "what": "사장님 결재 대기 D5-18 생명안전기본법 12월 3일 시행 — 사고정보 요청 가능",
-   "min": 116,
+   "min": 118,
    "owner": "사장님"
   },
   {
@@ -738,7 +737,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 3,
+   "last_min": 0,
    "cur": "🚀 E4-17 발행 — KT 휴대폰 일시정지 요금 12월 7일",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -747,7 +746,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 539,
+   "last_min": 541,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -789,7 +788,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 3,
+   "last_min": 0,
    "cur": "🚀 E4-17 발행 — KT 휴대폰 일시정지 요금 12월 7일",
    "lvl": "ok"
   },
@@ -797,7 +796,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 3,
-   "last_min": 164,
+   "last_min": 166,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -805,7 +804,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 539,
+   "last_min": 541,
    "cur": "",
    "lvl": "ok"
   },
@@ -813,7 +812,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 223,
+   "last_min": 225,
    "cur": "[이부장 접수 00:39] 이대리 루틴10 지시문 보강(씨앗 ",
    "lvl": "ok"
   },
@@ -1240,6 +1239,13 @@
   "insta": {
    "done": [
     {
+     "code": "A1-29",
+     "title": "메가스터디 무료 인강 1년 — 도약ON 학습지원 12월",
+     "url": "https://www.instagram.com/p/DgauAQDk85I/",
+     "at": "2026-12-02",
+     "who": "lee"
+    },
+    {
      "code": "H1-50",
      "title": "보험 판매수수료 한도 2027년 1월 강화 — 12월·",
      "url": "https://www.instagram.com/p/DgapF2iE-6V/",
@@ -1401,12 +1407,7 @@
      "who": ""
     }
    ],
-   "wait": [
-    {
-     "code": "A1-29",
-     "title": "메가스터디 무료 인강 1년 — 도약ON 학습지원 12월"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -1699,6 +1700,13 @@
    "code": "A1-29",
    "stage": "naver",
    "at": "2026-12-02 04:18:36",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
+   "code": "A1-29",
+   "stage": "insta",
+   "at": "2026-12-02 04:24:31",
    "src": "now_log 게시 URL",
    "who": "lee"
   },
@@ -2095,8 +2103,8 @@
   "stale": 0,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-02 04:19:08",
-  "age_min": 3
+  "at": "2026-12-02 04:24:13",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
