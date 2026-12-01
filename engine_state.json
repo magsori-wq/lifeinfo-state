@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01 13:27:21",
+ "at": "2026-12-01 13:29:57",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -697,7 +697,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "✍️ C1-26 초안 — 도수치료 2027년 1월부터 달라진다",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -706,7 +706,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 72,
+   "last_min": 75,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -751,7 +751,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "✍️ C1-26 초안 — 도수치료 2027년 1월부터 달라진다",
    "lvl": "ok"
   },
@@ -759,7 +759,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 22,
+   "last_min": 25,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -767,7 +767,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 72,
+   "last_min": 75,
    "cur": "",
    "lvl": "ok"
   },
@@ -775,7 +775,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 70,
+   "last_min": 73,
    "cur": "[이부장 접수 12:16] AM-BO-019 제휴 3건 모델명",
    "lvl": "ok"
   },
@@ -2537,7 +2537,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-01 13:24:54",
-  "age_min": 2
+  "age_min": 5
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2644,11 +2644,11 @@
  "fired": [
   {
    "day": "2026-12-01",
-   "total": 215,
+   "total": 217,
    "kinds": [
     [
      "REPORT_UNACKED",
-     46
+     47
     ],
     [
      "TOWER_OWED",
@@ -2660,7 +2660,7 @@
     ],
     [
      "ASIDE_ALERT",
-     19
+     20
     ],
     [
      "NEW_BOSS_ITEM",
