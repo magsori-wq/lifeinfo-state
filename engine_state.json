@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02 12:00:14",
+ "at": "2026-12-02 12:02:36",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -847,7 +847,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 3,
+   "last_min": 1,
    "cur": "🚀 D3-21 발행 — 은퇴자마을 입주 자격은 만 55세 이상",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -856,7 +856,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 997,
+   "last_min": 999,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -903,7 +903,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 3,
+   "last_min": 1,
    "cur": "🚀 D3-21 발행 — 은퇴자마을 입주 자격은 만 55세 이상",
    "lvl": "ok"
   },
@@ -911,15 +911,15 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 5,
-   "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
+   "last_min": 1,
+   "cur": "📊 크리에이터 어드바이저 유입·관심사 매일 갱신 (3. 상시)",
    "lvl": "ok"
   },
   {
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 997,
+   "last_min": 999,
    "cur": "",
    "lvl": "ok"
   },
@@ -927,7 +927,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 173,
+   "last_min": 175,
    "cur": "⏸ 사용량 한도로 빈칸 메우기 보류 — 09:07 주간 전체 ",
    "lvl": "ok"
   },
@@ -1451,6 +1451,13 @@
   "insta": {
    "done": [
     {
+     "code": "D3-21",
+     "title": "은퇴자마을 입주 자격은 만 55세 이상·중위소득 200",
+     "url": "https://www.instagram.com/magsori8975/p/DgbiU0SEefs/",
+     "at": "2026-12-02",
+     "who": "lee"
+    },
+    {
      "code": "F4-41",
      "title": "겨울 국립공원 야영장 문 닫는다 — 12월 1일부터 3",
      "url": "https://www.instagram.com/p/Dga6i4-k86o/",
@@ -1489,13 +1496,6 @@
      "code": "D2-23",
      "title": "긴급차량 양보 안 하면 벌점 10점 — 1월 1일 아니",
      "url": "https://www.instagram.com/p/Dgam3HQE8Oj/",
-     "at": "2026-12-02",
-     "who": "lee"
-    },
-    {
-     "code": "D3-21",
-     "title": "은퇴자마을 입주 자격은 만 55세 이상·중위소득 200",
-     "url": "https://www.instagram.com/magsori8975/p/DgbiU0SEefs/",
      "at": "2026-12-02",
      "who": "lee"
     },
@@ -2112,6 +2112,13 @@
    "who": "lee"
   },
   {
+   "code": "D3-21",
+   "stage": "insta",
+   "at": "2026-12-02 12:00:42",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "A1-29",
    "stage": "blog",
    "at": "",
@@ -2122,13 +2129,6 @@
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
-  },
-  {
-   "code": "D3-21",
-   "stage": "insta",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": "lee"
   },
   {
    "code": "D3-21",
@@ -2524,7 +2524,7 @@
   "bad": 1,
   "na": 0,
   "at": "2026-12-02 12:00:01",
-  "age_min": 0
+  "age_min": 2
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2632,7 +2632,7 @@
  "fired": [
   {
    "day": "2026-12-02",
-   "total": 150,
+   "total": 151,
    "kinds": [
     [
      "REPORT_UNACKED",
