@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 03:01:19",
+ "at": "2026-12-03 03:03:35",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,7 +7,7 @@
    {
     "code": "B3-09",
     "title": "배우자 기본공제 소득요건 300만원 가결, 총급여 75",
-    "min": 0,
+    "min": 2,
     "lvl": "ok"
    }
   ],
@@ -751,7 +751,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 10,
+   "last_min": 12,
    "cur": "📝 기존 글 핵심 15편 실전 Q&A 보강(사장님 12-02 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -760,7 +760,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1898,
+   "last_min": 1900,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -799,7 +799,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 10,
+   "last_min": 12,
    "cur": "📝 기존 글 핵심 15편 실전 Q&A 보강(사장님 12-02 ",
    "lvl": "ok"
   },
@@ -807,7 +807,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 69,
+   "last_min": 71,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -815,7 +815,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1898,
+   "last_min": 1900,
    "cur": "",
    "lvl": "ok"
   },
@@ -823,7 +823,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 22,
+   "last_min": 24,
    "cur": "이부장 ack rb4b64d — 02:2x 커밋 8eba8d9",
    "lvl": "ok"
   },
@@ -2038,8 +2038,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-03 02:57:47",
-  "age_min": 3
+  "at": "2026-12-03 03:01:43",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2147,11 +2147,11 @@
  "fired": [
   {
    "day": "2026-12-03",
-   "total": 66,
+   "total": 70,
    "kinds": [
     [
      "REPORT_UNACKED",
-     17
+     18
     ],
     [
      "TOWER_OWED",
@@ -2166,6 +2166,10 @@
      4
     ],
     [
+     "NEW_BOSS_ITEM",
+     3
+    ],
+    [
      "RLOG_BLOCKED_STALE",
      3
     ],
@@ -2175,10 +2179,6 @@
     ],
     [
      "LEDGER_DRIFT",
-     2
-    ],
-    [
-     "NEW_BOSS_ITEM",
      2
     ]
    ]
