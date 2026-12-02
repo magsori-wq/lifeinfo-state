@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02 11:57:50",
+ "at": "2026-12-02 12:00:14",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -35,20 +35,19 @@
     "code": "D3-21",
     "title": "은퇴자마을 입주 자격은 만 55세 이상·중위소득 200",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": "lee"
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-02",
@@ -848,7 +847,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "🚀 D3-21 발행 — 은퇴자마을 입주 자격은 만 55세 이상",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -857,7 +856,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 994,
+   "last_min": 997,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -904,7 +903,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "🚀 D3-21 발행 — 은퇴자마을 입주 자격은 만 55세 이상",
    "lvl": "ok"
   },
@@ -912,7 +911,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 2,
+   "last_min": 5,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -920,7 +919,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 994,
+   "last_min": 997,
    "cur": "",
    "lvl": "ok"
   },
@@ -928,7 +927,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 170,
+   "last_min": 173,
    "cur": "⏸ 사용량 한도로 빈칸 메우기 보류 — 09:07 주간 전체 ",
    "lvl": "ok"
   },
@@ -1494,6 +1493,13 @@
      "who": "lee"
     },
     {
+     "code": "D3-21",
+     "title": "은퇴자마을 입주 자격은 만 55세 이상·중위소득 200",
+     "url": "https://www.instagram.com/magsori8975/p/DgbiU0SEefs/",
+     "at": "2026-12-02",
+     "who": "lee"
+    },
+    {
      "code": "E4-18",
      "title": "생활무전기 12월 31일 종료 아니다 — 2032년까지",
      "url": "https://www.instagram.com/p/DgaruEDk4ZR/",
@@ -1645,10 +1651,6 @@
     {
      "code": "C1-27",
      "title": "거동 불편한 중증장애인 집에서 재활치료 — 12월 1일"
-    },
-    {
-     "code": "D3-21",
-     "title": "은퇴자마을 입주 자격은 만 55세 이상·중위소득 200"
     },
     {
      "code": "E1-06",
@@ -2123,6 +2125,13 @@
   },
   {
    "code": "D3-21",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
+   "code": "D3-21",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -2510,12 +2519,12 @@
  "exec_error": "",
  "reflect": {
   "state": "bad",
-  "ok": 5,
+  "ok": 6,
   "stale": 0,
-  "bad": 2,
+  "bad": 1,
   "na": 0,
-  "at": "2026-12-02 11:54:42",
-  "age_min": 3
+  "at": "2026-12-02 12:00:01",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
