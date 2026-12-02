@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 02:26:35",
+ "at": "2026-12-03 02:29:30",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -744,7 +744,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 0,
+   "last_min": 3,
    "cur": "📝 기존 글 핵심 15편 실전 Q&A 보강(사장님 12-02 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -753,7 +753,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1863,
+   "last_min": 1866,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -791,7 +791,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 0,
+   "last_min": 3,
    "cur": "📝 기존 글 핵심 15편 실전 Q&A 보강(사장님 12-02 ",
    "lvl": "ok"
   },
@@ -799,7 +799,7 @@
    "who": "3.세션",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 2,
-   "last_min": 34,
+   "last_min": 37,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -807,16 +807,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1863,
+   "last_min": 1866,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "⏸ 대기(남의 차례)",
+   "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 6,
-   "cur": "⏸ 대기 02:2x — aroma-sp030-upd-1203 ",
+   "last_min": 0,
+   "cur": "✅ AM-SP-030 12/2 준PO 결과 업데이트 박스 라이",
    "lvl": "ok"
   },
   {
@@ -2014,8 +2014,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-03 02:16:57",
-  "age_min": 9
+  "at": "2026-12-03 02:27:14",
+  "age_min": 2
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2123,7 +2123,7 @@
  "fired": [
   {
    "day": "2026-12-03",
-   "total": 57,
+   "total": 59,
    "kinds": [
     [
      "REPORT_UNACKED",
@@ -2131,14 +2131,14 @@
     ],
     [
      "TOWER_OWED",
-     13
-    ],
-    [
-     "ASIDE_ALERT",
-     4
+     14
     ],
     [
      "CHKMON_REPORT",
+     5
+    ],
+    [
+     "ASIDE_ALERT",
      4
     ],
     [
