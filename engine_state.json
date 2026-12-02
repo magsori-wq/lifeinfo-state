@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 01:51:14",
+ "at": "2026-12-03 01:53:12",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -689,8 +689,8 @@
    "who": "3.세션",
    "kind": "글감",
    "ran": true,
-   "at": "01:46",
-   "note": "피드 재확인 + 변경기록(revlog after)",
+   "at": "01:51",
+   "note": "⏸ C·D·E·F·G·H 부족분 재탐색(01:50 이부장 접수 반영, B 건너뜀): C 독감 무료접종 '26-'27 — KDC",
    "today": 1,
    "order": null,
    "lvl": "ok"
@@ -755,7 +755,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 17,
+   "last_min": 19,
    "cur": "🚀 A2-44 발행 — 농식품바우처 신청 12월 11일 마감,",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -764,7 +764,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1828,
+   "last_min": 1830,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -802,7 +802,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 17,
+   "last_min": 19,
    "cur": "🚀 A2-44 발행 — 농식품바우처 신청 12월 11일 마감,",
    "lvl": "ok"
   },
@@ -810,7 +810,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 10,
+   "last_min": 1,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -818,7 +818,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1828,
+   "last_min": 1830,
    "cur": "",
    "lvl": "ok"
   },
@@ -826,7 +826,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 19,
+   "last_min": 21,
    "cur": "▶ 12-03 01:40 루틴10 보충: SP-030 준PO ",
    "lvl": "ok"
   },
@@ -1973,7 +1973,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-03 01:47:03",
-  "age_min": 4
+  "age_min": 6
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2081,11 +2081,11 @@
  "fired": [
   {
    "day": "2026-12-03",
-   "total": 38,
+   "total": 41,
    "kinds": [
     [
      "REPORT_UNACKED",
-     10
+     12
     ],
     [
      "TOWER_OWED",
@@ -2094,6 +2094,10 @@
     [
      "CHKMON_REPORT",
      4
+    ],
+    [
+     "ASIDE_ALERT",
+     2
     ],
     [
      "LANE_IDLE",
@@ -2106,10 +2110,6 @@
     [
      "RLOG_BLOCKED_STALE",
      2
-    ],
-    [
-     "ASIDE_ALERT",
-     1
     ],
     [
      "ASIDE_DRAFT",
