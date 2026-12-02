@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 06:03:23",
+ "at": "2026-12-03 06:06:07",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,7 +7,7 @@
    {
     "code": "C1-25",
     "title": "금연 상담전화 무료? 보건소·병원·캠프 비교 (2026",
-    "min": 30,
+    "min": 33,
     "lvl": "amber"
    }
   ],
@@ -684,7 +684,7 @@
   {
    "p": 1,
    "what": "사장님 결재 대기 C1-25 금연 상담전화 무료? 보건소·병원·캠프 비교 (2026",
-   "min": 30,
+   "min": 33,
    "owner": "사장님"
   },
   {
@@ -917,7 +917,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 0,
+   "last_min": 1,
    "cur": "시험 블로그 생성(AC-15)",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -926,7 +926,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2080,
+   "last_min": 2083,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -967,7 +967,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 0,
+   "last_min": 1,
    "cur": "시험 블로그 생성(AC-15)",
    "lvl": "ok"
   },
@@ -975,7 +975,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 54,
+   "last_min": 57,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -983,7 +983,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2080,
+   "last_min": 2083,
    "cur": "",
    "lvl": "ok"
   },
@@ -991,7 +991,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 13,
+   "last_min": 16,
    "cur": "[이부장 접수 05:49] AM-PE-027 결재 카드 상정·",
    "lvl": "ok"
   },
@@ -2385,12 +2385,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 6,
-  "stale": 1,
+  "ok": 5,
+  "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-03 05:52:28",
-  "age_min": 10
+  "at": "2026-12-03 06:06:15",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2498,7 +2498,7 @@
  "fired": [
   {
    "day": "2026-12-03",
-   "total": 152,
+   "total": 155,
    "kinds": [
     [
      "REPORT_UNACKED",
@@ -2506,18 +2506,18 @@
     ],
     [
      "TOWER_OWED",
-     19
+     20
     ],
     [
      "ASIDE_ALERT",
-     14
-    ],
-    [
-     "CHKMON_REPORT",
-     14
+     15
     ],
     [
      "NEW_BOSS_ITEM",
+     15
+    ],
+    [
+     "CHKMON_REPORT",
      14
     ],
     [
