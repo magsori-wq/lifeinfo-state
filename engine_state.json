@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 01:13:11",
+ "at": "2026-12-03 01:15:39",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,7 +9,7 @@
    {
     "code": "A2-44",
     "title": "농식품바우처 신청 12월 11일 마감, 12/12~20",
-    "min": 73,
+    "min": 75,
     "lvl": "red"
    }
   ],
@@ -564,7 +564,7 @@
   {
    "p": 1,
    "what": "결재 뒤 미발행 A2-44 농식품바우처 신청 12월 11일 마감, 12/12~20",
-   "min": 73,
+   "min": 75,
    "owner": "이부장"
   },
   {
@@ -723,18 +723,18 @@
  "drivers": [
   {
    "who": "이과장",
-   "state": "지연·확인 필요",
+   "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 371,
-   "cur": "📝 기존 글 핵심 15편 실전 Q&A 보강(사장님 12-02 ",
-   "lvl": "amber",
+   "last_min": -1,
+   "cur": "🚀 A2-44 발행 — 농식품바우처 신청 12월 11일 마감,",
+   "lvl": "ok",
    "role": "②처리·④발행 운전"
   },
   {
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1790,
+   "last_min": 1792,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -768,17 +768,17 @@
  "units": [
   {
    "who": "이과장",
-   "state": "지연·확인 필요",
+   "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 371,
-   "cur": "📝 기존 글 핵심 15편 실전 Q&A 보강(사장님 12-02 ",
-   "lvl": "amber"
+   "last_min": -1,
+   "cur": "🚀 A2-44 발행 — 농식품바우처 신청 12월 11일 마감,",
+   "lvl": "ok"
   },
   {
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 500,
+   "last_min": 503,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -786,7 +786,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1790,
+   "last_min": 1792,
    "cur": "",
    "lvl": "ok"
   },
@@ -794,7 +794,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 421,
+   "last_min": 423,
    "cur": "⏸ 대기 18:1x — 막힌 것 없음. 점검 17:50까지 정",
    "lvl": "ok"
   },
@@ -1811,13 +1811,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 5,
-  "stale": 2,
-  "bad": 0,
+  "stale": 1,
+  "bad": 1,
   "na": 0,
-  "at": "2026-12-03 01:07:22",
-  "age_min": 5
+  "at": "2026-12-03 01:14:18",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1925,14 +1925,14 @@
  "fired": [
   {
    "day": "2026-12-03",
-   "total": 19,
+   "total": 21,
    "kinds": [
     [
-     "REPORT_UNACKED",
-     6
+     "TOWER_OWED",
+     7
     ],
     [
-     "TOWER_OWED",
+     "REPORT_UNACKED",
      6
     ],
     [
@@ -1948,15 +1948,15 @@
      1
     ],
     [
+     "PUBLISH_RUN_DONE",
+     1
+    ],
+    [
      "RLOG_BLOCKED_STALE",
      1
     ],
     [
      "TOWER_RECOVERED",
-     1
-    ],
-    [
-     "TOWER_STALL",
      1
     ]
    ]
