@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04 06:24:55",
+ "at": "2026-12-04 06:26:58",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -856,7 +856,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 5,
+   "last_min": 1,
    "cur": "✍️ F4-43 초안 — 2026 서울 연말 축제 일정 총정리",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -865,7 +865,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1161,
+   "last_min": 1163,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -904,7 +904,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 5,
+   "last_min": 1,
    "cur": "✍️ F4-43 초안 — 2026 서울 연말 축제 일정 총정리",
    "lvl": "ok"
   },
@@ -912,7 +912,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 14,
+   "last_min": 16,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -920,7 +920,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1161,
+   "last_min": 1163,
    "cur": "",
    "lvl": "ok"
   },
@@ -928,7 +928,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 67,
+   "last_min": 69,
    "cur": "[이부장 접수 05:17] 정정: BO-021 영상 불일치는 ",
    "lvl": "ok"
   },
@@ -1236,16 +1236,16 @@
   "naver": {
    "done": [
     {
-     "code": "F4-42",
-     "title": "반값여행 12월 신청, 며칠 전까지? 지역별 마감 규칙",
-     "url": "https://blog.naver.com/magsori8975/224503466280",
+     "code": "G4-18",
+     "title": "광주 겨울 축제 12/12 어르신 노래자랑 관람, 12",
+     "url": "https://blog.naver.com/magsori8975/224503471106",
      "at": "2026-12-04",
      "who": "lee"
     },
     {
-     "code": "G4-18",
-     "title": "광주 겨울 축제 12/12 어르신 노래자랑 관람, 12",
-     "url": "https://blog.naver.com/magsori8975/224503471106",
+     "code": "F4-42",
+     "title": "반값여행 12월 신청, 며칠 전까지? 지역별 마감 규칙",
+     "url": "https://blog.naver.com/magsori8975/224503466280",
      "at": "2026-12-04",
      "who": "lee"
     },
@@ -1950,17 +1950,17 @@
    "who": "lee"
   },
   {
+   "code": "G4-18",
+   "stage": "naver",
+   "at": "2026-12-04 06:25:33",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "F4-42",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
-  },
-  {
-   "code": "G4-18",
-   "stage": "naver",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": "lee"
   }
  ],
  "approvals": [],
@@ -2320,7 +2320,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-04 06:24:52",
-  "age_min": 0
+  "age_min": 2
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
