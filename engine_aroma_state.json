@@ -1,7 +1,16 @@
 {
- "at": "2026-12-03 08:57:43",
+ "at": "2026-12-03 09:00:09",
  "errors": [],
  "rows": [
+  {
+   "code": "AM-BO-020",
+   "approvals": [],
+   "title": "기프트첫방송전 원작277화",
+   "last_file_at": "2026-12-03 08:59",
+   "stage": "v0",
+   "label": "V0 단계",
+   "detail": "_v0_AM-BO-020_1203.md · REVISE"
+  },
   {
    "code": "AM-DG-026",
    "approvals": [],
@@ -24,19 +33,10 @@
    "code": "AM-SP-031",
    "approvals": [],
    "title": "2026골든글러브포수후보7명",
-   "last_file_at": "2026-12-03 08:56",
+   "last_file_at": "2026-12-03 08:57",
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-SP-031_1203.md · REVISE"
-  },
-  {
-   "code": "AM-BO-020",
-   "approvals": [],
-   "title": "기프트첫방송전 원작277화",
-   "last_file_at": "2026-12-03 08:50",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "1개 파일"
   }
  ],
  "old_inflight": [],
@@ -230,7 +230,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-03 08:57:27",
+   "last_at": "2026-12-03 08:59:57",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -293,7 +293,7 @@
   {
    "name": "aromapv 자동 동기",
    "node": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사)",
-   "last_at": "2026-12-03 08:50",
+   "last_at": "2026-12-03 08:58",
    "src": "webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다)",
    "today_n": null,
    "note": "복사된 미리보기 101개",
@@ -304,37 +304,36 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 7,
-  "cur": "⏳ AM-SP-031 V0 검수 중, AM-BO-020 초안 ",
+  "last_min": 0,
+  "cur": "결재 카드 3건 대기(aroma-pe027-1203 14시 전",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
-  "draft": [
+  "draft": [],
+  "v0": [
    {
     "code": "AM-BO-020",
     "title": "기프트첫방송전 원작277화",
-    "min": 7,
+    "min": 1,
     "lvl": "ok"
-   }
-  ],
-  "v0": [
+   },
    {
     "code": "AM-DG-026",
     "title": "음악영상연말결산4종조건비교",
-    "min": 12,
+    "min": 15,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-027",
     "title": "12월뮤지컬3편비교",
-    "min": 241,
+    "min": 244,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-031",
     "title": "2026골든글러브포수후보7명",
-    "min": 1,
+    "min": 3,
     "lvl": "ok"
    }
   ],
@@ -899,7 +898,7 @@
   "today": "2026-12-03",
   "done_today": 0,
   "published_today": 0,
-  "boss_wait": 2,
+  "boss_wait": 3,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -923,8 +922,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 7,
-   "cur": "⏳ AM-SP-031 V0 검수 중, AM-BO-020 초안 ",
+   "last_min": 0,
+   "cur": "결재 카드 3건 대기(aroma-pe027-1203 14시 전",
    "lvl": "ok"
   },
   {
@@ -938,8 +937,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 7,
-   "cur": "⏳ AM-SP-031 V0 검수 중, AM-BO-020 초안 ",
+   "last_min": 0,
+   "cur": "결재 카드 3건 대기(aroma-pe027-1203 14시 전",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -959,7 +958,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 2건"
+   "state": "결재 대기 3건"
   }
  ],
  "suppliers": [
@@ -967,7 +966,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "08:56",
+   "at": "08:59",
    "today": 5,
    "lvl": "ok",
    "order": null,
@@ -1009,28 +1008,17 @@
    "what": "【권고】AM-DG-026 새 글 발행 승인(디지털·홈판형+검색 요소, 17시 전) 「유튜브 리캡 2026 안뜸? 뮤직은 10시간, 스포티파이는 ",
    "by": "이대리",
    "waited": ""
+  },
+  {
+   "kind": "aroma",
+   "id": "aroma-sp031-1203",
+   "what": "【권고】AM-SP-031 새 글 발행 승인(스포츠·검색형, 17시 전) 「2026 골든글러브 후보 79명 — 포수 7명 중 허인서가 홈런·OPS",
+   "by": "이대리",
+   "waited": ""
   }
  ],
  "edits": [],
  "today_events": [
-  {
-   "code": "AM-SP-030",
-   "stage": "proc",
-   "at": "2026-12-03 01:25:13",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-BO-020",
-   "stage": "proc",
-   "at": "2026-12-03 08:50:05",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-DG-026",
-   "stage": "proc",
-   "at": "2026-12-03 08:44:09",
-   "src": "파일 수정 시각"
-  },
   {
    "code": "AM-PE-027",
    "stage": "proc",
@@ -1038,9 +1026,27 @@
    "src": "파일 수정 시각"
   },
   {
+   "code": "AM-BO-020",
+   "stage": "proc",
+   "at": "2026-12-03 08:58:07",
+   "src": "파일 수정 시각"
+  },
+  {
    "code": "AM-SP-031",
    "stage": "proc",
-   "at": "2026-12-03 08:54:06",
+   "at": "2026-12-03 08:56:48",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-SP-030",
+   "stage": "proc",
+   "at": "2026-12-03 01:25:13",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-026",
+   "stage": "proc",
+   "at": "2026-12-03 08:44:09",
    "src": "파일 수정 시각"
   },
   {
@@ -1083,7 +1089,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-03 08:57:27",
+     "chip": "2026-12-03 08:59:57",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1125,7 +1131,7 @@
     {
      "head": "aromapv 자동 동기",
      "lvl": "ok",
-     "chip": "2026-12-03 08:50",
+     "chip": "2026-12-03 08:58",
      "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 101개"
     }
    ]
