@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 13:38:23",
+ "at": "2026-12-03 13:40:26",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,20 +11,19 @@
     "code": "C1-25",
     "title": "금연 상담전화 무료? 보건소·병원·캠프 비교 (2026",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-03",
@@ -815,7 +814,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "🚀 C1-25 발행 — 금연 상담전화 무료? 보건소·병원·캠프",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -824,7 +823,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 155,
+   "last_min": 157,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -865,7 +864,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "🚀 C1-25 발행 — 금연 상담전화 무료? 보건소·병원·캠프",
    "lvl": "ok"
   },
@@ -873,7 +872,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 82,
+   "last_min": 84,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -881,7 +880,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 155,
+   "last_min": 157,
    "cur": "",
    "lvl": "ok"
   },
@@ -889,7 +888,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "aroma-boxfix-sp025-sp030-1203 알림 재",
    "lvl": "ok"
   },
@@ -1463,6 +1462,13 @@
      "who": ""
     },
     {
+     "code": "C1-25",
+     "title": "금연 상담전화 무료? 보건소·병원·캠프 비교 (2026",
+     "url": "https://www.instagram.com/p/DgeSgFWkd4M/",
+     "at": "2026-12-03",
+     "who": ""
+    },
+    {
      "code": "A1-29",
      "title": "메가스터디 무료 인강 1년 — 도약ON 학습지원 12월",
      "url": "https://www.instagram.com/p/DgauAQDk85I/",
@@ -1638,12 +1644,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "C1-25",
-     "title": "금연 상담전화 무료? 보건소·병원·캠프 비교 (2026"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -2057,6 +2058,13 @@
   },
   {
    "code": "C1-25",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": ""
+  },
+  {
+   "code": "C1-25",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -2433,13 +2441,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 5,
-  "stale": 2,
-  "bad": 0,
+  "stale": 1,
+  "bad": 1,
   "na": 0,
-  "at": "2026-12-03 13:34:34",
-  "age_min": 3
+  "at": "2026-12-03 13:39:37",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
