@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 13:04:42",
+ "at": "2026-12-03 13:06:42",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -837,7 +837,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 25,
+   "last_min": 0,
    "cur": "🚀 C1-25 발행 — 금연 상담전화 무료? 보건소·병원·캠프",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -846,7 +846,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 121,
+   "last_min": 123,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -887,7 +887,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 25,
+   "last_min": 0,
    "cur": "🚀 C1-25 발행 — 금연 상담전화 무료? 보건소·병원·캠프",
    "lvl": "ok"
   },
@@ -895,7 +895,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 48,
+   "last_min": 50,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -903,7 +903,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 121,
+   "last_min": 123,
    "cur": "",
    "lvl": "ok"
   },
@@ -911,7 +911,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 11,
+   "last_min": 13,
    "cur": "⏸ 대기 — 결재 aroma-boxfix-sp025-sp030",
    "lvl": "ok"
   },
@@ -2478,7 +2478,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-03 13:02:20",
-  "age_min": 2
+  "age_min": 4
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2587,7 +2587,7 @@
  "fired": [
   {
    "day": "2026-12-03",
-   "total": 289,
+   "total": 290,
    "kinds": [
     [
      "REPORT_UNACKED",
