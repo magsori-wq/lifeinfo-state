@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 12:40:03",
+ "at": "2026-12-03 12:42:01",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -826,7 +826,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "🚀 C1-25 발행 — 금연 상담전화 무료? 보건소·병원·캠프",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -835,7 +835,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 96,
+   "last_min": 98,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -876,7 +876,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "🚀 C1-25 발행 — 금연 상담전화 무료? 보건소·병원·캠프",
    "lvl": "ok"
   },
@@ -884,7 +884,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 23,
+   "last_min": 25,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -892,16 +892,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 96,
+   "last_min": 98,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
    "state": "현장(진행)",
-   "jobs": 0,
-   "last_min": 7,
-   "cur": "⚠ 게시 이상(12:45): SP-031 본문 끝부분(출처 상",
+   "jobs": 1,
+   "last_min": 9,
+   "cur": "[문의·지시 아님 12:42] 12:32 게시 이상(SP-03",
    "lvl": "ok"
   },
   {
@@ -2454,12 +2454,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 6,
-  "stale": 1,
+  "ok": 5,
+  "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-03 12:34:37",
-  "age_min": 5
+  "at": "2026-12-03 12:40:20",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2568,11 +2568,11 @@
  "fired": [
   {
    "day": "2026-12-03",
-   "total": 281,
+   "total": 282,
    "kinds": [
     [
      "REPORT_UNACKED",
-     53
+     54
     ],
     [
      "TOWER_OWED",
