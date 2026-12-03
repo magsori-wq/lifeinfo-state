@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04 06:55:17",
+ "at": "2026-12-04 06:57:36",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,20 +11,19 @@
     "code": "H1-51",
     "title": "유튜브 보험광고 심의필 확인법, 업무광고 첫 제재",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": "lee"
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-04",
@@ -836,7 +835,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 0,
+   "last_min": 3,
    "cur": "✍️ F4-43 초안 — 2026 서울 연말 축제 일정 총정리",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -845,7 +844,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1192,
+   "last_min": 1194,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -886,7 +885,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 0,
+   "last_min": 3,
    "cur": "✍️ F4-43 초안 — 2026 서울 연말 축제 일정 총정리",
    "lvl": "ok"
   },
@@ -894,7 +893,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 44,
+   "last_min": 47,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -902,7 +901,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1192,
+   "last_min": 1194,
    "cur": "",
    "lvl": "ok"
   },
@@ -910,7 +909,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 97,
+   "last_min": 99,
    "cur": "[이부장 접수 05:17] 정정: BO-021 영상 불일치는 ",
    "lvl": "ok"
   },
@@ -1463,6 +1462,13 @@
      "who": "lee"
     },
     {
+     "code": "H1-51",
+     "title": "유튜브 보험광고 심의필 확인법, 업무광고 첫 제재",
+     "url": "https://www.instagram.com/p/DggJQGXk65x/",
+     "at": "2026-12-04",
+     "who": "lee"
+    },
+    {
      "code": "A2-44",
      "title": "농식품바우처 신청 12월 11일 마감, 12/12~20",
      "url": "https://www.instagram.com/p/DgdCaYAk8QF/",
@@ -1652,12 +1658,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "H1-51",
-     "title": "유튜브 보험광고 심의필 확인법, 업무광고 첫 제재"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -2016,6 +2017,13 @@
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
+  },
+  {
+   "code": "H1-51",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
   },
   {
    "code": "H1-51",
@@ -2380,8 +2388,8 @@
   "stale": 0,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-04 06:53:37",
-  "age_min": 1
+  "at": "2026-12-04 06:57:22",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2490,11 +2498,11 @@
  "fired": [
   {
    "day": "2026-12-04",
-   "total": 54,
+   "total": 55,
    "kinds": [
     [
      "REPORT_UNACKED",
-     11
+     12
     ],
     [
      "BOSS_APPROVAL",
