@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04 07:01:55",
+ "at": "2026-12-04 07:04:15",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -834,7 +834,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1198,
+   "last_min": 1201,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -883,7 +883,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 51,
+   "last_min": 53,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -891,7 +891,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1198,
+   "last_min": 1201,
    "cur": "",
    "lvl": "ok"
   },
@@ -899,7 +899,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 104,
+   "last_min": 106,
    "cur": "[이부장 접수 05:17] 정정: BO-021 영상 불일치는 ",
    "lvl": "ok"
   },
@@ -2389,7 +2389,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-04 07:01:50",
-  "age_min": 0
+  "age_min": 2
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2498,7 +2498,7 @@
  "fired": [
   {
    "day": "2026-12-04",
-   "total": 55,
+   "total": 56,
    "kinds": [
     [
      "REPORT_UNACKED",
@@ -2517,12 +2517,12 @@
      4
     ],
     [
-     "PUBLISH_RUN_DONE",
+     "ASIDE_DRAFT",
      4
     ],
     [
-     "ASIDE_DRAFT",
-     3
+     "PUBLISH_RUN_DONE",
+     4
     ],
     [
      "BOSS_REMIND",
