@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 12:06:44",
+ "at": "2026-12-03 12:08:55",
  "errors": [],
  "rows": [
   {
@@ -14,8 +14,8 @@
   {
    "code": "AM-DG-026",
    "approvals": [],
-   "title": "음악영상연말결산4종조건비교",
-   "last_file_at": "2026-12-03 08:45",
+   "title": "seg1",
+   "last_file_at": "2026-12-03 12:07",
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-DG-026_1203.md · PASS"
@@ -24,7 +24,7 @@
    "code": "AM-SP-031",
    "approvals": [],
    "title": "2026골든글러브포수후보7명",
-   "last_file_at": "2026-12-03 08:57",
+   "last_file_at": "2026-12-03 12:06",
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-SP-031_1203.md · REVISE"
@@ -295,7 +295,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 2,
-  "last_min": 116,
+  "last_min": 118,
   "cur": "추가 결재 4건 전달(SP-031·DG-026·BO-020·B",
   "lvl": "ok"
  },
@@ -317,19 +317,19 @@
    {
     "code": "AM-BO-020",
     "title": "기프트첫방송전 원작277화",
-    "min": 166,
+    "min": 168,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-026",
-    "title": "음악영상연말결산4종조건비교",
-    "min": 201,
+    "title": "seg1",
+    "min": 1,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-031",
     "title": "2026골든글러브포수후보7명",
-    "min": 189,
+    "min": 2,
     "lvl": "ok"
    }
   ],
@@ -923,7 +923,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 116,
+   "last_min": 118,
    "cur": "추가 결재 4건 전달(SP-031·DG-026·BO-020·B",
    "lvl": "ok"
   },
@@ -938,7 +938,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 116,
+   "last_min": 118,
    "cur": "추가 결재 4건 전달(SP-031·DG-026·BO-020·B",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -967,7 +967,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "11:50",
+   "at": "12:07",
    "today": 6,
    "lvl": "ok",
    "order": null,
