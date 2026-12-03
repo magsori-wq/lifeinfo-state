@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04 06:50:55",
+ "at": "2026-12-04 06:52:55",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -836,7 +836,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "✍️ F4-43 초안 — 2026 서울 연말 축제 일정 총정리",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -845,7 +845,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1187,
+   "last_min": 1189,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -886,7 +886,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "✍️ F4-43 초안 — 2026 서울 연말 축제 일정 총정리",
    "lvl": "ok"
   },
@@ -894,7 +894,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 40,
+   "last_min": 42,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -902,7 +902,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1187,
+   "last_min": 1189,
    "cur": "",
    "lvl": "ok"
   },
@@ -910,7 +910,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 93,
+   "last_min": 95,
    "cur": "[이부장 접수 05:17] 정정: BO-021 영상 불일치는 ",
    "lvl": "ok"
   },
@@ -2309,12 +2309,12 @@
     "live": null
    },
    "G4-18": {
-    "stage": "attached",
-    "icon": "📝",
-    "label": "원고 부착",
+    "stage": "live",
+    "icon": "✅",
+    "label": "라이브 삽입(네이버)",
     "links": 2,
     "attached": 2,
-    "live": null
+    "live": 2
    },
    "H1-48": {
     "stage": "no_fit",
@@ -2361,7 +2361,7 @@
    "links": 75,
    "unattached": 34,
    "posts_issued": 51,
-   "live_posts": 37
+   "live_posts": 38
   }
  },
  "exec_error": "",
@@ -2372,7 +2372,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-04 06:50:12",
-  "age_min": 0
+  "age_min": 2
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
