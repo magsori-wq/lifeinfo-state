@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 12:04:06",
+ "at": "2026-12-03 12:06:35",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -831,7 +831,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 61,
+   "last_min": 63,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -880,7 +880,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 9,
+   "last_min": 11,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -888,7 +888,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 61,
+   "last_min": 63,
    "cur": "",
    "lvl": "ok"
   },
@@ -896,7 +896,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 113,
+   "last_min": 116,
    "cur": "추가 결재 4건 전달(SP-031·DG-026·BO-020·B",
    "lvl": "ok"
   },
@@ -1653,6 +1653,13 @@
   "threads": {
    "done": [
     {
+     "code": "H1-54",
+     "title": "두번째 시그널 12월 7일 밤 10시 첫방송 — 공식 ",
+     "url": "https://www.threads.com/@magsori8975/post/DgeHMPaAbS2",
+     "at": "2026-12-03",
+     "who": "lee"
+    },
+    {
      "code": "B3-09",
      "title": "배우자 기본공제 소득요건 300만원 가결, 총급여 75",
      "url": "https://www.threads.com/@magsori8975/post/DgdiJONkwKZ",
@@ -1665,13 +1672,6 @@
      "url": "https://www.threads.com/@magsori8975/post/DgdDUQEAaj4",
      "at": "2026-12-03",
      "who": ""
-    },
-    {
-     "code": "H1-54",
-     "title": "두번째 시그널 12월 7일 밤 10시 첫방송 — 공식 ",
-     "url": "https://www.threads.com/@magsori8975/post/DgeHMPaAbS2",
-     "at": "2026-12-03",
-     "who": "lee"
     },
     {
      "code": "A1-29",
@@ -2028,6 +2028,13 @@
    "src": "topicprop 선별"
   },
   {
+   "code": "H1-54",
+   "stage": "threads",
+   "at": "2026-12-03 12:06:17",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "A2-44",
    "stage": "threads",
    "at": "",
@@ -2051,13 +2058,6 @@
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
-  },
-  {
-   "code": "H1-54",
-   "stage": "threads",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": "lee"
   },
   {
    "code": "H1-54",
@@ -2436,7 +2436,7 @@
   "stale": 1,
   "bad": 1,
   "na": 0,
-  "at": "2026-12-03 12:02:56",
+  "at": "2026-12-03 12:04:58",
   "age_min": 1
  },
  "design_signals": [
@@ -2546,7 +2546,7 @@
  "fired": [
   {
    "day": "2026-12-03",
-   "total": 271,
+   "total": 274,
    "kinds": [
     [
      "REPORT_UNACKED",
@@ -2566,7 +2566,7 @@
     ],
     [
      "BOSS_APPROVAL",
-     18
+     21
     ],
     [
      "CHKMON_REPORT",
