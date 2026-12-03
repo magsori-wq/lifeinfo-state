@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 13:58:04",
+ "at": "2026-12-03 14:00:04",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -817,9 +817,9 @@
   {
    "who": "이과장",
    "state": "현장(진행)",
-   "jobs": 8,
-   "last_min": 2,
-   "cur": "🚀 C1-25 발행 — 금연 상담전화 무료? 보건소·병원·캠프",
+   "jobs": 7,
+   "last_min": 0,
+   "cur": "시험 블로그 생성(AC-15)",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
   },
@@ -827,7 +827,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 174,
+   "last_min": 176,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -867,16 +867,16 @@
   {
    "who": "이과장",
    "state": "현장(진행)",
-   "jobs": 8,
-   "last_min": 2,
-   "cur": "🚀 C1-25 발행 — 금연 상담전화 무료? 보건소·병원·캠프",
+   "jobs": 7,
+   "last_min": 0,
+   "cur": "시험 블로그 생성(AC-15)",
    "lvl": "ok"
   },
   {
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 101,
+   "last_min": 103,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -884,16 +884,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 174,
+   "last_min": 176,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
    "state": "현장(진행)",
-   "jobs": 0,
-   "last_min": 7,
-   "cur": "[이부장 접수 13:50] SP-025·SP-030 박스 위치",
+   "jobs": 1,
+   "last_min": 9,
+   "cur": "12-03 재검수 확인 요청(권고): AM-SP-031·AM-",
    "lvl": "ok"
   },
   {
@@ -1654,6 +1654,13 @@
   "threads": {
    "done": [
     {
+     "code": "C1-25",
+     "title": "금연 상담전화 무료? 보건소·병원·캠프 비교 (2026",
+     "url": "https://www.threads.com/@magsori8975/post/DgeUrjEAZYZ",
+     "at": "2026-12-03",
+     "who": "lee"
+    },
+    {
      "code": "H1-54",
      "title": "두번째 시그널 12월 7일 밤 10시 첫방송 — 공식 ",
      "url": "https://www.threads.com/@magsori8975/post/DgeHMPaAbS2",
@@ -1673,13 +1680,6 @@
      "url": "https://www.threads.com/@magsori8975/post/DgdDUQEAaj4",
      "at": "2026-12-03",
      "who": ""
-    },
-    {
-     "code": "C1-25",
-     "title": "금연 상담전화 무료? 보건소·병원·캠프 비교 (2026",
-     "url": "https://www.threads.com/@magsori8975/post/DgeUrjEAZYZ",
-     "at": "2026-12-03",
-     "who": "lee"
     },
     {
      "code": "A1-29",
@@ -2052,6 +2052,13 @@
    "who": ""
   },
   {
+   "code": "C1-25",
+   "stage": "threads",
+   "at": "2026-12-03 13:59:59",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "A2-44",
    "stage": "threads",
    "at": "",
@@ -2069,13 +2076,6 @@
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
-  },
-  {
-   "code": "C1-25",
-   "stage": "threads",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": "lee"
   },
   {
    "code": "C1-25",
@@ -2460,8 +2460,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-03 13:55:59",
-  "age_min": 2
+  "at": "2026-12-03 13:58:15",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
