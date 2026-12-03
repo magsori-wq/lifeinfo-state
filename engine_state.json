@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 13:09:01",
+ "at": "2026-12-03 13:11:02",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -846,7 +846,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 125,
+   "last_min": 127,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -895,7 +895,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 52,
+   "last_min": 54,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -903,7 +903,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 125,
+   "last_min": 127,
    "cur": "",
    "lvl": "ok"
   },
@@ -911,7 +911,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": -1,
+   "last_min": 2,
    "cur": "이부장 ack rc8a83d — 접수. 결재 대기, 새 지시 ",
    "lvl": "ok"
   },
@@ -2478,7 +2478,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-03 13:07:58",
-  "age_min": 1
+  "age_min": 3
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
