@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 05:54:29",
+ "at": "2026-12-05 05:56:28",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -35,24 +35,24 @@
     "code": "F4-44",
     "title": "2027년 공휴일, 3일 이상 연휴 10번 — 연차 며",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-05",
-    "last_at": "",
+    "last_at": "2026-12-05",
     "lvl": "amber"
    }
   ],
@@ -755,7 +755,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 5,
+   "last_min": 7,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -764,7 +764,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2571,
+   "last_min": 2573,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -804,7 +804,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 5,
+   "last_min": 7,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok"
   },
@@ -812,7 +812,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 53,
+   "last_min": 55,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -820,7 +820,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2571,
+   "last_min": 2573,
    "cur": "",
    "lvl": "ok"
   },
@@ -828,7 +828,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "⏸ 대기 — PE-029 쓰레드는 이부장 슬롯(12-05 17",
    "lvl": "ok"
   },
@@ -1094,6 +1094,13 @@
      "who": "lee"
     },
     {
+     "code": "F4-44",
+     "title": "2027년 공휴일, 3일 이상 연휴 10번 — 연차 며",
+     "url": "https://blog.naver.com/magsori8975/224504710093",
+     "at": "2026-12-05",
+     "who": "lee"
+    },
+    {
      "code": "A5-26",
      "title": "청년 첫취업지원제도 2027, 지금 신청할 것은 따로 ",
      "url": "https://blog.naver.com/magsori8975/224503926264",
@@ -1252,10 +1259,6 @@
     {
      "code": "A1-32",
      "title": "2027 농어촌 기본소득 지역, 새로 뽑힌 19개 군은"
-    },
-    {
-     "code": "F4-44",
-     "title": "2027년 공휴일, 3일 이상 연휴 10번 — 연차 며"
     }
    ]
   },
@@ -1706,6 +1709,13 @@
   },
   {
    "code": "F4-44",
+   "stage": "naver",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
+   "code": "F4-44",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -2014,8 +2024,8 @@
   "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-05 05:47:46",
-  "age_min": 6
+  "at": "2026-12-05 05:56:39",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2126,7 +2136,7 @@
  "fired": [
   {
    "day": "2026-12-05",
-   "total": 64,
+   "total": 66,
    "kinds": [
     [
      "BOSS_APPROVAL",
@@ -2134,11 +2144,11 @@
     ],
     [
      "ASIDE_ALERT",
-     10
+     11
     ],
     [
      "REPORT_UNACKED",
-     8
+     9
     ],
     [
      "NEW_BOSS_ITEM",
