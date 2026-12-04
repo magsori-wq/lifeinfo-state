@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04 14:34:26",
+ "at": "2026-12-04 14:36:44",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -900,7 +900,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1651,
+   "last_min": 1653,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -952,7 +952,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 240,
+   "last_min": 242,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -960,7 +960,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1651,
+   "last_min": 1653,
    "cur": "",
    "lvl": "ok"
   },
@@ -968,7 +968,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 0,
+   "last_min": -1,
    "cur": "aroma-threads-pe028-1204 승인 뒤 게시 방",
    "lvl": "ok"
   },
@@ -2850,8 +2850,8 @@
   "stale": 3,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-04 14:28:44",
-  "age_min": 5
+  "at": "2026-12-04 14:34:52",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
