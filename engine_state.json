@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04 15:51:24",
+ "at": "2026-12-04 15:53:13",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -930,7 +930,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 1,
+   "last_min": 0,
    "cur": "🚀 B4-45 발행 — 연말정산 간소화 일괄제공, 1월 19일",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -939,7 +939,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1728,
+   "last_min": 1730,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -984,7 +984,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 1,
+   "last_min": 0,
    "cur": "🚀 B4-45 발행 — 연말정산 간소화 일괄제공, 1월 19일",
    "lvl": "ok"
   },
@@ -992,7 +992,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 2,
+   "last_min": 3,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -1000,7 +1000,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1728,
+   "last_min": 1730,
    "cur": "",
    "lvl": "ok"
   },
@@ -1008,7 +1008,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 72,
+   "last_min": 74,
    "cur": "[이부장 접수 14:38] 첫 편 쓰레드 게시 14:35 보고",
    "lvl": "ok"
   },
@@ -1420,6 +1420,13 @@
   "naver": {
    "done": [
     {
+     "code": "B4-45",
+     "title": "연말정산 간소화 일괄제공, 1월 19일까지 동의 · 안",
+     "url": "https://blog.naver.com/magsori8975/224504078441",
+     "at": "2026-12-04",
+     "who": "lee"
+    },
+    {
      "code": "A5-26",
      "title": "청년 첫취업지원제도 2027, 지금 신청할 것은 따로 ",
      "url": "https://blog.naver.com/magsori8975/224503926264",
@@ -1465,13 +1472,6 @@
      "code": "F4-42",
      "title": "반값여행 12월 신청, 며칠 전까지? 지역별 마감 규칙",
      "url": "https://blog.naver.com/magsori8975/224503466280",
-     "at": "2026-12-04",
-     "who": "lee"
-    },
-    {
-     "code": "B4-45",
-     "title": "연말정산 간소화 일괄제공, 1월 19일까지 동의 · 안",
-     "url": "https://blog.naver.com/magsori8975/224504078441",
      "at": "2026-12-04",
      "who": "lee"
     },
@@ -2437,6 +2437,13 @@
    "src": "now_log 발행 완료"
   },
   {
+   "code": "B4-45",
+   "stage": "naver",
+   "at": "2026-12-04 15:52:18",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "A5-26",
    "stage": "insta",
    "at": "",
@@ -2455,13 +2462,6 @@
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
-  },
-  {
-   "code": "B4-45",
-   "stage": "naver",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": "lee"
   },
   {
    "code": "E4-19",
@@ -2911,13 +2911,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "bad",
+  "state": "stale",
   "ok": 5,
-  "stale": 1,
-  "bad": 1,
+  "stale": 2,
+  "bad": 0,
   "na": 0,
-  "at": "2026-12-04 15:51:14",
-  "age_min": 0
+  "at": "2026-12-04 15:52:02",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
