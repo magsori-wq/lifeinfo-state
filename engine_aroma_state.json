@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04 14:32:23",
+ "at": "2026-12-04 14:34:41",
  "errors": [],
  "rows": [],
  "old_inflight": [],
@@ -101,8 +101,8 @@
     "cards": [
      {
       "id": "aroma-threads-pe028-1204",
-      "state": "todo",
-      "done_at": "",
+      "state": "done",
+      "done_at": "2026-12-04",
       "slot": "",
       "today": true,
       "off": true,
@@ -195,7 +195,7 @@
    {
     "code": "AM-PE-028",
     "slot": "슬롯 시각을 못 읽음",
-    "state": "todo",
+    "state": "done",
     "posted": false,
     "posted_at": "",
     "tz": "",
@@ -224,7 +224,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-04 14:32:15",
+   "last_at": "2026-12-04 14:34:14",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -254,7 +254,7 @@
    "last_at": "2026-12-04 12:00",
    "src": "idaeri_idle_at(공백 알림만)",
    "today_n": 2,
-   "note": "열린 요청 0건",
+   "note": "열린 요청 1건",
    "at_node": ""
   },
   {
@@ -287,22 +287,28 @@
   {
    "name": "aromapv 자동 동기",
    "node": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사)",
-   "last_at": "2026-12-04 01:10",
+   "last_at": "2026-12-04 14:32",
    "src": "webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다)",
    "today_n": null,
-   "note": "복사된 미리보기 107개",
+   "note": "복사된 미리보기 108개",
    "at_node": "boss"
   }
  ],
  "unit": {
   "who": "이대리",
-  "state": "대기",
-  "jobs": 0,
-  "last_min": 554,
-  "cur": "[이부장 접수 05:17] 정정: BO-021 영상 불일치는 ",
+  "state": "현장(진행)",
+  "jobs": 1,
+  "last_min": 0,
+  "cur": "aroma-threads-pe028-1204 승인 뒤 게시 방",
   "lvl": "ok"
  },
- "open_requests": [],
+ "open_requests": [
+  {
+   "id": "idaeri-1204-143420",
+   "text": "aroma-threads-pe028-1204 승인 뒤 게시 방식: 기록(CLAUDE.md)은 이부장이 lifeinfo Aside 대기열로 게시.",
+   "at": "2026-12-04T14:34"
+  }
+ ],
  "nodes": {
   "draft": [],
   "v0": [],
@@ -341,9 +347,14 @@
      "at": "2026-11-20 12:34"
     }
    ],
-   "wait": [],
-   "state": "active",
-   "label": "가동"
+   "wait": [
+    {
+     "code": "AM-PE-028",
+     "title": "AM-PE-028 쓰레드 원고 (제안, 결재 전 · 공유 재개 첫 편 2026-12-04)"
+    }
+   ],
+   "state": "waiting",
+   "label": "대기(승인·게시 전)"
   },
   "naver": {
    "done": [
@@ -907,7 +918,7 @@
   "today": "2026-12-04",
   "done_today": 4,
   "published_today": 4,
-  "boss_wait": 1,
+  "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -929,10 +940,10 @@
  "units": [
   {
    "who": "이대리",
-   "state": "대기",
-   "jobs": 0,
-   "last_min": 554,
-   "cur": "[이부장 접수 05:17] 정정: BO-021 영상 불일치는 ",
+   "state": "현장(진행)",
+   "jobs": 1,
+   "last_min": 0,
+   "cur": "aroma-threads-pe028-1204 승인 뒤 게시 방",
    "lvl": "ok"
   },
   {
@@ -944,10 +955,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "대기",
-   "jobs": 0,
-   "last_min": 554,
-   "cur": "[이부장 접수 05:17] 정정: BO-021 영상 불일치는 ",
+   "state": "현장(진행)",
+   "jobs": 1,
+   "last_min": 0,
+   "cur": "aroma-threads-pe028-1204 승인 뒤 게시 방",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -967,7 +978,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 1건"
+   "state": "대기"
   }
  ],
  "suppliers": [
@@ -1002,17 +1013,15 @@
    ]
   }
  ],
- "approvals": [
-  {
-   "kind": "aroma",
-   "id": "aroma-threads-pe028-1204",
-   "what": "【권고】AM-PE-028 태연 콘서트 글을 @magsori8975 쓰레드에 공유(이대리 게시, 245자, 이미지 없음). 원고: Aroma Ma",
-   "by": "이대리",
-   "waited": ""
-  }
- ],
+ "approvals": [],
  "edits": [],
  "today_events": [
+  {
+   "code": "AM-DG-027",
+   "stage": "proc",
+   "at": "2026-12-04 00:57:06",
+   "src": "파일 수정 시각"
+  },
   {
    "code": "AM-SP-032",
    "stage": "proc",
@@ -1023,12 +1032,6 @@
    "code": "AM-PE-028",
    "stage": "proc",
    "at": "2026-12-04 00:56:04",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-DG-027",
-   "stage": "proc",
-   "at": "2026-12-04 00:57:06",
    "src": "파일 수정 시각"
   },
   {
@@ -1059,6 +1062,12 @@
    "code": "aroma-bo021-mbcaward-1204",
    "stage": "boss",
    "at": "2026-12-04 05:10:05",
+   "src": "결재 커밋 시각"
+  },
+  {
+   "code": "쓰레드 공유 AM-PE-028",
+   "stage": "boss",
+   "at": "2026-12-04 14:33:45",
    "src": "결재 커밋 시각"
   },
   {
@@ -1119,7 +1128,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-04 14:32:15",
+     "chip": "2026-12-04 14:34:14",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1138,7 +1147,7 @@
      "head": "IDAERI_STALL",
      "lvl": "ok",
      "chip": "2026-12-04 12:00",
-     "sub": "요청 → 이행(30분)·활동 공백(09~23시 중 3시간 · 열린 요청 STALL 이 없을 때만 1회) · 출처 idaeri_idle_at(공백 알림만) · 오늘 2회 · 열린 요청 0건"
+     "sub": "요청 → 이행(30분)·활동 공백(09~23시 중 3시간 · 열린 요청 STALL 이 없을 때만 1회) · 출처 idaeri_idle_at(공백 알림만) · 오늘 2회 · 열린 요청 1건"
     },
     {
      "head": "TOWER_OWED",
@@ -1161,8 +1170,8 @@
     {
      "head": "aromapv 자동 동기",
      "lvl": "ok",
-     "chip": "2026-12-04 01:10",
-     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 107개"
+     "chip": "2026-12-04 14:32",
+     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 108개"
     }
    ]
   },
@@ -1180,13 +1189,13 @@
      "head": "② 오늘 슬롯",
      "chip": "1건",
      "lvl": "amber",
-     "sub": "AM-PE-028 서식 밖 — 사람이 확인(원문: 【권고】AM-PE-028 태연 콘서트 글을 @magsori8975 쓰레드에 공유(이대리 게시, 245자, 이미지 없음). 원고: Aroma Mag / 🎤 태연 콘서트 2027, 시야제한석도 일반석과 같은 165,00) · 읽은 값 슬롯 시각을 못 읽음(결재 대기)"
+     "sub": "AM-PE-028 서식 밖 — 사람이 확인(원문: 【권고】AM-PE-028 태연 콘서트 글을 @magsori8975 쓰레드에 공유(이대리 게시, 245자, 이미지 없음). 원고: Aroma Mag / 🎤 태연 콘서트 2027, 시야제한석도 일반석과 같은 165,00) · 읽은 값 슬롯 시각을 못 읽음(승인됨)"
     },
     {
      "head": "③ AM-PE-028",
-     "chip": "결재 대기",
+     "chip": "승인됨·게시 대기",
      "lvl": "amber",
-     "sub": "결재 카드 대기 중 · 원고 12-04 14:32 · 카드 aroma-threads-pe028-1204(todo)"
+     "sub": "승인됨 — 게시 기록 아직 없음 · 원고 12-04 14:32 · 카드 aroma-threads-pe028-1204(done 12-04)"
     },
     {
      "head": "③ AM-SP-020",
