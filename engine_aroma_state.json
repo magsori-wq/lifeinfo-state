@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 04:57:13",
+ "at": "2026-12-05 04:59:27",
  "errors": [],
  "rows": [
   {
@@ -19,15 +19,6 @@
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-PE-029_1204.md · PASS"
-  },
-  {
-   "code": "AM-SP-033",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-05 04:48",
-   "stage": "v0",
-   "label": "V0 단계",
-   "detail": "_v0_AM-SP-033_1204.md · REVISE"
   }
  ],
  "old_inflight": [],
@@ -39,6 +30,15 @@
   }
  ],
  "recent_published": [
+  {
+   "code": "AM-SP-033",
+   "approvals": [],
+   "title": "배드민턴 월드투어 파이널 일정, 안세영 시즌 12번째 우승까지 5경기",
+   "last_file_at": "2026-12-05 04:48",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-05 04:50"
+  },
   {
    "code": "AM-BO-021",
    "approvals": [],
@@ -69,7 +69,7 @@
   {
    "code": "AM-SP-032",
    "approvals": [],
-   "title": "여자농구 순위 공동 1위끼리 12/6 대결 — 상대전적은 삼성생명 2승 0패",
+   "title": "여자농구 순위 신한은행·삼성생명 12/6 대결 — 상대전적 삼성생명 2승 0패",
    "last_file_at": "2026-12-04 21:18",
    "stage": "published",
    "label": "게시됨",
@@ -83,18 +83,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-03 12:20"
-  },
-  {
-   "code": "AM-SP-031",
-   "approvals": [],
-   "title": "2026 골든글러브 후보 79명 — 포수 7명 중 허인서가 홈런·OPS 1위",
-   "last_file_at": "2026-12-03 12:11",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-03 12:13"
   }
  ],
- "published_total": 109,
+ "published_total": 110,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -285,7 +276,7 @@
    "last_at": "",
    "src": "tick owed(aroma 건)",
    "today_n": null,
-   "note": "aroma 건은 울린 적 없음 — 미처리 1건 · 가장 오래된 13분째 (15분 넘으면 경보)",
+   "note": "aroma 건은 울린 적 없음 — 미처리 1건 · 가장 오래된 15분째 (15분 넘으면 경보)",
    "at_node": ""
   },
   {
@@ -293,7 +284,7 @@
    "node": "이대리 🙋·⏸·👤 → 이부장 즉시",
    "last_at": "2026-12-05 04:44:00",
    "src": "now_log(bid=aroma)",
-   "today_n": 5,
+   "today_n": 6,
    "note": "횟수는 전체 세션",
    "at_node": ""
   },
@@ -320,7 +311,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 4,
+  "last_min": 6,
   "cur": "[이부장 답 04:50] 결재 커밋 확인 — sp032u b8",
   "lvl": "ok"
  },
@@ -331,19 +322,13 @@
    {
     "code": "AM-DG-028",
     "title": "올해의게임상2026PS투표",
-    "min": 311,
+    "min": 313,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-029",
     "title": "에이티즈콘서트인천가격총액",
-    "min": 309,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-SP-033",
-    "title": "seg1",
-    "min": 9,
+    "min": 311,
     "lvl": "ok"
    }
   ],
@@ -395,6 +380,11 @@
   "naver": {
    "done": [
     {
+     "code": "AM-SP-033",
+     "title": "배드민턴 월드투어 파이널 일정, 안세영 시즌 12번째 우승까지 5경기",
+     "url": "https://blog.naver.com/aroma-mag/224504694194"
+    },
+    {
      "code": "AM-BO-021",
      "title": "2026 MBC 연기대상 후보 전, 9년 중 6년은 대상작이 올해의 드라마",
      "url": "https://blog.naver.com/aroma-mag/224503450954"
@@ -411,7 +401,7 @@
     },
     {
      "code": "AM-SP-032",
-     "title": "여자농구 순위 공동 1위끼리 12/6 대결 — 상대전적은 삼성생명 2승 0패",
+     "title": "여자농구 순위 신한은행·삼성생명 12/6 대결 — 상대전적 삼성생명 2승 0패",
      "url": "https://blog.naver.com/aroma-mag/224503443526"
     },
     {
@@ -952,8 +942,8 @@
  },
  "kpi": {
   "today": "2026-12-05",
-  "done_today": 0,
-  "published_today": 0,
+  "done_today": 1,
+  "published_today": 1,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -970,7 +960,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 2,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
@@ -978,7 +968,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 4,
+   "last_min": 6,
    "cur": "[이부장 답 04:50] 결재 커밋 확인 — sp032u b8",
    "lvl": "ok"
   },
@@ -993,7 +983,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 4,
+   "last_min": 6,
    "cur": "[이부장 답 04:50] 결재 커밋 확인 — sp032u b8",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1040,7 +1030,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 1편",
+   "made": "오늘 새 글 게시 1편 · 파일이 움직인 글 1편",
    "codes": [
     "AM-SP-033"
    ]
@@ -1078,6 +1068,12 @@
    "stage": "boss",
    "at": "2026-12-05 04:49:40",
    "src": "결재 커밋 시각"
+  },
+  {
+   "code": "AM-SP-033",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1138,13 +1134,13 @@
      "head": "TOWER_OWED",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "이대리 🙋·⏸ → 이부장(15분 안에 처리 기록이 없으면 · 같은 건 30분 간격 재알림) · 출처 tick owed(aroma 건) · aroma 건은 울린 적 없음 — 미처리 1건 · 가장 오래된 13분째 (15분 넘으면 경보)"
+     "sub": "이대리 🙋·⏸ → 이부장(15분 안에 처리 기록이 없으면 · 같은 건 30분 간격 재알림) · 출처 tick owed(aroma 건) · aroma 건은 울린 적 없음 — 미처리 1건 · 가장 오래된 15분째 (15분 넘으면 경보)"
     },
     {
      "head": "ASIDE_ALERT",
      "lvl": "ok",
      "chip": "2026-12-05 04:44:00",
-     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 5회 · 횟수는 전체 세션"
+     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 6회 · 횟수는 전체 세션"
     },
     {
      "head": "ROUTINE_DONE",
@@ -1254,9 +1250,14 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 109편",
+   "title": "✅ 최근 게시 · 전체 110편",
    "empty": "게시 기록 없음",
    "rows": [
+    {
+     "head": "AM-SP-033",
+     "chip": "2026-12-05",
+     "sub": "배드민턴 월드투어 파이널 일정, 안세영 시즌 12번째 우승까지 5경기"
+    },
     {
      "head": "AM-BO-021",
      "chip": "2026-12-04",
@@ -1275,17 +1276,12 @@
     {
      "head": "AM-SP-032",
      "chip": "2026-12-04",
-     "sub": "여자농구 순위 공동 1위끼리 12/6 대결 — 상대전적은 삼성생명 2승 0패"
+     "sub": "여자농구 순위 신한은행·삼성생명 12/6 대결 — 상대전적 삼성생명 2승 0패"
     },
     {
      "head": "AM-BO-020",
      "chip": "2026-12-03",
      "sub": "기프트 드라마 원작 277화, 공식 경기표 첫 상대는 태주공업고"
-    },
-    {
-     "head": "AM-SP-031",
-     "chip": "2026-12-03",
-     "sub": "2026 골든글러브 후보 79명 — 포수 7명 중 허인서가 홈런·OPS 1위"
     }
    ]
   }
