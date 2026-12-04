@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 05:28:39",
+ "at": "2026-12-05 05:30:39",
  "errors": [],
  "rows": [],
  "old_inflight": [],
@@ -101,8 +101,8 @@
     "cards": [
      {
       "id": "aroma-threads-pe029-1205",
-      "state": "todo",
-      "done_at": "",
+      "state": "done",
+      "done_at": "2026-12-05",
       "slot": "",
       "today": true,
       "off": true,
@@ -220,7 +220,7 @@
    {
     "code": "AM-PE-029",
     "slot": "슬롯 시각을 못 읽음",
-    "state": "todo",
+    "state": "done",
     "posted": false,
     "posted_at": "",
     "tz": "",
@@ -249,7 +249,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-05 05:28:25",
+   "last_at": "2026-12-05 05:30:26",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -323,7 +323,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 15,
+  "last_min": 17,
   "cur": "이부장 ack r7db706 — 해결: 결재 커밋 b8dc9a",
   "lvl": "ok"
  },
@@ -372,9 +372,14 @@
      "at": ""
     }
    ],
-   "wait": [],
-   "state": "active",
-   "label": "가동"
+   "wait": [
+    {
+     "code": "AM-PE-029",
+     "title": "AM-PE-029 쓰레드 원고 (제안, 결재 전)"
+    }
+   ],
+   "state": "waiting",
+   "label": "대기(승인·게시 전)"
   },
   "naver": {
    "done": [
@@ -953,7 +958,7 @@
   "today": "2026-12-05",
   "done_today": 3,
   "published_today": 3,
-  "boss_wait": 1,
+  "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -977,7 +982,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 15,
+   "last_min": 17,
    "cur": "이부장 ack r7db706 — 해결: 결재 커밋 b8dc9a",
    "lvl": "ok"
   },
@@ -992,7 +997,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 15,
+   "last_min": 17,
    "cur": "이부장 ack r7db706 — 해결: 결재 커밋 b8dc9a",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1013,7 +1018,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 1건"
+   "state": "대기"
   }
  ],
  "suppliers": [
@@ -1047,15 +1052,7 @@
    ]
   }
  ],
- "approvals": [
-  {
-   "kind": "aroma",
-   "id": "aroma-threads-pe029-1205",
-   "what": "【권고】AM-PE-029 에이티즈 콘서트 글을 @magsori8975 쓰레드에 공유(이대리 게시, 이미지 없음, 시각은 이부장 슬롯). 원고: ",
-   "by": "이대리",
-   "waited": ""
-  }
- ],
+ "approvals": [],
  "edits": [],
  "today_events": [
   {
@@ -1098,6 +1095,12 @@
    "code": "aroma-dg028-goty-1205",
    "stage": "boss",
    "at": "2026-12-05 04:49:40",
+   "src": "결재 커밋 시각"
+  },
+  {
+   "code": "쓰레드 공유 AM-PE-029",
+   "stage": "boss",
+   "at": "2026-12-05 05:29:39",
    "src": "결재 커밋 시각"
   },
   {
@@ -1152,7 +1155,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-05 05:28:25",
+     "chip": "2026-12-05 05:30:26",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1213,13 +1216,13 @@
      "head": "② 오늘 슬롯",
      "chip": "1건",
      "lvl": "amber",
-     "sub": "AM-PE-029 서식 밖 — 사람이 확인(원문: 【권고】AM-PE-029 에이티즈 콘서트 글을 @magsori8975 쓰레드에 공유(이대리 게시, 이미지 없음, 시각은 이부장 슬롯). 원고: 미리보기 그대로. 링크 https://blog.naver.com/arom) · 읽은 값 슬롯 시각을 못 읽음(결재 대기)"
+     "sub": "AM-PE-029 서식 밖 — 사람이 확인(원문: 【권고】AM-PE-029 에이티즈 콘서트 글을 @magsori8975 쓰레드에 공유(이대리 게시, 이미지 없음, 시각은 이부장 슬롯). 원고: 미리보기 그대로. 링크 https://blog.naver.com/arom) · 읽은 값 슬롯 시각을 못 읽음(승인됨)"
     },
     {
      "head": "③ AM-PE-029",
-     "chip": "결재 대기",
+     "chip": "승인됨·게시 대기",
      "lvl": "amber",
-     "sub": "결재 카드 대기 중 · 원고 12-05 05:09 · 카드 aroma-threads-pe029-1205(todo)"
+     "sub": "승인됨 — 게시 기록 아직 없음 · 원고 12-05 05:09 · 카드 aroma-threads-pe029-1205(done 12-05)"
     },
     {
      "head": "③ AM-PE-028",
