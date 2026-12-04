@@ -1,26 +1,7 @@
 {
- "at": "2026-12-05 05:07:59",
+ "at": "2026-12-05 05:10:16",
  "errors": [],
- "rows": [
-  {
-   "code": "AM-DG-028",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-05 05:05",
-   "stage": "v0",
-   "label": "V0 단계",
-   "detail": "_v0_AM-DG-028_1204.md · PASS"
-  },
-  {
-   "code": "AM-PE-029",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-05 05:03",
-   "stage": "v0",
-   "label": "V0 단계",
-   "detail": "_v0_AM-PE-029_1204.md · PASS"
-  }
- ],
+ "rows": [],
  "old_inflight": [],
  "discarded": [
   {
@@ -30,6 +11,24 @@
   }
  ],
  "recent_published": [
+  {
+   "code": "AM-DG-028",
+   "approvals": [],
+   "title": "올해의 게임상 2026 PS 투표, 한글·영문 공지 마감이 다릅니다",
+   "last_file_at": "2026-12-05 05:05",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-05 05:07"
+  },
+  {
+   "code": "AM-PE-029",
+   "approvals": [],
+   "title": "에이티즈 콘서트 가격, 3회 모두 2매씩이면 티켓값 99만~125만4천 원",
+   "last_file_at": "2026-12-05 05:09",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-05 05:04"
+  },
   {
    "code": "AM-SP-033",
    "approvals": [],
@@ -65,27 +64,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-04 04:45"
-  },
-  {
-   "code": "AM-SP-032",
-   "approvals": [],
-   "title": "여자농구 순위 신한은행·삼성생명 12/6 대결 — 상대전적 삼성생명 2승 0패",
-   "last_file_at": "2026-12-04 21:18",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-04 04:41"
-  },
-  {
-   "code": "AM-BO-020",
-   "approvals": [],
-   "title": "기프트 드라마 원작 277화, 공식 경기표 첫 상대는 태주공업고",
-   "last_file_at": "2026-12-03 14:05",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-03 12:20"
   }
  ],
- "published_total": 110,
+ "published_total": 112,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -111,8 +92,27 @@
  },
  "share": {
   "state": "active",
-  "label": "가동 — 최근 7일 안에 원고·결재 움직임(마지막 12-04 14:32)",
+  "label": "가동 — 최근 7일 안에 원고·결재 움직임(마지막 12-05 05:09)",
   "drafts": [
+   {
+    "code": "AM-PE-029",
+    "head": "AM-PE-029 쓰레드 원고 (제안, 결재 전)",
+    "mtime": "2026-12-05 05:09",
+    "cards": [
+     {
+      "id": "aroma-threads-pe029-1205",
+      "state": "todo",
+      "done_at": "",
+      "slot": "",
+      "today": true,
+      "off": true,
+      "mismatch": "",
+      "unread": true,
+      "raw": "【권고】AM-PE-029 에이티즈 콘서트 글을 @magsori8975 쓰레드에 공유(이대리 게시, 이미지 없음, 시각은 이부장 슬롯). 원고: 미리보기 그대로. 링크 https://blog.naver.com/arom"
+     }
+    ],
+    "posted": false
+   },
    {
     "code": "AM-PE-028",
     "head": "AM-PE-028 쓰레드 원고 (제안, 결재 전 · 공유 재개 첫 편 2026-12-04)",
@@ -216,14 +216,26 @@
     "url": "https://www.threads.com/@magsori8975/post/Dgg97amgRAj"
    }
   ],
-  "slots": [],
+  "slots": [
+   {
+    "code": "AM-PE-029",
+    "slot": "슬롯 시각을 못 읽음",
+    "state": "todo",
+    "posted": false,
+    "posted_at": "",
+    "tz": "",
+    "unread": true,
+    "off": true,
+    "raw": "【권고】AM-PE-029 에이티즈 콘서트 글을 @magsori8975 쓰레드에 공유(이대리 게시, 이미지 없음, 시각은 이부장 슬롯). 원고: 미리보기 그대로. 링크 https://blog.naver.com/arom"
+   }
+  ],
   "ledger_last": "2026-12-04 14:35 · AM-PE-028 · https://www.threads.com/@magsori8975/post/Dgg97amgRAj · aroma-threads-pe028-1204 (2e5e03e64)",
   "ledger_unread": 0,
   "ledger_odd": 2
  },
  "threads": {
   "state": "active",
-  "label": "가동 — 최근 7일 안에 원고·결재 움직임(마지막 12-04 14:32)"
+  "label": "가동 — 최근 7일 안에 원고·결재 움직임(마지막 12-05 05:09)"
  },
  "consts": {
   "stall_min": 240,
@@ -284,7 +296,7 @@
    "node": "이대리 🙋·⏸·👤 → 이부장 즉시",
    "last_at": "2026-12-05 04:44:00",
    "src": "now_log(bid=aroma)",
-   "today_n": 7,
+   "today_n": 8,
    "note": "횟수는 전체 세션",
    "at_node": ""
   },
@@ -300,38 +312,25 @@
   {
    "name": "aromapv 자동 동기",
    "node": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사)",
-   "last_at": "2026-12-04 23:46",
+   "last_at": "2026-12-05 05:09",
    "src": "webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다)",
    "today_n": null,
-   "note": "복사된 미리보기 112개",
+   "note": "복사된 미리보기 113개",
    "at_node": "boss"
   }
  ],
  "unit": {
   "who": "이대리",
-  "state": "현장(진행)",
+  "state": "대기(보고 완료·다음 지시 기다림)",
   "jobs": 0,
-  "last_min": 15,
-  "cur": "[이부장 답 04:50] 결재 커밋 확인 — sp032u b8",
+  "last_min": 0,
+  "cur": "✅ 12-05 게시 05:09 마감 — SP-033 22450",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
   "draft": [],
-  "v0": [
-   {
-    "code": "AM-DG-028",
-    "title": "seg1",
-    "min": 2,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-PE-029",
-    "title": "seg1",
-    "min": 4,
-    "lvl": "ok"
-   }
-  ],
+  "v0": [],
   "boss": [],
   "deploy": [],
   "publish": [],
@@ -379,6 +378,16 @@
   },
   "naver": {
    "done": [
+    {
+     "code": "AM-DG-028",
+     "title": "올해의 게임상 2026 PS 투표, 한글·영문 공지 마감이 다릅니다",
+     "url": "https://blog.naver.com/aroma-mag/224504697681"
+    },
+    {
+     "code": "AM-PE-029",
+     "title": "에이티즈 콘서트 가격, 3회 모두 2매씩이면 티켓값 99만~125만4천 원",
+     "url": "https://blog.naver.com/aroma-mag/224504697011"
+    },
     {
      "code": "AM-SP-033",
      "title": "배드민턴 월드투어 파이널 일정, 안세영 시즌 12번째 우승까지 5경기",
@@ -942,9 +951,9 @@
  },
  "kpi": {
   "today": "2026-12-05",
-  "done_today": 1,
-  "published_today": 1,
-  "boss_wait": 0,
+  "done_today": 3,
+  "published_today": 3,
+  "boss_wait": 1,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -960,16 +969,16 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 0,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 15,
-   "cur": "[이부장 답 04:50] 결재 커밋 확인 — sp032u b8",
+   "last_min": 0,
+   "cur": "✅ 12-05 게시 05:09 마감 — SP-033 22450",
    "lvl": "ok"
   },
   {
@@ -981,10 +990,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 15,
-   "cur": "[이부장 답 04:50] 결재 커밋 확인 — sp032u b8",
+   "last_min": 0,
+   "cur": "✅ 12-05 게시 05:09 마감 — SP-033 22450",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1004,7 +1013,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "대기"
+   "state": "결재 대기 1건"
   }
  ],
  "suppliers": [
@@ -1012,7 +1021,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "05:05",
+   "at": "05:09",
    "today": 3,
    "lvl": "ok",
    "order": null,
@@ -1030,7 +1039,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 1편 · 파일이 움직인 글 3편",
+   "made": "오늘 새 글 게시 3편 · 파일이 움직인 글 3편",
    "codes": [
     "AM-DG-028",
     "AM-PE-029",
@@ -1038,19 +1047,27 @@
    ]
   }
  ],
- "approvals": [],
+ "approvals": [
+  {
+   "kind": "aroma",
+   "id": "aroma-threads-pe029-1205",
+   "what": "【권고】AM-PE-029 에이티즈 콘서트 글을 @magsori8975 쓰레드에 공유(이대리 게시, 이미지 없음, 시각은 이부장 슬롯). 원고: ",
+   "by": "이대리",
+   "waited": ""
+  }
+ ],
  "edits": [],
  "today_events": [
-  {
-   "code": "AM-DG-028",
-   "stage": "proc",
-   "at": "2026-12-05 05:05:49",
-   "src": "파일 수정 시각"
-  },
   {
    "code": "AM-PE-029",
    "stage": "proc",
    "at": "2026-12-05 05:03:07",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-028",
+   "stage": "proc",
+   "at": "2026-12-05 05:05:49",
    "src": "파일 수정 시각"
   },
   {
@@ -1082,6 +1099,18 @@
    "stage": "boss",
    "at": "2026-12-05 04:49:40",
    "src": "결재 커밋 시각"
+  },
+  {
+   "code": "AM-DG-028",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
+  },
+  {
+   "code": "AM-PE-029",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   },
   {
    "code": "AM-SP-033",
@@ -1154,7 +1183,7 @@
      "head": "ASIDE_ALERT",
      "lvl": "ok",
      "chip": "2026-12-05 04:44:00",
-     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 7회 · 횟수는 전체 세션"
+     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 8회 · 횟수는 전체 세션"
     },
     {
      "head": "ROUTINE_DONE",
@@ -1165,8 +1194,8 @@
     {
      "head": "aromapv 자동 동기",
      "lvl": "ok",
-     "chip": "2026-12-04 23:46",
-     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 112개"
+     "chip": "2026-12-05 05:09",
+     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 113개"
     }
    ]
   },
@@ -1178,13 +1207,19 @@
      "head": "① 상태",
      "chip": "가동",
      "lvl": "ok",
-     "sub": "가동 — 최근 7일 안에 원고·결재 움직임(마지막 12-04 14:32)"
+     "sub": "가동 — 최근 7일 안에 원고·결재 움직임(마지막 12-05 05:09)"
     },
     {
      "head": "② 오늘 슬롯",
-     "chip": "없음",
-     "lvl": "idle",
-     "sub": "오늘 날짜 결재 카드에 슬롯 시각이 적힌 것 없음"
+     "chip": "1건",
+     "lvl": "amber",
+     "sub": "AM-PE-029 서식 밖 — 사람이 확인(원문: 【권고】AM-PE-029 에이티즈 콘서트 글을 @magsori8975 쓰레드에 공유(이대리 게시, 이미지 없음, 시각은 이부장 슬롯). 원고: 미리보기 그대로. 링크 https://blog.naver.com/arom) · 읽은 값 슬롯 시각을 못 읽음(결재 대기)"
+    },
+    {
+     "head": "③ AM-PE-029",
+     "chip": "결재 대기",
+     "lvl": "amber",
+     "sub": "결재 카드 대기 중 · 원고 12-05 05:09 · 카드 aroma-threads-pe029-1205(todo)"
     },
     {
      "head": "③ AM-PE-028",
@@ -1264,9 +1299,19 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 110편",
+   "title": "✅ 최근 게시 · 전체 112편",
    "empty": "게시 기록 없음",
    "rows": [
+    {
+     "head": "AM-DG-028",
+     "chip": "2026-12-05",
+     "sub": "올해의 게임상 2026 PS 투표, 한글·영문 공지 마감이 다릅니다"
+    },
+    {
+     "head": "AM-PE-029",
+     "chip": "2026-12-05",
+     "sub": "에이티즈 콘서트 가격, 3회 모두 2매씩이면 티켓값 99만~125만4천 원"
+    },
     {
      "head": "AM-SP-033",
      "chip": "2026-12-05",
@@ -1286,16 +1331,6 @@
      "head": "AM-PE-028",
      "chip": "2026-12-04",
      "sub": "태연 콘서트 2027 일부 좌석은 판매 보류, 12월 중순 이후 오픈 여부 결정"
-    },
-    {
-     "head": "AM-SP-032",
-     "chip": "2026-12-04",
-     "sub": "여자농구 순위 신한은행·삼성생명 12/6 대결 — 상대전적 삼성생명 2승 0패"
-    },
-    {
-     "head": "AM-BO-020",
-     "chip": "2026-12-03",
-     "sub": "기프트 드라마 원작 277화, 공식 경기표 첫 상대는 태주공업고"
     }
    ]
   }
