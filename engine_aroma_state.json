@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 14:37:22",
+ "at": "2026-12-05 14:39:45",
  "errors": [],
  "rows": [
   {
@@ -306,7 +306,7 @@
    "node": "이대리 🙋·⏸·👤 → 이부장 즉시",
    "last_at": "2026-12-05 14:29:08",
    "src": "now_log(bid=aroma)",
-   "today_n": 25,
+   "today_n": 27,
    "note": "횟수는 전체 세션",
    "at_node": ""
   },
@@ -333,7 +333,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 1,
-  "last_min": 0,
+  "last_min": 2,
   "cur": "AM-BO-022 사진판: CP 카드 aroma-bo022-p",
   "lvl": "ok"
  },
@@ -350,7 +350,7 @@
    {
     "code": "AM-BO-022",
     "title": "굿파트너2시청률 시즌1비교",
-    "min": 13,
+    "min": 15,
     "lvl": "ok"
    }
   ],
@@ -1005,7 +1005,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "AM-BO-022 사진판: CP 카드 aroma-bo022-p",
    "lvl": "ok"
   },
@@ -1020,7 +1020,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "AM-BO-022 사진판: CP 카드 aroma-bo022-p",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1088,15 +1088,15 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-DG-028",
-   "stage": "proc",
-   "at": "2026-12-05 05:05:49",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-SP-033",
    "stage": "proc",
    "at": "2026-12-05 04:48:45",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-028",
+   "stage": "proc",
+   "at": "2026-12-05 05:05:49",
    "src": "파일 수정 시각"
   },
   {
@@ -1236,7 +1236,7 @@
      "head": "ASIDE_ALERT",
      "lvl": "ok",
      "chip": "2026-12-05 14:29:08",
-     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 25회 · 횟수는 전체 세션"
+     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 27회 · 횟수는 전체 세션"
     },
     {
      "head": "ROUTINE_DONE",
