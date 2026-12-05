@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 16:24:53",
+ "at": "2026-12-05 16:27:07",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,7 +9,7 @@
    {
     "code": "C4-15",
     "title": "연속혈당측정기 지원, 2형 당뇨도 받나 — 중증이면 1",
-    "min": 3,
+    "min": 6,
     "lvl": "ok"
    }
   ],
@@ -806,7 +806,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "🚀 C4-15 발행 — 연속혈당측정기 지원, 2형 당뇨도 받나",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -815,7 +815,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3201,
+   "last_min": 3204,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -858,7 +858,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "🚀 C4-15 발행 — 연속혈당측정기 지원, 2형 당뇨도 받나",
    "lvl": "ok"
   },
@@ -866,7 +866,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 94,
+   "last_min": 96,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -874,7 +874,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3201,
+   "last_min": 3204,
    "cur": "",
    "lvl": "ok"
   },
@@ -882,7 +882,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 7,
+   "last_min": 9,
    "cur": "이부장 ack r4f398d — 16:11 접수, 17:07 ",
    "lvl": "ok"
   },
@@ -2245,7 +2245,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-05 16:24:55",
-  "age_min": 0
+  "age_min": 2
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2356,7 +2356,7 @@
  "fired": [
   {
    "day": "2026-12-05",
-   "total": 178,
+   "total": 179,
    "kinds": [
     [
      "ASIDE_ALERT",
@@ -2379,12 +2379,12 @@
      8
     ],
     [
-     "CONFIRM_BACKLOG",
+     "BOSS_REMIND",
      7
     ],
     [
-     "BOSS_REMIND",
-     6
+     "CONFIRM_BACKLOG",
+     7
     ],
     [
      "TOWER_OWED",
