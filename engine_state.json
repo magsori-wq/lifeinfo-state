@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 15:53:28",
+ "at": "2026-12-05 15:55:48",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -781,7 +781,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 9,
+   "last_min": 12,
    "cur": "✍️ C4-15 초안 — 중증 2형 당뇨도 연 418만 원 —",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -790,7 +790,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3170,
+   "last_min": 3172,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -832,7 +832,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 9,
+   "last_min": 12,
    "cur": "✍️ C4-15 초안 — 중증 2형 당뇨도 연 418만 원 —",
    "lvl": "ok"
   },
@@ -840,7 +840,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 63,
+   "last_min": 65,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -848,7 +848,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3170,
+   "last_min": 3172,
    "cur": "",
    "lvl": "ok"
   },
@@ -856,8 +856,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 4,
-   "cur": "⚠ SP-033 박스 반영 지연 — 승인 확인(c397fb84",
+   "last_min": 1,
+   "cur": "[이부장 접수 15:54] SP-033 박스 반영 Aside ",
    "lvl": "ok"
   },
   {
@@ -2199,12 +2199,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 4,
-  "stale": 3,
+  "ok": 5,
+  "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-05 15:46:07",
-  "age_min": 7
+  "at": "2026-12-05 15:55:11",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2315,7 +2315,7 @@
  "fired": [
   {
    "day": "2026-12-05",
-   "total": 163,
+   "total": 165,
    "kinds": [
     [
      "ASIDE_ALERT",
@@ -2327,7 +2327,7 @@
     ],
     [
      "REPORT_UNACKED",
-     21
+     23
     ],
     [
      "NEW_BOSS_ITEM",
