@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 08:43:43",
+ "at": "2026-12-06 08:46:25",
  "errors": [],
  "rows": [
   {
@@ -12,19 +12,19 @@
    "detail": "_v0_AM-DG-029_20261206.md · PASS"
   },
   {
+   "code": "AM-PE-030",
+   "approvals": [],
+   "title": "영화폭설100만짱구차이",
+   "last_file_at": "2026-12-06 08:46",
+   "stage": "v0",
+   "label": "V0 단계",
+   "detail": "_v0_AM-PE-030_20261206.md · REVISE"
+  },
+  {
    "code": "AM-BO-023",
    "approvals": [],
    "title": "신인감독김연경2 9회현대건설",
    "last_file_at": "2026-12-06 08:43",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "1개 파일"
-  },
-  {
-   "code": "AM-PE-030",
-   "approvals": [],
-   "title": "영화폭설100만짱구차이",
-   "last_file_at": "2026-12-06 08:34",
    "stage": "draft",
    "label": "초안",
    "detail": "1개 파일"
@@ -280,7 +280,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-06 08:43:35",
+   "last_at": "2026-12-06 08:46:05",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -310,7 +310,7 @@
    "last_at": "2026-12-05 22:17",
    "src": "idaeri_idle_at(공백 알림만)",
    "today_n": 0,
-   "note": "열린 요청 0건",
+   "note": "열린 요청 1건",
    "at_node": ""
   },
   {
@@ -352,31 +352,31 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "대기",
-  "jobs": 0,
-  "last_min": 183,
-  "cur": "이부장 ack rb29ec4 — 재알림 확인. 정정판 arom",
+  "state": "현장(진행)",
+  "jobs": 1,
+  "last_min": 0,
+  "cur": "닐슨 시청률 사용 결정: CP 결재함 카드 상정 권고(이미 게",
   "lvl": "ok"
  },
- "open_requests": [],
+ "open_requests": [
+  {
+   "id": "idaeri-1206-084537",
+   "text": "닐슨 시청률 사용 결정: CP 결재함 카드 상정 권고(이미 게시된 AM-BO-022 처리 포함, 권고·근거·위험)",
+   "at": "2026-12-06T08:45"
+  }
+ ],
  "nodes": {
   "draft": [
    {
     "code": "AM-BO-023",
     "title": "신인감독김연경2 9회현대건설",
-    "min": 0,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-PE-030",
-    "title": "영화폭설100만짱구차이",
-    "min": 9,
+    "min": 3,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-034",
     "title": "삼성썬더스13승5시즌비교",
-    "min": 0,
+    "min": 3,
     "lvl": "ok"
    }
   ],
@@ -384,7 +384,13 @@
    {
     "code": "AM-DG-029",
     "title": "닌텐도팝업잠실부산비교",
-    "min": 6,
+    "min": 9,
+    "lvl": "ok"
+   },
+   {
+    "code": "AM-PE-030",
+    "title": "영화폭설100만짱구차이",
+    "min": 0,
     "lvl": "ok"
    }
   ],
@@ -1037,16 +1043,16 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 0,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
   {
    "who": "이대리",
-   "state": "대기",
-   "jobs": 0,
-   "last_min": 183,
-   "cur": "이부장 ack rb29ec4 — 재알림 확인. 정정판 arom",
+   "state": "현장(진행)",
+   "jobs": 1,
+   "last_min": 0,
+   "cur": "닐슨 시청률 사용 결정: CP 결재함 카드 상정 권고(이미 게",
    "lvl": "ok"
   },
   {
@@ -1058,10 +1064,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "대기",
-   "jobs": 0,
-   "last_min": 183,
-   "cur": "이부장 ack rb29ec4 — 재알림 확인. 정정판 arom",
+   "state": "현장(진행)",
+   "jobs": 1,
+   "last_min": 0,
+   "cur": "닐슨 시청률 사용 결정: CP 결재함 카드 상정 권고(이미 게",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1089,7 +1095,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "08:43",
+   "at": "08:46",
    "today": 5,
    "lvl": "ok",
    "order": null,
@@ -1136,12 +1142,6 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-SP-030",
-   "stage": "proc",
-   "at": "2026-12-06 05:24:41",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-SP-034",
    "stage": "proc",
    "at": "2026-12-06 08:41:39",
@@ -1163,6 +1163,12 @@
    "code": "AM-BO-023",
    "stage": "proc",
    "at": "2026-12-06 08:41:39",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-SP-030",
+   "stage": "proc",
+   "at": "2026-12-06 05:24:41",
    "src": "파일 수정 시각"
   },
   {
@@ -1211,7 +1217,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-06 08:43:35",
+     "chip": "2026-12-06 08:46:05",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1230,7 +1236,7 @@
      "head": "IDAERI_STALL",
      "lvl": "ok",
      "chip": "2026-12-05 22:17",
-     "sub": "요청 → 이행(30분)·활동 공백(09~23시 중 3시간 · 열린 요청 STALL 이 없을 때만 1회) · 출처 idaeri_idle_at(공백 알림만) · 오늘 0회 · 열린 요청 0건"
+     "sub": "요청 → 이행(30분)·활동 공백(09~23시 중 3시간 · 열린 요청 STALL 이 없을 때만 1회) · 출처 idaeri_idle_at(공백 알림만) · 오늘 0회 · 열린 요청 1건"
     },
     {
      "head": "TOWER_OWED",
