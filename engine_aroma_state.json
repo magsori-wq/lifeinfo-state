@@ -1,17 +1,7 @@
 {
- "at": "2026-12-05 14:48:30",
+ "at": "2026-12-05 14:51:00",
  "errors": [],
- "rows": [
-  {
-   "code": "AM-BO-022",
-   "approvals": [],
-   "title": "굿파트너2시청률 시즌1비교",
-   "last_file_at": "2026-12-05 14:24",
-   "stage": "v0",
-   "label": "V0 단계",
-   "detail": "_v0_AM-BO-022_20261205.md · REVISE"
-  }
- ],
+ "rows": [],
  "old_inflight": [],
  "discarded": [
   {
@@ -21,6 +11,15 @@
   }
  ],
  "recent_published": [
+  {
+   "code": "AM-BO-022",
+   "approvals": [],
+   "title": "굿파트너2 시청률 5회 10.5% 자체 최고, 시즌1 5회는 12.1%였다",
+   "last_file_at": "2026-12-05 14:24",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-05 14:36"
+  },
   {
    "code": "AM-DG-028",
    "approvals": [],
@@ -65,18 +64,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-04 04:50"
-  },
-  {
-   "code": "AM-PE-028",
-   "approvals": [],
-   "title": "태연 콘서트 2027 일부 좌석은 판매 보류, 12월 중순 이후 오픈 여부 결정",
-   "last_file_at": "2026-12-04 14:32",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-04 04:45"
   }
  ],
- "published_total": 112,
+ "published_total": 113,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -333,7 +323,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 1,
-  "last_min": 1,
+  "last_min": 3,
   "cur": "AM-BO-022 사진판: CP 카드 aroma-bo022-p",
   "lvl": "ok"
  },
@@ -346,14 +336,7 @@
  ],
  "nodes": {
   "draft": [],
-  "v0": [
-   {
-    "code": "AM-BO-022",
-    "title": "굿파트너2시청률 시즌1비교",
-    "min": 24,
-    "lvl": "ok"
-   }
-  ],
+  "v0": [],
   "boss": [],
   "deploy": [],
   "publish": [],
@@ -406,6 +389,11 @@
   },
   "naver": {
    "done": [
+    {
+     "code": "AM-BO-022",
+     "title": "굿파트너2 시청률 5회 10.5% 자체 최고, 시즌1 5회는 12.1%였다",
+     "url": "https://blog.naver.com/aroma-mag/224505068755"
+    },
     {
      "code": "AM-DG-028",
      "title": "올해의 게임상 2026 PS 투표, 한글·영문 공지 마감이 다릅니다",
@@ -979,8 +967,8 @@
  },
  "kpi": {
   "today": "2026-12-05",
-  "done_today": 3,
-  "published_today": 3,
+  "done_today": 4,
+  "published_today": 4,
   "boss_wait": 1,
   "incidents_by_code": {
    "0": 0,
@@ -997,7 +985,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 1,
+  "age_min": 2,
   "lvl": "ok"
  },
  "units": [
@@ -1005,7 +993,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "AM-BO-022 사진판: CP 카드 aroma-bo022-p",
    "lvl": "ok"
   },
@@ -1020,7 +1008,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "AM-BO-022 사진판: CP 카드 aroma-bo022-p",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1067,7 +1055,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 3편 · 파일이 움직인 글 4편",
+   "made": "오늘 새 글 게시 4편 · 파일이 움직인 글 4편",
    "codes": [
     "AM-BO-022",
     "AM-DG-028",
@@ -1088,27 +1076,27 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-DG-028",
-   "stage": "proc",
-   "at": "2026-12-05 05:05:49",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-SP-033",
    "stage": "proc",
    "at": "2026-12-05 04:48:45",
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-BO-022",
-   "stage": "proc",
-   "at": "2026-12-05 08:35:50",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-PE-029",
    "stage": "proc",
    "at": "2026-12-05 05:03:07",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-028",
+   "stage": "proc",
+   "at": "2026-12-05 05:05:49",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-022",
+   "stage": "proc",
+   "at": "2026-12-05 08:35:50",
    "src": "파일 수정 시각"
   },
   {
@@ -1152,6 +1140,12 @@
    "stage": "boss",
    "at": "2026-12-05 14:09:40",
    "src": "결재 커밋 시각"
+  },
+  {
+   "code": "AM-BO-022",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   },
   {
    "code": "AM-DG-028",
@@ -1352,9 +1346,14 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 112편",
+   "title": "✅ 최근 게시 · 전체 113편",
    "empty": "게시 기록 없음",
    "rows": [
+    {
+     "head": "AM-BO-022",
+     "chip": "2026-12-05",
+     "sub": "굿파트너2 시청률 5회 10.5% 자체 최고, 시즌1 5회는 12.1%였다"
+    },
     {
      "head": "AM-DG-028",
      "chip": "2026-12-05",
@@ -1379,11 +1378,6 @@
      "head": "AM-DG-027",
      "chip": "2026-12-04",
      "sub": "PS 포탈 플레이어 378,000원, PS5 없이 1년 쓰면 549,000원"
-    },
-    {
-     "head": "AM-PE-028",
-     "chip": "2026-12-04",
-     "sub": "태연 콘서트 2027 일부 좌석은 판매 보류, 12월 중순 이후 오픈 여부 결정"
     }
    ]
   }
