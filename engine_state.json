@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 15:33:17",
+ "at": "2026-12-05 15:34:31",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -774,7 +774,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 2,
+   "last_min": 3,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -783,7 +783,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3150,
+   "last_min": 3151,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -825,7 +825,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 2,
+   "last_min": 3,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok"
   },
@@ -833,7 +833,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 43,
+   "last_min": 44,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -841,16 +841,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3150,
+   "last_min": 3151,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 0,
-   "cur": "이부장 ack rcd5418 — 카드는 사장님 결재함에 있음 ",
+   "last_min": 1,
+   "cur": "⏸ 대기 — aroma-sp033-draw-1205 승인(wa",
    "lvl": "ok"
   },
   {
@@ -2191,7 +2191,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-05 15:28:58",
-  "age_min": 4
+  "age_min": 5
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2302,7 +2302,7 @@
  "fired": [
   {
    "day": "2026-12-05",
-   "total": 157,
+   "total": 158,
    "kinds": [
     [
      "ASIDE_ALERT",
@@ -2310,7 +2310,7 @@
     ],
     [
      "BOSS_APPROVAL",
-     22
+     23
     ],
     [
      "REPORT_UNACKED",
