@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 15:45:01",
+ "at": "2026-12-05 15:47:00",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -781,7 +781,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "✍️ C4-15 초안 — 중증 2형 당뇨도 연 418만 원 —",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -790,7 +790,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3161,
+   "last_min": 3163,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -832,7 +832,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "✍️ C4-15 초안 — 중증 2형 당뇨도 연 418만 원 —",
    "lvl": "ok"
   },
@@ -840,7 +840,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 54,
+   "last_min": 56,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -848,7 +848,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3161,
+   "last_min": 3163,
    "cur": "",
    "lvl": "ok"
   },
@@ -856,7 +856,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 11,
+   "last_min": 13,
    "cur": "⏸ 대기 — aroma-sp033-draw-1205 승인(wa",
    "lvl": "ok"
   },
@@ -2203,8 +2203,8 @@
   "stale": 3,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-05 15:42:07",
-  "age_min": 2
+  "at": "2026-12-05 15:46:07",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2315,7 +2315,7 @@
  "fired": [
   {
    "day": "2026-12-05",
-   "total": 161,
+   "total": 163,
    "kinds": [
     [
      "ASIDE_ALERT",
@@ -2327,7 +2327,7 @@
     ],
     [
      "REPORT_UNACKED",
-     20
+     21
     ],
     [
      "NEW_BOSS_ITEM",
@@ -2346,7 +2346,7 @@
      6
     ],
     [
-     "PUBLISH_RUN_DONE",
+     "CODE_UNVERIFIED",
      5
     ]
    ]
