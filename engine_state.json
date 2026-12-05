@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05 21:31:36",
+ "at": "2026-12-05 21:34:11",
  "nodes": {
   "draft": [],
   "v0": [
    {
     "code": "H1-55",
     "title": "다자녀 고속도로 통행료 할인 신청, 2자녀 10%·3자",
-    "min": 1291,
+    "min": 1294,
     "lvl": "red"
    }
   ],
@@ -657,7 +657,7 @@
   {
    "p": 1,
    "what": "V0 지연 H1-55 다자녀 고속도로 통행료 할인 신청, 2자녀 10%·3자",
-   "min": 1291,
+   "min": 1294,
    "owner": "이부장"
   },
   {
@@ -881,7 +881,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 0,
+   "last_min": 3,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -890,7 +890,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3508,
+   "last_min": 3511,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -934,7 +934,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 0,
+   "last_min": 3,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok"
   },
@@ -942,7 +942,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 8,
+   "last_min": 10,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -950,7 +950,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3508,
+   "last_min": 3511,
    "cur": "",
    "lvl": "ok"
   },
@@ -958,7 +958,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 120,
+   "last_min": 122,
    "cur": "[이부장 접수 19:31] 19:15 sp030u3 V0 재검",
    "lvl": "ok"
   },
@@ -2348,9 +2348,9 @@
     "live": null
    },
    "H1-55": {
-    "stage": "none",
-    "icon": "⬜",
-    "label": "미조사",
+    "stage": "no_fit",
+    "icon": "☑️",
+    "label": "붙일 것 없음",
     "links": 0,
     "attached": 0,
     "live": null
@@ -2366,12 +2366,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 6,
-  "stale": 1,
+  "ok": 5,
+  "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-05 21:27:38",
-  "age_min": 3
+  "at": "2026-12-05 21:33:52",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2482,11 +2482,11 @@
  "fired": [
   {
    "day": "2026-12-05",
-   "total": 244,
+   "total": 246,
    "kinds": [
     [
      "ASIDE_ALERT",
-     52
+     53
     ],
     [
      "REPORT_UNACKED",
