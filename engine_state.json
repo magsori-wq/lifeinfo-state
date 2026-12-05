@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 16:07:07",
+ "at": "2026-12-05 16:09:49",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -792,7 +792,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 7,
+   "last_min": 10,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -801,7 +801,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3184,
+   "last_min": 3186,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -843,7 +843,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 7,
+   "last_min": 10,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok"
   },
@@ -851,7 +851,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 76,
+   "last_min": 79,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -859,16 +859,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3184,
+   "last_min": 3186,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 12,
-   "cur": "[이부장 접수 15:54] SP-033 박스 반영 Aside ",
+   "last_min": 1,
+   "cur": "⏸ AM-SP-033 조 추첨 박스(승인 완료) 미반영 — 1",
    "lvl": "ok"
   },
   {
@@ -2210,12 +2210,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 5,
-  "stale": 2,
+  "ok": 4,
+  "stale": 3,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-05 15:55:11",
-  "age_min": 11
+  "at": "2026-12-05 16:09:54",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2326,11 +2326,11 @@
  "fired": [
   {
    "day": "2026-12-05",
-   "total": 169,
+   "total": 171,
    "kinds": [
     [
      "ASIDE_ALERT",
-     37
+     38
     ],
     [
      "BOSS_APPROVAL",
@@ -2345,11 +2345,11 @@
      13
     ],
     [
-     "BOSS_REMIND",
-     6
+     "CHKMON_REPORT",
+     7
     ],
     [
-     "CHKMON_REPORT",
+     "BOSS_REMIND",
      6
     ],
     [
