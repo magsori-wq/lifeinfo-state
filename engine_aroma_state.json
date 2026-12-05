@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 14:39:45",
+ "at": "2026-12-05 14:41:48",
  "errors": [],
  "rows": [
   {
@@ -333,7 +333,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 1,
-  "last_min": 2,
+  "last_min": 4,
   "cur": "AM-BO-022 사진판: CP 카드 aroma-bo022-p",
   "lvl": "ok"
  },
@@ -350,7 +350,7 @@
    {
     "code": "AM-BO-022",
     "title": "굿파트너2시청률 시즌1비교",
-    "min": 15,
+    "min": 17,
     "lvl": "ok"
    }
   ],
@@ -1005,7 +1005,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "AM-BO-022 사진판: CP 카드 aroma-bo022-p",
    "lvl": "ok"
   },
@@ -1020,7 +1020,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "AM-BO-022 사진판: CP 카드 aroma-bo022-p",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
