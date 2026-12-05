@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 15:10:17",
+ "at": "2026-12-05 15:12:57",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -783,7 +783,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3127,
+   "last_min": 3129,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -833,7 +833,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 20,
+   "last_min": 22,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -841,7 +841,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3127,
+   "last_min": 3129,
    "cur": "",
    "lvl": "ok"
   },
@@ -849,7 +849,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 2,
+   "last_min": 5,
    "cur": "AM-BO-022 사진판 카드 승인 확인(watch.json ",
    "lvl": "ok"
   },
@@ -2191,7 +2191,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-05 15:07:42",
-  "age_min": 2
+  "age_min": 5
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
