@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 05:27:56",
+ "at": "2026-12-06 05:30:18",
  "errors": [],
  "rows": [],
  "old_inflight": [],
@@ -243,7 +243,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-06 05:27:28",
+   "last_at": "2026-12-06 05:29:57",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -282,7 +282,7 @@
    "last_at": "",
    "src": "tick owed(aroma 건)",
    "today_n": null,
-   "note": "aroma 건은 울린 적 없음 — 미처리 1건 · 가장 오래된 1분째 (15분 넘으면 경보) · 오늘 5회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)",
+   "note": "aroma 건은 울린 적 없음 — 장부에 미처리 aroma 건 없음 · 오늘 6회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)",
    "at_node": ""
   },
   {
@@ -315,10 +315,10 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "대기(보고 완료·다음 지시 기다림)",
+  "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 0,
-  "cur": "요청 aroma-sp-upd-1206 회신: SP-032 반영",
+  "last_min": -1,
+  "cur": "SP-030 정정판 독립 V0 PASS 91(필수 0) — a",
   "lvl": "ok"
  },
  "open_requests": [],
@@ -974,16 +974,16 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 0,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
   {
    "who": "이대리",
-   "state": "대기(보고 완료·다음 지시 기다림)",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 0,
-   "cur": "요청 aroma-sp-upd-1206 회신: SP-032 반영",
+   "last_min": -1,
+   "cur": "SP-030 정정판 독립 V0 PASS 91(필수 0) — a",
    "lvl": "ok"
   },
   {
@@ -995,10 +995,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "대기(보고 완료·다음 지시 기다림)",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 0,
-   "cur": "요청 aroma-sp-upd-1206 회신: SP-032 반영",
+   "last_min": -1,
+   "cur": "SP-030 정정판 독립 V0 PASS 91(필수 0) — a",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1026,7 +1026,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "05:25",
+   "at": "05:29",
    "today": 1,
    "lvl": "ok",
    "order": null,
@@ -1113,7 +1113,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-06 05:27:28",
+     "chip": "2026-12-06 05:29:57",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1138,7 +1138,7 @@
      "head": "TOWER_OWED",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "이대리 🙋·⏸ → 이부장(15분 안에 처리 기록이 없으면 · 같은 건 30분 간격 재알림) · 출처 tick owed(aroma 건) · aroma 건은 울린 적 없음 — 미처리 1건 · 가장 오래된 1분째 (15분 넘으면 경보) · 오늘 5회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)"
+     "sub": "이대리 🙋·⏸ → 이부장(15분 안에 처리 기록이 없으면 · 같은 건 30분 간격 재알림) · 출처 tick owed(aroma 건) · aroma 건은 울린 적 없음 — 장부에 미처리 aroma 건 없음 · 오늘 6회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)"
     },
     {
      "head": "ASIDE_ALERT",
