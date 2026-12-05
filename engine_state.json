@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 15:28:15",
+ "at": "2026-12-05 15:30:04",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -785,7 +785,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -794,7 +794,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3145,
+   "last_min": 3146,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -836,7 +836,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok"
   },
@@ -844,7 +844,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 38,
+   "last_min": 39,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -852,16 +852,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3145,
+   "last_min": 3146,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "⏸ 대기(남의 차례)",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 2,
-   "cur": "⏸ 결재 대기 aroma-sp033-draw-1205 — SP",
+   "last_min": 0,
+   "cur": "[이부장 접수 15:29] Aside 업그레이드 뒤 프로필 i",
    "lvl": "ok"
   },
   {
@@ -2206,12 +2206,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 5,
-  "stale": 2,
+  "ok": 4,
+  "stale": 3,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-05 15:18:10",
-  "age_min": 10
+  "at": "2026-12-05 15:28:58",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
