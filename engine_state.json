@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 15:25:39",
+ "at": "2026-12-05 15:28:15",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -794,7 +794,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3142,
+   "last_min": 3145,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -844,7 +844,7 @@
    "who": "3.세션",
    "state": "지연·확인 필요",
    "jobs": 2,
-   "last_min": 35,
+   "last_min": 38,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "amber"
   },
@@ -852,16 +852,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3142,
+   "last_min": 3145,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 1,
-   "cur": "[이부장 접수 15:23] 사장님 「계속 사용」 허락 전달, ",
+   "last_min": 2,
+   "cur": "⏸ 결재 대기 aroma-sp033-draw-1205 — SP",
    "lvl": "ok"
   },
   {
@@ -2211,7 +2211,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-05 15:18:10",
-  "age_min": 7
+  "age_min": 10
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -2322,7 +2322,7 @@
  "fired": [
   {
    "day": "2026-12-05",
-   "total": 153,
+   "total": 154,
    "kinds": [
     [
      "ASIDE_ALERT",
@@ -2341,12 +2341,12 @@
      12
     ],
     [
-     "CONFIRM_BACKLOG",
+     "BOSS_REMIND",
      6
     ],
     [
-     "BOSS_REMIND",
-     5
+     "CONFIRM_BACKLOG",
+     6
     ],
     [
      "CHKMON_REPORT",
