@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07 02:58:33",
+ "at": "2026-12-07 03:01:12",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -674,7 +674,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 7,
+   "last_min": 10,
    "cur": "🚀 D5-17 발행 — 안전신문고 포상금 최대 100만 원 —",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -683,7 +683,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5275,
+   "last_min": 5278,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -719,15 +719,15 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 7,
+   "last_min": 10,
    "cur": "🚀 D5-17 발행 — 안전신문고 포상금 최대 100만 원 —",
    "lvl": "ok"
   },
   {
    "who": "3.세션",
-   "state": "대기(상시 업무만)",
+   "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 161,
+   "last_min": -1,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -735,7 +735,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5275,
+   "last_min": 5278,
    "cur": "",
    "lvl": "ok"
   },
@@ -743,7 +743,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 140,
+   "last_min": 142,
    "cur": "[이부장 접수 00:38] 이대리 루틴10 점검 보고(12-0",
    "lvl": "ok"
   },
@@ -1472,7 +1472,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-07 02:55:41",
-  "age_min": 2
+  "age_min": 5
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1583,7 +1583,7 @@
  "fired": [
   {
    "day": "2026-12-07",
-   "total": 52,
+   "total": 54,
    "kinds": [
     [
      "CODE_UNVERIFIED",
@@ -1606,15 +1606,15 @@
      5
     ],
     [
-     "DAYCLOCK_APPROVAL",
-     1
-    ],
-    [
      "FUEL_LOW",
-     1
+     2
     ],
     [
-     "NEW_BOSS_ITEM",
+     "WAKE_SESSION",
+     2
+    ],
+    [
+     "DAYCLOCK_APPROVAL",
      1
     ]
    ]
