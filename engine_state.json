@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07 03:09:53",
+ "at": "2026-12-07 03:12:34",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -34,24 +34,23 @@
     "code": "D5-17",
     "title": "안전신문고 포상금 최대 100만 원 — 겨울철 신고 전",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-06",
-    "last_at": "2026-12-06",
+    "last_at": "2026-12-07",
     "lvl": "amber"
    }
   ],
@@ -681,7 +680,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 5,
+   "last_min": 8,
    "cur": "🚀 D5-17 발행 — 안전신문고 포상금 최대 100만 원 —",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -690,7 +689,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5286,
+   "last_min": 5289,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -712,8 +711,10 @@
  "producers": [
   {
    "who": "이과장",
-   "made": "새 글 초안·발행 0편 · 개선 반영 0편",
-   "codes": []
+   "made": "새 글 초안·발행 1편 · 개선 반영 0편",
+   "codes": [
+    "D5-17"
+   ]
   },
   {
    "who": "에이전트",
@@ -726,7 +727,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 5,
+   "last_min": 8,
    "cur": "🚀 D5-17 발행 — 안전신문고 포상금 최대 100만 원 —",
    "lvl": "ok"
   },
@@ -734,7 +735,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 0,
+   "last_min": 3,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -742,7 +743,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5286,
+   "last_min": 5289,
    "cur": "",
    "lvl": "ok"
   },
@@ -750,7 +751,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 151,
+   "last_min": 154,
    "cur": "[이부장 접수 00:38] 이대리 루틴10 점검 보고(12-0",
    "lvl": "ok"
   },
@@ -768,25 +769,25 @@
  ],
  "topics": [
   {
+   "code": "C4-19",
+   "title": "학생건강검진 2027년부터 국민건강보험공단이 운영 — 학부모가 검진기관 ",
+   "src": "lifeinfo-daily-publish",
+   "state": "선별",
+   "at": "2026-12-07T03:11"
+  },
+  {
    "code": "E1-08",
    "title": "국민신문고 휴대전화 인증 바뀐다 — 2027년 1월 14일부터, 민원 진",
    "src": "lifeinfo-daily-publish",
    "state": "선별",
    "at": "2026-12-07T03:08"
-  },
-  {
-   "code": "C4-19",
-   "title": "학생건강검진 2027년부터 국민건강보험공단이 운영 — 학부모가 검진기관 ",
-   "src": "lifeinfo-daily-publish",
-   "state": "제안",
-   "at": "2026-12-07T00:15"
   }
  ],
  "kpi": {
   "today": "2026-12-07",
   "done_today": 0,
   "done_codes": [],
-  "published_today": 0,
+  "published_today": 1,
   "boss_wait": 4,
   "incidents_by_code": {
    "0": 0,
@@ -1033,6 +1034,13 @@
   "insta": {
    "done": [
     {
+     "code": "D5-17",
+     "title": "안전신문고 포상금 최대 100만 원 — 겨울철 신고 전",
+     "url": "https://www.instagram.com/p/Dgndh7RE-qp/",
+     "at": "2026-12-07",
+     "who": ""
+    },
+    {
      "code": "A1-31",
      "title": "자립정착금 이제 전국에서? 2027년 쉼터 퇴소자가 볼",
      "url": "https://www.instagram.com/p/Dgl8Ff5EYRU/",
@@ -1138,12 +1146,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "D5-17",
-     "title": "안전신문고 포상금 최대 100만 원 — 겨울철 신고 전"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -1276,6 +1279,19 @@
    "stage": "proc",
    "at": "2026-12-07 03:08:41",
    "src": "topicprop 선별"
+  },
+  {
+   "code": "C4-19",
+   "stage": "proc",
+   "at": "2026-12-07 03:11:22",
+   "src": "topicprop 선별"
+  },
+  {
+   "code": "D5-17",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": ""
   }
  ],
  "approvals": [
@@ -1485,7 +1501,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-07 03:05:44",
-  "age_min": 4
+  "age_min": 6
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
