@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 12:52:33",
+ "at": "2026-12-06 12:54:53",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -666,7 +666,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "🚀 C4-15 발행 — 연속혈당측정기 지원, 2형 당뇨도 받나",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -675,7 +675,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4429,
+   "last_min": 4431,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -714,7 +714,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "🚀 C4-15 발행 — 연속혈당측정기 지원, 2형 당뇨도 받나",
    "lvl": "ok"
   },
@@ -722,7 +722,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 107,
+   "last_min": 109,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -730,7 +730,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4429,
+   "last_min": 4431,
    "cur": "",
    "lvl": "ok"
   },
@@ -738,8 +738,8 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 6,
-   "cur": "✅ AM-PE-030 게시(https://blog.naver.",
+   "last_min": 0,
+   "cur": "✅ AM-DG-029 게시(https://blog.naver.",
    "lvl": "ok"
   },
   {
@@ -1672,12 +1672,12 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "bad",
-  "ok": 4,
+  "state": "stale",
+  "ok": 5,
   "stale": 2,
-  "bad": 1,
+  "bad": 0,
   "na": 0,
-  "at": "2026-12-06 12:50:39",
+  "at": "2026-12-06 12:53:15",
   "age_min": 1
  },
  "design_signals": [
