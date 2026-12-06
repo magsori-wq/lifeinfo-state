@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 13:23:33",
+ "at": "2026-12-06 13:25:54",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -35,24 +35,24 @@
     "code": "C4-16",
     "title": "자가도뇨 카테터 지원금 인상, 처방전 날짜부터 보세요",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-05",
-    "last_at": "",
+    "last_at": "2026-12-06",
     "lvl": "amber"
    },
    {
@@ -635,7 +635,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 4,
+   "last_min": 0,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -644,7 +644,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4460,
+   "last_min": 4462,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -666,10 +666,11 @@
  "producers": [
   {
    "who": "이과장",
-   "made": "새 글 초안·발행 3편 · 개선 반영 0편",
+   "made": "새 글 초안·발행 4편 · 개선 반영 0편",
    "codes": [
     "A1-31",
     "C4-15",
+    "C4-16",
     "H1-55"
    ]
   },
@@ -684,7 +685,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 4,
+   "last_min": 0,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok"
   },
@@ -692,7 +693,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 138,
+   "last_min": 140,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -700,7 +701,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4460,
+   "last_min": 4462,
    "cur": "",
    "lvl": "ok"
   },
@@ -708,7 +709,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "자가점검 13:20 — DG-029 쓰레드 비해당 기록, 대기",
    "lvl": "ok"
   },
@@ -789,7 +790,7 @@
    "A1-31",
    "C4-15"
   ],
-  "published_today": 3,
+  "published_today": 4,
   "boss_wait": 1,
   "incidents_by_code": {
    "0": 0,
@@ -940,6 +941,13 @@
   "naver": {
    "done": [
     {
+     "code": "C4-16",
+     "title": "자가도뇨 카테터 지원금 인상, 처방전 날짜부터 보세요",
+     "url": "https://blog.naver.com/magsori8975/224505963878",
+     "at": "2026-12-06",
+     "who": "lee"
+    },
+    {
      "code": "C4-15",
      "title": "연속혈당측정기 지원, 2형 당뇨도 받나 — 중증이면 1",
      "url": "https://blog.naver.com/magsori8975/224505949633",
@@ -1060,10 +1068,6 @@
     }
    ],
    "wait": [
-    {
-     "code": "C4-16",
-     "title": "자가도뇨 카테터 지원금 인상, 처방전 날짜부터 보세요"
-    },
     {
      "code": "H1-55",
      "title": "다자녀 고속도로 통행료 할인 신청, 2자녀 10%·3자"
@@ -1429,6 +1433,13 @@
    "who": ""
   },
   {
+   "code": "C4-16",
+   "stage": "naver",
+   "at": "2026-12-06 13:25:01",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "H1-55",
    "stage": "blog",
    "at": "",
@@ -1691,8 +1702,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-06 13:18:41",
-  "age_min": 4
+  "at": "2026-12-06 13:24:26",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1803,11 +1814,11 @@
  "fired": [
   {
    "day": "2026-12-06",
-   "total": 137,
+   "total": 139,
    "kinds": [
     [
      "ASIDE_ALERT",
-     37
+     38
     ],
     [
      "BOSS_APPROVAL",
@@ -1819,7 +1830,7 @@
     ],
     [
      "REPORT_UNACKED",
-     12
+     13
     ],
     [
      "TOWER_OWED",
