@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 16:45:28",
+ "at": "2026-12-06 16:48:07",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -34,24 +34,24 @@
     "code": "D5-17",
     "title": "안전신문고 포상금 최대 100만 원 — 겨울철 신고 전",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-06",
-    "last_at": "",
+    "last_at": "2026-12-06",
     "lvl": "amber"
    }
   ],
@@ -704,7 +704,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 11,
+   "last_min": 1,
    "cur": "🚀 D5-17 발행 — 안전신문고 포상금 최대 100만 원 —",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -713,7 +713,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4662,
+   "last_min": 4665,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -756,7 +756,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 11,
+   "last_min": 1,
    "cur": "🚀 D5-17 발행 — 안전신문고 포상금 최대 100만 원 —",
    "lvl": "ok"
   },
@@ -764,7 +764,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 173,
+   "last_min": 175,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -772,7 +772,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4662,
+   "last_min": 4665,
    "cur": "",
    "lvl": "ok"
   },
@@ -780,7 +780,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "[이부장 접수 16:43] 이대리 SP-007 38R 결과·박",
    "lvl": "ok"
   },
@@ -1049,6 +1049,13 @@
      "who": "lee"
     },
     {
+     "code": "D5-17",
+     "title": "안전신문고 포상금 최대 100만 원 — 겨울철 신고 전",
+     "url": "https://blog.naver.com/magsori8975/224506119780",
+     "at": "2026-12-06",
+     "who": "lee"
+    },
+    {
      "code": "A1-32",
      "title": "2027 농어촌 기본소득 지역, 새로 뽑힌 19개 군은",
      "url": "https://blog.naver.com/magsori8975/224504715669",
@@ -1154,12 +1161,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "D5-17",
-     "title": "안전신문고 포상금 최대 100만 원 — 겨울철 신고 전"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1604,6 +1606,13 @@
    "src": "now_log 발행 완료"
   },
   {
+   "code": "D5-17",
+   "stage": "naver",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
    "code": "H1-55",
    "stage": "blog",
    "at": "",
@@ -1876,8 +1885,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-06 16:43:00",
-  "age_min": 2
+  "at": "2026-12-06 16:48:04",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
