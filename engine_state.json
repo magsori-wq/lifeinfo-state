@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 23:57:33",
+ "at": "2026-12-07 00:00:07",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -97,26 +97,6 @@
     "lvl": "ok"
    },
    {
-    "code": "A2-44",
-    "title": "농식품바우처 신청 12월 11일 마감, 12/12~20",
-    "left": [],
-    "ch": {
-     "blog": true,
-     "naver": true,
-     "insta": true,
-     "threads": true
-    },
-    "who": {
-     "naver": "lee",
-     "insta": "",
-     "threads": ""
-    },
-    "plan": {},
-    "pub": "2026-12-03",
-    "last_at": "2026-12-03",
-    "lvl": "ok"
-   },
-   {
     "code": "A5-26",
     "title": "청년 첫취업지원제도 2027, 지금 신청할 것은 따로 ",
     "left": [],
@@ -134,26 +114,6 @@
     "plan": {},
     "pub": "2026-12-04",
     "last_at": "2026-12-04",
-    "lvl": "ok"
-   },
-   {
-    "code": "B3-09",
-    "title": "배우자 기본공제 소득요건 300만원 가결, 총급여 75",
-    "left": [],
-    "ch": {
-     "blog": true,
-     "naver": true,
-     "insta": true,
-     "threads": true
-    },
-    "who": {
-     "naver": "lee",
-     "insta": "lee",
-     "threads": "lee"
-    },
-    "plan": {},
-    "pub": "2026-12-03",
-    "last_at": "2026-12-03",
     "lvl": "ok"
    },
    {
@@ -194,26 +154,6 @@
     "plan": {},
     "pub": "2026-12-05",
     "last_at": "2026-12-05",
-    "lvl": "ok"
-   },
-   {
-    "code": "C1-25",
-    "title": "금연 상담전화 무료? 보건소·병원·캠프 비교 (2026",
-    "left": [],
-    "ch": {
-     "blog": true,
-     "naver": true,
-     "insta": true,
-     "threads": true
-    },
-    "who": {
-     "naver": "lee",
-     "insta": "",
-     "threads": "lee"
-    },
-    "plan": {},
-    "pub": "2026-12-03",
-    "last_at": "2026-12-03",
     "lvl": "ok"
    },
    {
@@ -374,26 +314,6 @@
     "plan": {},
     "pub": "2026-12-04",
     "last_at": "2026-12-04",
-    "lvl": "ok"
-   },
-   {
-    "code": "H1-54",
-    "title": "두번째 시그널 12월 7일 밤 10시 첫방송 — 공식 ",
-    "left": [],
-    "ch": {
-     "blog": true,
-     "naver": true,
-     "insta": true,
-     "threads": true
-    },
-    "who": {
-     "naver": "lee",
-     "insta": "lee",
-     "threads": "lee"
-    },
-    "plan": {},
-    "pub": "2026-12-03",
-    "last_at": "2026-12-03",
     "lvl": "ok"
    },
    {
@@ -718,10 +638,10 @@
   {
    "who": "3.세션",
    "kind": "글감",
-   "ran": true,
+   "ran": false,
    "at": "23:38",
    "note": "[3.] 24:00 전 최종 보고 23:38 — 추천 1·후보 F·엔터·G·H 4칸 전부 미충족(채운 편수 0). 등록한 글감",
-   "today": 5,
+   "today": 0,
    "order": null,
    "lvl": "ok"
   },
@@ -737,29 +657,29 @@
   {
    "who": "루틴2 글감(정보)",
    "kind": "글감",
-   "ran": true,
-   "at": "09:53",
-   "note": "[조사장부] 추천 0 · 후보 A2-47(선별·검증 통과, 글감 카드) · B칸 후보 0편 — 부족분 1편 · 막힌 경로: 세",
-   "today": 2,
-   "lvl": "ok"
+   "ran": false,
+   "at": "",
+   "note": "",
+   "today": 0,
+   "lvl": "idle"
   },
   {
    "who": "루틴4 글감(여행·행사)",
    "kind": "글감",
-   "ran": true,
-   "at": "21:15",
-   "note": "[조사장부] 목록 4 · 원문 0 · 후보 7 · 탈락 7 · 검색어 2 · 유입 0 — 부족분: 추천 1편 · 후보 F칸(여",
+   "ran": false,
+   "at": "",
+   "note": "",
    "today": 0,
-   "lvl": "ok"
+   "lvl": "idle"
   },
   {
    "who": "루틴6 글감·발행보조",
    "kind": "글감",
-   "ran": true,
-   "at": "00:11",
-   "note": "[조사장부] 목록 3 · 원문 0 · 후보 0 · 탈락 0 · 검색어 2 — 부족분: 추천 1편 · 후보 C칸(건강·의료) 1",
+   "ran": false,
+   "at": "",
+   "note": "",
    "today": 0,
-   "lvl": "ok"
+   "lvl": "idle"
   },
   {
    "who": "루틴8 상품(아침)",
@@ -785,7 +705,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 9,
+   "last_min": 11,
    "cur": "🚀 D5-17 발행 — 안전신문고 포상금 최대 100만 원 —",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -794,7 +714,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5094,
+   "last_min": 5097,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -816,15 +736,8 @@
  "producers": [
   {
    "who": "이과장",
-   "made": "새 글 초안·발행 6편 · 개선 반영 0편",
-   "codes": [
-    "A1-31",
-    "A1-32",
-    "C4-15",
-    "C4-16",
-    "D5-17",
-    "H1-55"
-   ]
+   "made": "새 글 초안·발행 0편 · 개선 반영 0편",
+   "codes": []
   },
   {
    "who": "에이전트",
@@ -837,7 +750,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 9,
+   "last_min": 11,
    "cur": "🚀 D5-17 발행 — 안전신문고 포상금 최대 100만 원 —",
    "lvl": "ok"
   },
@@ -845,7 +758,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 18,
+   "last_min": 20,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -853,15 +766,15 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5094,
+   "last_min": 5097,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기",
    "jobs": 0,
-   "last_min": 28,
+   "last_min": 31,
    "cur": "[이부장 접수 23:29] 이대리 야간 글감 0/4·결재 상정",
    "lvl": "ok"
   },
@@ -877,74 +790,12 @@
    "lvl": "ok"
   }
  ],
- "topics": [
-  {
-   "code": "D5-17",
-   "title": "안전신문고 겨울철 집중신고 12월 1일~2월 28일 — 눈길·한파·화재 ",
-   "src": "3.",
-   "state": "소진",
-   "at": "2026-12-06T13:05"
-  },
-  {
-   "code": "A2-47",
-   "title": "2027 아동기본수당 월 20만 원 — 0~12세 전 아동, 0~1세 가",
-   "src": "lifeinfo-daily-topics",
-   "state": "버림",
-   "at": "2026-12-06T09:28"
-  },
-  {
-   "code": "B3-10",
-   "title": "2027 국민연금 첫보험료 지원 — 만 18세 청년 약 45만 1천 명 ",
-   "src": "lifeinfo-daily-topics",
-   "state": "버림",
-   "at": "2026-12-06T09:20"
-  },
-  {
-   "code": "F4-45",
-   "title": "거제·통영 숙박 최대 9만 원 할인쿠폰 — 12월 13일 입실까지, 1인",
-   "src": "3.",
-   "state": "버림",
-   "at": "2026-12-06T05:18"
-  },
-  {
-   "code": "C4-17",
-   "title": "소아·청소년 충치 레진 지원 13세까지 늘어난다 — 1인당 22만 원, ",
-   "src": "3.",
-   "state": "버림",
-   "at": "2026-12-06T01:51"
-  },
-  {
-   "code": "E4-21",
-   "title": "허위조작정보 신고했는데 답이 없다면 — 플랫폼은 접수 사실과 처리 결과를",
-   "src": "3.",
-   "state": "버림",
-   "at": "2026-12-06T01:47"
-  },
-  {
-   "code": "D1-32",
-   "title": "주민등록 등·초본 '세대원·동거인' 표기로 바뀌었다 — 발급할 때 '일반",
-   "src": "3.",
-   "state": "버림",
-   "at": "2026-12-06T01:34"
-  },
-  {
-   "code": "C4-18",
-   "title": "2027년 1월부터 건강보험료도 오래되면 못 걷는다 — 부과제척기간 도입",
-   "src": "3.",
-   "state": "버림",
-   "at": "2026-12-06T01:32"
-  }
- ],
+ "topics": [],
  "kpi": {
-  "today": "2026-12-06",
-  "done_today": 4,
-  "done_codes": [
-   "A1-31",
-   "A1-32",
-   "C4-15",
-   "H1-55"
-  ],
-  "published_today": 6,
+  "today": "2026-12-07",
+  "done_today": 0,
+  "done_codes": [],
+  "published_today": 0,
   "boss_wait": 3,
   "incidents_by_code": {
    "0": 0,
@@ -1067,34 +918,6 @@
      "url": "https://lifeinfo8975.blogspot.com/2026/12/blog-post.html",
      "at": "2026-12-04",
      "who": ""
-    },
-    {
-     "code": "A2-44",
-     "title": "농식품바우처 신청 12월 11일 마감, 12/12~20",
-     "url": "https://lifeinfo8975.blogspot.com/2026/12/12-11-121220.html",
-     "at": "2026-12-03",
-     "who": ""
-    },
-    {
-     "code": "B3-09",
-     "title": "배우자 기본공제 소득요건 300만원 가결, 총급여 75",
-     "url": "https://lifeinfo8975.blogspot.com/2026/12/300-750.html",
-     "at": "2026-12-03",
-     "who": ""
-    },
-    {
-     "code": "C1-25",
-     "title": "금연 상담전화 무료? 보건소·병원·캠프 비교 (2026",
-     "url": "https://lifeinfo8975.blogspot.com/2026/12/2026.html",
-     "at": "2026-12-03",
-     "who": ""
-    },
-    {
-     "code": "H1-54",
-     "title": "두번째 시그널 12월 7일 밤 10시 첫방송 — 공식 ",
-     "url": "https://lifeinfo8975.blogspot.com/2026/12/12-7-10.html",
-     "at": "2026-12-03",
-     "who": ""
     }
    ],
    "wait": []
@@ -1102,23 +925,9 @@
   "naver": {
    "done": [
     {
-     "code": "D5-17",
-     "title": "안전신문고 포상금 최대 100만 원 — 겨울철 신고 전",
-     "url": "https://blog.naver.com/magsori8975/224506119780",
-     "at": "2026-12-06",
-     "who": "lee"
-    },
-    {
-     "code": "H1-55",
-     "title": "다자녀 고속도로 통행료 할인 신청, 2자녀 10%·3자",
-     "url": "https://blog.naver.com/magsori8975/224505972358",
-     "at": "2026-12-06",
-     "who": "lee"
-    },
-    {
-     "code": "C4-16",
-     "title": "자가도뇨 카테터 지원금 인상, 처방전 날짜부터 보세요",
-     "url": "https://blog.naver.com/magsori8975/224505963878",
+     "code": "A1-31",
+     "title": "자립정착금 이제 전국에서? 2027년 쉼터 퇴소자가 볼",
+     "url": "https://blog.naver.com/magsori8975/224505931942",
      "at": "2026-12-06",
      "who": "lee"
     },
@@ -1130,9 +939,23 @@
      "who": "lee"
     },
     {
-     "code": "A1-31",
-     "title": "자립정착금 이제 전국에서? 2027년 쉼터 퇴소자가 볼",
-     "url": "https://blog.naver.com/magsori8975/224505931942",
+     "code": "C4-16",
+     "title": "자가도뇨 카테터 지원금 인상, 처방전 날짜부터 보세요",
+     "url": "https://blog.naver.com/magsori8975/224505963878",
+     "at": "2026-12-06",
+     "who": "lee"
+    },
+    {
+     "code": "D5-17",
+     "title": "안전신문고 포상금 최대 100만 원 — 겨울철 신고 전",
+     "url": "https://blog.naver.com/magsori8975/224506119780",
+     "at": "2026-12-06",
+     "who": "lee"
+    },
+    {
+     "code": "H1-55",
+     "title": "다자녀 고속도로 통행료 할인 신청, 2자녀 10%·3자",
+     "url": "https://blog.naver.com/magsori8975/224505972358",
      "at": "2026-12-06",
      "who": "lee"
     },
@@ -1212,34 +1035,6 @@
      "url": "https://blog.naver.com/magsori8975/224503482117",
      "at": "2026-12-04",
      "who": "lee"
-    },
-    {
-     "code": "A2-44",
-     "title": "농식품바우처 신청 12월 11일 마감, 12/12~20",
-     "url": "https://blog.naver.com/magsori8975/224501995935",
-     "at": "2026-12-03",
-     "who": "lee"
-    },
-    {
-     "code": "B3-09",
-     "title": "배우자 기본공제 소득요건 300만원 가결, 총급여 75",
-     "url": "https://blog.naver.com/magsori8975/224502081908",
-     "at": "2026-12-03",
-     "who": "lee"
-    },
-    {
-     "code": "C1-25",
-     "title": "금연 상담전화 무료? 보건소·병원·캠프 비교 (2026",
-     "url": "https://blog.naver.com/magsori8975/224502480440",
-     "at": "2026-12-03",
-     "who": "lee"
-    },
-    {
-     "code": "H1-54",
-     "title": "두번째 시그널 12월 7일 밤 10시 첫방송 — 공식 ",
-     "url": "https://blog.naver.com/magsori8975/224502115957",
-     "at": "2026-12-03",
-     "who": "lee"
     }
    ],
    "wait": []
@@ -1247,23 +1042,16 @@
   "insta": {
    "done": [
     {
+     "code": "A1-31",
+     "title": "자립정착금 이제 전국에서? 2027년 쉼터 퇴소자가 볼",
+     "url": "https://www.instagram.com/p/Dgl8Ff5EYRU/",
+     "at": "2026-12-06",
+     "who": ""
+    },
+    {
      "code": "A1-32",
      "title": "2027 농어촌 기본소득 지역, 새로 뽑힌 19개 군은",
      "url": "https://www.instagram.com/p/DgmCMQ5kUTM/",
-     "at": "2026-12-06",
-     "who": ""
-    },
-    {
-     "code": "H1-55",
-     "title": "다자녀 고속도로 통행료 할인 신청, 2자녀 10%·3자",
-     "url": "https://www.instagram.com/p/DgmA6T1Eejd/",
-     "at": "2026-12-06",
-     "who": ""
-    },
-    {
-     "code": "C4-16",
-     "title": "자가도뇨 카테터 지원금 인상, 처방전 날짜부터 보세요",
-     "url": "https://www.instagram.com/p/Dgl_3MZkWNx/",
      "at": "2026-12-06",
      "who": ""
     },
@@ -1275,9 +1063,16 @@
      "who": ""
     },
     {
-     "code": "A1-31",
-     "title": "자립정착금 이제 전국에서? 2027년 쉼터 퇴소자가 볼",
-     "url": "https://www.instagram.com/p/Dgl8Ff5EYRU/",
+     "code": "C4-16",
+     "title": "자가도뇨 카테터 지원금 인상, 처방전 날짜부터 보세요",
+     "url": "https://www.instagram.com/p/Dgl_3MZkWNx/",
+     "at": "2026-12-06",
+     "who": ""
+    },
+    {
+     "code": "H1-55",
+     "title": "다자녀 고속도로 통행료 할인 신청, 2자녀 10%·3자",
+     "url": "https://www.instagram.com/p/DgmA6T1Eejd/",
      "at": "2026-12-06",
      "who": ""
     },
@@ -1350,34 +1145,6 @@
      "url": "https://www.instagram.com/p/DggJQGXk65x/",
      "at": "2026-12-04",
      "who": "lee"
-    },
-    {
-     "code": "A2-44",
-     "title": "농식품바우처 신청 12월 11일 마감, 12/12~20",
-     "url": "https://www.instagram.com/p/DgdCaYAk8QF/",
-     "at": "2026-12-03",
-     "who": ""
-    },
-    {
-     "code": "B3-09",
-     "title": "배우자 기본공제 소득요건 300만원 가결, 총급여 75",
-     "url": "https://www.instagram.com/p/DgdhpDDk8sV/",
-     "at": "2026-12-03",
-     "who": "lee"
-    },
-    {
-     "code": "C1-25",
-     "title": "금연 상담전화 무료? 보건소·병원·캠프 비교 (2026",
-     "url": "https://www.instagram.com/p/DgeSgFWkd4M/",
-     "at": "2026-12-03",
-     "who": ""
-    },
-    {
-     "code": "H1-54",
-     "title": "두번째 시그널 12월 7일 밤 10시 첫방송 — 공식 ",
-     "url": "https://www.instagram.com/p/DgdjQWdk7GJ/",
-     "at": "2026-12-03",
-     "who": "lee"
     }
    ],
    "wait": [
@@ -1390,16 +1157,16 @@
   "threads": {
    "done": [
     {
-     "code": "A1-32",
-     "title": "2027 농어촌 기본소득 지역, 새로 뽑힌 19개 군은",
-     "url": "https://www.threads.com/@magsori8975/post/DgmC2aIARf-",
+     "code": "A1-31",
+     "title": "자립정착금 이제 전국에서? 2027년 쉼터 퇴소자가 볼",
+     "url": "https://www.threads.com/@magsori8975/post/Dgl8gYsEtnz",
      "at": "2026-12-06",
      "who": ""
     },
     {
-     "code": "H1-55",
-     "title": "다자녀 고속도로 통행료 할인 신청, 2자녀 10%·3자",
-     "url": "https://www.threads.com/@magsori8975/post/DgmBP4vgYQp",
+     "code": "A1-32",
+     "title": "2027 농어촌 기본소득 지역, 새로 뽑힌 19개 군은",
+     "url": "https://www.threads.com/@magsori8975/post/DgmC2aIARf-",
      "at": "2026-12-06",
      "who": ""
     },
@@ -1411,9 +1178,9 @@
      "who": ""
     },
     {
-     "code": "A1-31",
-     "title": "자립정착금 이제 전국에서? 2027년 쉼터 퇴소자가 볼",
-     "url": "https://www.threads.com/@magsori8975/post/Dgl8gYsEtnz",
+     "code": "H1-55",
+     "title": "다자녀 고속도로 통행료 할인 신청, 2자녀 10%·3자",
+     "url": "https://www.threads.com/@magsori8975/post/DgmBP4vgYQp",
      "at": "2026-12-06",
      "who": ""
     },
@@ -1486,34 +1253,6 @@
      "url": "https://www.threads.com/@magsori8975/post/DggJnEZgXD1",
      "at": "2026-12-04",
      "who": "lee"
-    },
-    {
-     "code": "A2-44",
-     "title": "농식품바우처 신청 12월 11일 마감, 12/12~20",
-     "url": "https://www.threads.com/@magsori8975/post/DgdDUQEAaj4",
-     "at": "2026-12-03",
-     "who": ""
-    },
-    {
-     "code": "B3-09",
-     "title": "배우자 기본공제 소득요건 300만원 가결, 총급여 75",
-     "url": "https://www.threads.com/@magsori8975/post/DgdiJONkwKZ",
-     "at": "2026-12-03",
-     "who": "lee"
-    },
-    {
-     "code": "C1-25",
-     "title": "금연 상담전화 무료? 보건소·병원·캠프 비교 (2026",
-     "url": "https://www.threads.com/@magsori8975/post/DgeUrjEAZYZ",
-     "at": "2026-12-03",
-     "who": "lee"
-    },
-    {
-     "code": "H1-54",
-     "title": "두번째 시그널 12월 7일 밤 10시 첫방송 — 공식 ",
-     "url": "https://www.threads.com/@magsori8975/post/DgeHMPaAbS2",
-     "at": "2026-12-03",
-     "who": "lee"
     }
    ],
    "wait": [
@@ -1528,178 +1267,7 @@
    ]
   }
  },
- "today_events": [
-  {
-   "code": "D1-32",
-   "stage": "topic",
-   "at": "2026-12-06 00:23:02",
-   "src": "topicprop 제안"
-  },
-  {
-   "code": "E4-21",
-   "stage": "topic",
-   "at": "2026-12-06 00:45:41",
-   "src": "topicprop 제안"
-  },
-  {
-   "code": "C4-17",
-   "stage": "topic",
-   "at": "2026-12-06 00:58:27",
-   "src": "topicprop 제안"
-  },
-  {
-   "code": "F4-45",
-   "stage": "topic",
-   "at": "2026-12-06 01:03:33",
-   "src": "topicprop 제안"
-  },
-  {
-   "code": "C4-18",
-   "stage": "topic",
-   "at": "2026-12-06 01:10:06",
-   "src": "topicprop 제안"
-  },
-  {
-   "code": "B3-10",
-   "stage": "topic",
-   "at": "2026-12-06 09:19:07",
-   "src": "topicprop 제안"
-  },
-  {
-   "code": "A2-47",
-   "stage": "topic",
-   "at": "2026-12-06 09:19:43",
-   "src": "topicprop 제안"
-  },
-  {
-   "code": "A1-31",
-   "stage": "naver",
-   "at": "2026-12-06 12:51:14",
-   "src": "now_log 게시 URL",
-   "who": "lee"
-  },
-  {
-   "code": "A1-31",
-   "stage": "insta",
-   "at": "2026-12-06 12:58:57",
-   "src": "now_log 게시 URL",
-   "who": ""
-  },
-  {
-   "code": "A1-31",
-   "stage": "threads",
-   "at": "2026-12-06 13:01:43",
-   "src": "now_log 게시 URL",
-   "who": ""
-  },
-  {
-   "code": "D5-17",
-   "stage": "proc",
-   "at": "2026-12-06 13:05:35",
-   "src": "topicprop 선별"
-  },
-  {
-   "code": "C4-15",
-   "stage": "naver",
-   "at": "2026-12-06 13:10:25",
-   "src": "now_log 게시 URL",
-   "who": "lee"
-  },
-  {
-   "code": "C4-15",
-   "stage": "insta",
-   "at": "2026-12-06 13:14:15",
-   "src": "now_log 게시 URL",
-   "who": ""
-  },
-  {
-   "code": "C4-15",
-   "stage": "threads",
-   "at": "2026-12-06 13:18:57",
-   "src": "now_log 게시 URL",
-   "who": ""
-  },
-  {
-   "code": "C4-16",
-   "stage": "naver",
-   "at": "2026-12-06 13:25:01",
-   "src": "now_log 게시 URL",
-   "who": "lee"
-  },
-  {
-   "code": "C4-16",
-   "stage": "insta",
-   "at": "2026-12-06 13:30:36",
-   "src": "now_log 게시 URL",
-   "who": ""
-  },
-  {
-   "code": "H1-55",
-   "stage": "naver",
-   "at": "2026-12-06 13:36:13",
-   "src": "now_log 게시 URL",
-   "who": "lee"
-  },
-  {
-   "code": "H1-55",
-   "stage": "insta",
-   "at": "2026-12-06 13:40:09",
-   "src": "now_log 게시 URL",
-   "who": ""
-  },
-  {
-   "code": "H1-55",
-   "stage": "threads",
-   "at": "2026-12-06 13:44:11",
-   "src": "now_log 게시 URL",
-   "who": ""
-  },
-  {
-   "code": "A1-32",
-   "stage": "insta",
-   "at": "2026-12-06 13:52:20",
-   "src": "now_log 게시 URL",
-   "who": ""
-  },
-  {
-   "code": "A1-32",
-   "stage": "threads",
-   "at": "2026-12-06 13:58:08",
-   "src": "now_log 게시 URL",
-   "who": ""
-  },
-  {
-   "code": "D5-17",
-   "stage": "boss",
-   "at": "2026-12-06 14:25:01",
-   "src": "V0 통과"
-  },
-  {
-   "code": "D5-17",
-   "stage": "pub",
-   "at": "2026-12-06 14:27:42",
-   "src": "결재 도장"
-  },
-  {
-   "code": "D5-17",
-   "stage": "blog",
-   "at": "2026-12-06 14:39:08",
-   "src": "now_log 발행 완료"
-  },
-  {
-   "code": "D5-17",
-   "stage": "naver",
-   "at": "2026-12-06 16:48:43",
-   "src": "now_log 게시 URL",
-   "who": "lee"
-  },
-  {
-   "code": "H1-55",
-   "stage": "blog",
-   "at": "",
-   "src": "pub_dates(날짜뿐)"
-  }
- ],
+ "today_events": [],
  "approvals": [
   {
    "no": 1,
@@ -1723,12 +1291,9 @@
   "D5-17": "4채널",
   "A1-31": "완결",
   "A1-32": "완결",
-  "A2-44": "완결",
   "A5-26": "완결",
-  "B3-09": "완결",
   "B4-45": "완결",
   "C1-23": "완결",
-  "C1-25": "완결",
   "C4-15": "완결",
   "E4-19": "완결",
   "E4-20": "완결",
@@ -1737,7 +1302,6 @@
   "F4-44": "완결",
   "G4-18": "완결",
   "H1-51": "완결",
-  "H1-54": "완결",
   "H1-55": "완결"
  },
  "supply_mode": "lee",
@@ -1759,42 +1323,10 @@
     "attached": 0,
     "live": null
    },
-   "A2-44": {
-    "stage": "no_fit",
-    "icon": "☑️",
-    "label": "붙일 것 없음",
-    "links": 0,
-    "attached": 0,
-    "live": null
-   },
-   "A2-47": {
-    "stage": "none",
-    "icon": "⬜",
-    "label": "미조사",
-    "links": 0,
-    "attached": 0,
-    "live": null
-   },
    "A5-26": {
     "stage": "no_fit",
     "icon": "☑️",
     "label": "붙일 것 없음",
-    "links": 0,
-    "attached": 0,
-    "live": null
-   },
-   "B3-09": {
-    "stage": "no_fit",
-    "icon": "☑️",
-    "label": "붙일 것 없음",
-    "links": 0,
-    "attached": 0,
-    "live": null
-   },
-   "B3-10": {
-    "stage": "none",
-    "icon": "⬜",
-    "label": "미조사",
     "links": 0,
     "attached": 0,
     "live": null
@@ -1815,14 +1347,6 @@
     "attached": 0,
     "live": null
    },
-   "C1-25": {
-    "stage": "no_fit",
-    "icon": "☑️",
-    "label": "붙일 것 없음",
-    "links": 0,
-    "attached": 0,
-    "live": null
-   },
    "C4-15": {
     "stage": "no_fit",
     "icon": "☑️",
@@ -1835,30 +1359,6 @@
     "stage": "no_fit",
     "icon": "☑️",
     "label": "붙일 것 없음",
-    "links": 0,
-    "attached": 0,
-    "live": null
-   },
-   "C4-17": {
-    "stage": "none",
-    "icon": "⬜",
-    "label": "미조사",
-    "links": 0,
-    "attached": 0,
-    "live": null
-   },
-   "C4-18": {
-    "stage": "none",
-    "icon": "⬜",
-    "label": "미조사",
-    "links": 0,
-    "attached": 0,
-    "live": null
-   },
-   "D1-32": {
-    "stage": "none",
-    "icon": "⬜",
-    "label": "미조사",
     "links": 0,
     "attached": 0,
     "live": null
@@ -1887,14 +1387,6 @@
     "attached": 0,
     "live": null
    },
-   "E4-21": {
-    "stage": "none",
-    "icon": "⬜",
-    "label": "미조사",
-    "links": 0,
-    "attached": 0,
-    "live": null
-   },
    "F4-42": {
     "stage": "no_fit",
     "icon": "☑️",
@@ -1919,14 +1411,6 @@
     "attached": 0,
     "live": null
    },
-   "F4-45": {
-    "stage": "none",
-    "icon": "⬜",
-    "label": "미조사",
-    "links": 0,
-    "attached": 0,
-    "live": null
-   },
    "G4-18": {
     "stage": "live",
     "icon": "✅",
@@ -1936,14 +1420,6 @@
     "live": 2
    },
    "H1-51": {
-    "stage": "no_fit",
-    "icon": "☑️",
-    "label": "붙일 것 없음",
-    "links": 0,
-    "attached": 0,
-    "live": null
-   },
-   "H1-54": {
     "stage": "no_fit",
     "icon": "☑️",
     "label": "붙일 것 없음",
@@ -1975,7 +1451,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-06 23:50:49",
-  "age_min": 6
+  "age_min": 9
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
