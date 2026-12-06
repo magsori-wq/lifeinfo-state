@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 13:32:54",
+ "at": "2026-12-06 13:34:57",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -58,24 +58,24 @@
     "code": "H1-55",
     "title": "다자녀 고속도로 통행료 할인 신청, 2자녀 10%·3자",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-06",
-    "last_at": "",
+    "last_at": "2026-12-06",
     "lvl": "amber"
    }
   ],
@@ -634,7 +634,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -643,7 +643,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4469,
+   "last_min": 4471,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -684,7 +684,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 3,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "🔁 12-05 발행 후속 — F4-44 「2027년 공휴일」·",
    "lvl": "ok"
   },
@@ -692,7 +692,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 147,
+   "last_min": 149,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -700,7 +700,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4469,
+   "last_min": 4471,
    "cur": "",
    "lvl": "ok"
   },
@@ -708,7 +708,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "[이부장 접수 13:31] 이대리 자가점검 13:20 — DG",
    "lvl": "ok"
   },
@@ -961,6 +961,13 @@
      "who": "lee"
     },
     {
+     "code": "H1-55",
+     "title": "다자녀 고속도로 통행료 할인 신청, 2자녀 10%·3자",
+     "url": "https://blog.naver.com/magsori8975/224505972358",
+     "at": "2026-12-06",
+     "who": "lee"
+    },
+    {
      "code": "A1-32",
      "title": "2027 농어촌 기본소득 지역, 새로 뽑힌 19개 군은",
      "url": "https://blog.naver.com/magsori8975/224504715669",
@@ -1066,12 +1073,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "H1-55",
-     "title": "다자녀 고속도로 통행료 할인 신청, 2자녀 10%·3자"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1450,6 +1452,13 @@
   },
   {
    "code": "H1-55",
+   "stage": "naver",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
+   "code": "H1-55",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -1711,8 +1720,8 @@
   "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-06 13:30:12",
-  "age_min": 2
+  "at": "2026-12-06 13:34:02",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
