@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 12:45:27",
+ "at": "2026-12-06 12:48:02",
  "errors": [],
  "rows": [
   {
@@ -10,15 +10,6 @@
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-DG-029_20261206.md · PASS"
-  },
-  {
-   "code": "AM-PE-030",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-06 12:41",
-   "stage": "v0",
-   "label": "V0 단계",
-   "detail": "_v0_AM-PE-030_20261206.md · PASS"
   }
  ],
  "old_inflight": [],
@@ -30,6 +21,15 @@
   }
  ],
  "recent_published": [
+  {
+   "code": "AM-PE-030",
+   "approvals": [],
+   "title": "영화 폭설 관객수 100만 돌파, 토요일 짱구와 3,294명 차이",
+   "last_file_at": "2026-12-06 12:41",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-06 13:0x"
+  },
   {
    "code": "AM-BO-023",
    "approvals": [],
@@ -74,18 +74,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-05 05:04"
-  },
-  {
-   "code": "AM-SP-033",
-   "approvals": [],
-   "title": "배드민턴 월드투어 파이널 일정, 안세영 시즌 12번째 우승까지 5경기",
-   "last_file_at": "2026-12-05 15:23",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-05 04:52"
   }
  ],
- "published_total": 115,
+ "published_total": 116,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -262,7 +253,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-06 12:45:14",
+   "last_at": "2026-12-06 12:47:43",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -336,8 +327,8 @@
   "who": "이대리",
   "state": "대기(보고 완료·다음 지시 기다림)",
   "jobs": 0,
-  "last_min": 3,
-  "cur": "✅ AM-BO-023 게시 12:4x(https://blog.",
+  "last_min": 1,
+  "cur": "✅ AM-PE-030 게시(https://blog.naver.",
   "lvl": "ok"
  },
  "open_requests": [],
@@ -347,13 +338,7 @@
    {
     "code": "AM-DG-029",
     "title": "닌텐도팝업잠실부산비교",
-    "min": 248,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-PE-030",
-    "title": "seg1",
-    "min": 4,
+    "min": 251,
     "lvl": "ok"
    }
   ],
@@ -410,6 +395,11 @@
   },
   "naver": {
    "done": [
+    {
+     "code": "AM-PE-030",
+     "title": "영화 폭설 관객수 100만 돌파, 토요일 짱구와 3,294명 차이",
+     "url": "https://blog.naver.com/aroma-mag/224505928722"
+    },
     {
      "code": "AM-BO-023",
      "title": "신인감독 김연경2 9회 상대 현대건설, 지금 V-리그에선 4승 5패 5위",
@@ -998,8 +988,8 @@
  },
  "kpi": {
   "today": "2026-12-06",
-  "done_today": 2,
-  "published_today": 2,
+  "done_today": 3,
+  "published_today": 3,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1024,8 +1014,8 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 3,
-   "cur": "✅ AM-BO-023 게시 12:4x(https://blog.",
+   "last_min": 1,
+   "cur": "✅ AM-PE-030 게시(https://blog.naver.",
    "lvl": "ok"
   },
   {
@@ -1039,8 +1029,8 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 3,
-   "cur": "✅ AM-BO-023 게시 12:4x(https://blog.",
+   "last_min": 1,
+   "cur": "✅ AM-PE-030 게시(https://blog.naver.",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1086,7 +1076,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 2편 · 파일이 움직인 글 5편",
+   "made": "오늘 새 글 게시 3편 · 파일이 움직인 글 5편",
    "codes": [
     "AM-BO-023",
     "AM-DG-029",
@@ -1099,12 +1089,6 @@
  "approvals": [],
  "edits": [],
  "today_events": [
-  {
-   "code": "AM-SP-030",
-   "stage": "proc",
-   "at": "2026-12-06 05:24:41",
-   "src": "파일 수정 시각"
-  },
   {
    "code": "AM-BO-023",
    "stage": "proc",
@@ -1127,6 +1111,12 @@
    "code": "AM-SP-034",
    "stage": "proc",
    "at": "2026-12-06 08:52:38",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-SP-030",
+   "stage": "proc",
+   "at": "2026-12-06 05:24:41",
    "src": "파일 수정 시각"
   },
   {
@@ -1178,6 +1168,12 @@
    "src": "결재 커밋 시각"
   },
   {
+   "code": "AM-PE-030",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
+  },
+  {
    "code": "AM-BO-023",
    "stage": "naver",
    "at": "",
@@ -1223,7 +1219,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-06 12:45:14",
+     "chip": "2026-12-06 12:47:43",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1377,9 +1373,14 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 115편",
+   "title": "✅ 최근 게시 · 전체 116편",
    "empty": "게시 기록 없음",
    "rows": [
+    {
+     "head": "AM-PE-030",
+     "chip": "2026-12-06",
+     "sub": "영화 폭설 관객수 100만 돌파, 토요일 짱구와 3,294명 차이"
+    },
     {
      "head": "AM-BO-023",
      "chip": "2026-12-06",
@@ -1404,11 +1405,6 @@
      "head": "AM-PE-029",
      "chip": "2026-12-05",
      "sub": "에이티즈 콘서트 가격, 3회 모두 2매씩이면 티켓값 99만~125만4천 원"
-    },
-    {
-     "head": "AM-SP-033",
-     "chip": "2026-12-05",
-     "sub": "배드민턴 월드투어 파이널 일정, 안세영 시즌 12번째 우승까지 5경기"
     }
    ]
   }
