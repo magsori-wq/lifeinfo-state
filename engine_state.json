@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 13:05:58",
+ "at": "2026-12-06 13:07:15",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -644,8 +644,8 @@
   {
    "who": "이과장",
    "state": "현장(진행)",
-   "jobs": 3,
-   "last_min": 3,
+   "jobs": 4,
+   "last_min": 5,
    "cur": "🚀 C4-15 발행 — 연속혈당측정기 지원, 2형 당뇨도 받나",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -654,7 +654,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4442,
+   "last_min": 4444,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -692,8 +692,8 @@
   {
    "who": "이과장",
    "state": "현장(진행)",
-   "jobs": 3,
-   "last_min": 3,
+   "jobs": 4,
+   "last_min": 5,
    "cur": "🚀 C4-15 발행 — 연속혈당측정기 지원, 2형 당뇨도 받나",
    "lvl": "ok"
   },
@@ -701,7 +701,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 120,
+   "last_min": 121,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -709,16 +709,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4442,
+   "last_min": 4444,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "대기(보고 완료·다음 지시 기다림)",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 3,
-   "cur": "✅ AM-SP-030 정정 라이브 반영 13:1x(제목 변경·",
+   "last_min": 0,
+   "cur": "[이부장 접수 13:07] AM-SP-030 정정(제목·12/",
    "lvl": "ok"
   },
   {
@@ -1670,7 +1670,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-06 13:01:07",
-  "age_min": 4
+  "age_min": 6
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1781,11 +1781,11 @@
  "fired": [
   {
    "day": "2026-12-06",
-   "total": 133,
+   "total": 136,
    "kinds": [
     [
      "ASIDE_ALERT",
-     36
+     37
     ],
     [
      "BOSS_APPROVAL",
@@ -1796,12 +1796,12 @@
      15
     ],
     [
-     "TOWER_OWED",
+     "REPORT_UNACKED",
      12
     ],
     [
-     "REPORT_UNACKED",
-     11
+     "TOWER_OWED",
+     12
     ],
     [
      "CHKMON_REPORT",
@@ -1809,7 +1809,7 @@
     ],
     [
      "BOSS_REMIND",
-     4
+     5
     ],
     [
      "RLOG_BLOCKED_STALE",
