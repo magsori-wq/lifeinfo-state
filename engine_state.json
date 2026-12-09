@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07 13:57:27",
+ "at": "2026-12-07 13:57:58",
  "nodes": {
   "draft": [],
   "v0": [
@@ -797,7 +797,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 56,
+   "last_min": 57,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -813,7 +813,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 20,
+   "last_min": 21,
    "cur": "[이부장 접수 13:36] 이대리 DG-030 Aside 시간",
    "lvl": "ok"
   },
@@ -1845,7 +1845,7 @@
  "fired": [
   {
    "day": "2026-12-07",
-   "total": 203,
+   "total": 205,
    "kinds": [
     [
      "ASIDE_ALERT",
@@ -1857,7 +1857,7 @@
     ],
     [
      "RLOG_BLOCKED_STALE",
-     25
+     26
     ],
     [
      "CODE_UNVERIFIED",
@@ -1873,7 +1873,7 @@
     ],
     [
      "CHKMON_REPORT",
-     11
+     12
     ],
     [
      "CONFIRM_BACKLOG",
