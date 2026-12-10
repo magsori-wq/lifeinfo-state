@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 15:17:40",
+ "at": "2026-12-10 15:19:59",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,24 +11,24 @@
     "code": "D4-18",
     "title": "디지털 온누리상품권 할인율 10%, 12월 31일까지 ",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-10",
-    "last_at": "",
+    "last_at": "2026-12-10",
     "lvl": "amber"
    },
    {
@@ -423,7 +423,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "🚀 D4-18 발행 — 디지털 온누리상품권 할인율 10%, 1",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -432,7 +432,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10334,
+   "last_min": 10336,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -476,7 +476,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "🚀 D4-18 발행 — 디지털 온누리상품권 할인율 10%, 1",
    "lvl": "ok"
   },
@@ -484,7 +484,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 48,
+   "last_min": 51,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -492,15 +492,15 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10334,
+   "last_min": 10336,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기",
    "jobs": 0,
-   "last_min": 28,
+   "last_min": 31,
    "cur": "[이부장 접수 14:48] DG-032 게시·PE-032 쓰레",
    "lvl": "ok"
   },
@@ -693,6 +693,13 @@
      "who": "lee"
     },
     {
+     "code": "D4-18",
+     "title": "디지털 온누리상품권 할인율 10%, 12월 31일까지 ",
+     "url": "https://blog.naver.com/magsori8975/224511246052",
+     "at": "2026-12-10",
+     "who": "lee"
+    },
+    {
      "code": "D5-17",
      "title": "안전신문고 포상금 최대 100만 원 — 겨울철 신고 전",
      "url": "https://blog.naver.com/magsori8975/224506119780",
@@ -700,12 +707,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "D4-18",
-     "title": "디지털 온누리상품권 할인율 10%, 12월 31일까지 "
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1068,6 +1070,13 @@
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
+  },
+  {
+   "code": "D4-18",
+   "stage": "naver",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
   }
  ],
  "approvals": [
@@ -1212,8 +1221,8 @@
   "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-10 15:13:07",
-  "age_min": 4
+  "at": "2026-12-10 15:20:05",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
