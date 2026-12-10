@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 23:56:35",
+ "at": "2026-12-10 23:59:06",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -405,7 +405,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 5,
+   "last_min": 7,
    "cur": "개선 5편 ?m=1 색인 요청",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -414,7 +414,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10853,
+   "last_min": 10856,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -459,7 +459,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 2,
-   "last_min": 5,
+   "last_min": 7,
    "cur": "개선 5편 ?m=1 색인 요청",
    "lvl": "ok"
   },
@@ -467,7 +467,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 25,
+   "last_min": 27,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -475,15 +475,15 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10853,
+   "last_min": 10856,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기",
    "jobs": 0,
-   "last_min": 28,
+   "last_min": 31,
    "cur": "[이부장 접수 23:27] 루틴10 이상 보고(야간 글감 1/",
    "lvl": "ok"
   },
@@ -1271,7 +1271,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-10 23:54:15",
-  "age_min": 2
+  "age_min": 4
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1382,11 +1382,11 @@
  "fired": [
   {
    "day": "2026-12-10",
-   "total": 323,
+   "total": 324,
    "kinds": [
     [
      "ASIDE_ALERT",
-     47
+     48
     ],
     [
      "REPORT_UNACKED",
