@@ -1,15 +1,15 @@
 {
- "at": "2026-12-11 02:16:41",
+ "at": "2026-12-11 02:19:09",
  "errors": [],
  "rows": [
   {
    "code": "AM-SP-039",
    "approvals": [],
    "title": "최하빈주니어그랑프리파이널프리",
-   "last_file_at": "2026-12-11 02:11",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "1개 파일"
+   "last_file_at": "2026-12-11 02:17",
+   "stage": "v0",
+   "label": "V0 단계",
+   "detail": "_v0_AM-SP-039_20261211.md · REVISE"
   }
  ],
  "old_inflight": [
@@ -289,7 +289,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-11 02:16:33",
+   "last_at": "2026-12-11 02:19:04",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -352,7 +352,7 @@
   {
    "name": "aromapv 자동 동기",
    "node": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사)",
-   "last_at": "2026-12-11 02:11",
+   "last_at": "2026-12-11 02:17",
    "src": "webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다)",
    "today_n": null,
    "note": "복사된 미리보기 138개",
@@ -361,33 +361,32 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "대기(보고 완료·다음 지시 기다림)",
+  "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 112,
-  "cur": "[이부장 접수 00:24] 루틴10 재조사 완료 3/4 확정(",
+  "last_min": 0,
+  "cur": "AM-SP-039(최하빈 프리) 결재 카드 aroma-sp03",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
-  "draft": [
-   {
-    "code": "AM-SP-039",
-    "title": "최하빈주니어그랑프리파이널프리",
-    "min": 5,
-    "lvl": "ok"
-   }
-  ],
+  "draft": [],
   "v0": [
    {
     "code": "AM-BO-025",
     "title": "",
-    "min": 4475,
+    "min": 4478,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-035",
     "title": "",
-    "min": 5389,
+    "min": 5392,
+    "lvl": "ok"
+   },
+   {
+    "code": "AM-SP-039",
+    "title": "최하빈주니어그랑프리파이널프리",
+    "min": 2,
     "lvl": "ok"
    }
   ],
@@ -1090,7 +1089,7 @@
   "today": "2026-12-11",
   "done_today": 0,
   "published_today": 0,
-  "boss_wait": 0,
+  "boss_wait": 1,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1106,16 +1105,16 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 0,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
   {
    "who": "이대리",
-   "state": "대기(보고 완료·다음 지시 기다림)",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 112,
-   "cur": "[이부장 접수 00:24] 루틴10 재조사 완료 3/4 확정(",
+   "last_min": 0,
+   "cur": "AM-SP-039(최하빈 프리) 결재 카드 aroma-sp03",
    "lvl": "ok"
   },
   {
@@ -1127,10 +1126,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "대기(보고 완료·다음 지시 기다림)",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 112,
-   "cur": "[이부장 접수 00:24] 루틴10 재조사 완료 3/4 확정(",
+   "last_min": 0,
+   "cur": "AM-SP-039(최하빈 프리) 결재 카드 aroma-sp03",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1150,7 +1149,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "대기"
+   "state": "결재 대기 1건"
   }
  ],
  "suppliers": [
@@ -1158,7 +1157,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "02:11",
+   "at": "02:17",
    "today": 1,
    "lvl": "ok",
    "order": null,
@@ -1182,13 +1181,21 @@
    ]
   }
  ],
- "approvals": [],
+ "approvals": [
+  {
+   "kind": "aroma",
+   "id": "aroma-sp039-1211",
+   "what": "【권고】AM-SP-039 스포츠(검색형) 「최하빈 그랑프리 파이널 프리 12일 17시 15분, 5위에서 3위까지 몇 점」 — 프리가 12/12(",
+   "by": "이대리",
+   "waited": ""
+  }
+ ],
  "edits": [],
  "today_events": [
   {
    "code": "AM-SP-039",
    "stage": "proc",
-   "at": "2026-12-11 02:11:52",
+   "at": "2026-12-11 02:17:20",
    "src": "파일 수정 시각"
   }
  ],
@@ -1225,7 +1232,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-11 02:16:33",
+     "chip": "2026-12-11 02:19:04",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1267,7 +1274,7 @@
     {
      "head": "aromapv 자동 동기",
      "lvl": "ok",
-     "chip": "2026-12-11 02:11",
+     "chip": "2026-12-11 02:17",
      "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 138개"
     }
    ]
