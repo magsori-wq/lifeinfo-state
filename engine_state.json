@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 13:20:13",
+ "at": "2026-12-10 13:22:31",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -520,8 +520,8 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 0,
-   "cur": "🚀 C2-36 발행 — 학생건강검진 2027년부터 달라진다 —",
+   "last_min": -1,
+   "cur": "🚀 B4-47 발행 — 2027년 종부세 달라진다 — 실거주 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
   },
@@ -529,7 +529,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10217,
+   "last_min": 10219,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -572,15 +572,15 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 0,
-   "cur": "🚀 C2-36 발행 — 학생건강검진 2027년부터 달라진다 —",
+   "last_min": -1,
+   "cur": "🚀 B4-47 발행 — 2027년 종부세 달라진다 — 실거주 ",
    "lvl": "ok"
   },
   {
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 10,
+   "last_min": 13,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -588,7 +588,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10217,
+   "last_min": 10219,
    "cur": "",
    "lvl": "ok"
   },
@@ -596,7 +596,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 8,
+   "last_min": 10,
    "cur": "이부장 ack r5ecec0 — 결재함 4건 상정됨·사장님께 ",
    "lvl": "ok"
   },
@@ -727,16 +727,23 @@
   "naver": {
    "done": [
     {
-     "code": "E1-08",
-     "title": "국민신문고 휴대전화 인증 변경 — 2027년 1월 14",
-     "url": "https://blog.naver.com/magsori8975/224510768156",
+     "code": "A1-33",
+     "title": "창업지원사업 통합공고 12월 31일 — 업력 7년 미만",
+     "url": "https://blog.naver.com/magsori8975/224511045847",
      "at": "2026-12-10",
      "who": "lee"
     },
     {
-     "code": "A1-33",
-     "title": "창업지원사업 통합공고 12월 31일 — 업력 7년 미만",
-     "url": "https://blog.naver.com/magsori8975/224511045847",
+     "code": "C2-36",
+     "title": "학생건강검진 2027년부터 달라진다 — 건보공단 위탁,",
+     "url": "https://blog.naver.com/magsori8975/224511038317",
+     "at": "2026-12-10",
+     "who": "lee"
+    },
+    {
+     "code": "E1-08",
+     "title": "국민신문고 휴대전화 인증 변경 — 2027년 1월 14",
+     "url": "https://blog.naver.com/magsori8975/224510768156",
      "at": "2026-12-10",
      "who": "lee"
     },
@@ -758,13 +765,6 @@
      "code": "B4-47",
      "title": "2027년 종부세 달라진다 — 실거주 14억·비거주 1",
      "url": "https://blog.naver.com/magsori8975/224510779522",
-     "at": "2026-12-10",
-     "who": "lee"
-    },
-    {
-     "code": "C2-36",
-     "title": "학생건강검진 2027년부터 달라진다 — 건보공단 위탁,",
-     "url": "https://blog.naver.com/magsori8975/224511038317",
      "at": "2026-12-10",
      "who": "lee"
     },
@@ -958,17 +958,24 @@
    "src": "결재 도장"
   },
   {
-   "code": "D5-21",
-   "stage": "proc",
-   "at": "2026-12-10 13:01:11",
-   "src": "topicprop 선별"
+   "code": "C2-36",
+   "stage": "naver",
+   "at": "2026-12-10 12:43:54",
+   "src": "now_log 게시 URL",
+   "who": "lee"
   },
   {
    "code": "A1-33",
    "stage": "naver",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
+   "at": "2026-12-10 12:48:59",
+   "src": "now_log 게시 URL",
    "who": "lee"
+  },
+  {
+   "code": "D5-21",
+   "stage": "proc",
+   "at": "2026-12-10 13:01:11",
+   "src": "topicprop 선별"
   },
   {
    "code": "A1-33",
@@ -992,13 +999,6 @@
   },
   {
    "code": "B4-47",
-   "stage": "naver",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": "lee"
-  },
-  {
-   "code": "C2-36",
    "stage": "naver",
    "at": "",
    "src": "DB osmu_at(날짜뿐)",
@@ -1185,7 +1185,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-10 13:20:14",
-  "age_min": 0
+  "age_min": 2
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
