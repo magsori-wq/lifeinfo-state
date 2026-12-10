@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 14:15:29",
+ "at": "2026-12-10 14:17:50",
  "errors": [],
  "rows": [
   {
@@ -369,7 +369,7 @@
   "who": "이대리",
   "state": "대기",
   "jobs": 0,
-  "last_min": 63,
+  "last_min": 65,
   "cur": "이부장 ack r5ecec0 — 결재함 4건 상정됨·사장님께 ",
   "lvl": "ok"
  },
@@ -380,37 +380,37 @@
    {
     "code": "AM-BO-025",
     "title": "",
-    "min": 3754,
+    "min": 3756,
     "lvl": "ok"
    },
    {
     "code": "AM-BO-026",
     "title": "기프트 넷플릭스첫주순위 3회전따라잡기",
-    "min": 89,
+    "min": 91,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-032",
     "title": "TGA후보작스팀가격",
-    "min": 3,
+    "min": 5,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-032",
     "title": "seg1",
-    "min": 21,
+    "min": 23,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-035",
     "title": "",
-    "min": 4668,
+    "min": 4670,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-038",
     "title": "seg1",
-    "min": 1,
+    "min": 3,
     "lvl": "ok"
    }
   ],
@@ -1111,7 +1111,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 63,
+   "last_min": 65,
    "cur": "이부장 ack r5ecec0 — 결재함 4건 상정됨·사장님께 ",
    "lvl": "ok"
   },
@@ -1126,7 +1126,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 63,
+   "last_min": 65,
    "cur": "이부장 ack r5ecec0 — 결재함 4건 상정됨·사장님께 ",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1194,18 +1194,6 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-SP-038",
-   "stage": "proc",
-   "at": "2026-12-10 12:49:21",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-DG-032",
-   "stage": "proc",
-   "at": "2026-12-10 12:44:26",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-BO-026",
    "stage": "proc",
    "at": "2026-12-10 12:46:26",
@@ -1215,6 +1203,18 @@
    "code": "AM-PE-032",
    "stage": "proc",
    "at": "2026-12-10 12:41:31",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-SP-038",
+   "stage": "proc",
+   "at": "2026-12-10 12:49:21",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-032",
+   "stage": "proc",
+   "at": "2026-12-10 12:44:26",
    "src": "파일 수정 시각"
   },
   {

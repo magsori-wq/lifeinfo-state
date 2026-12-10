@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 14:15:19",
+ "at": "2026-12-10 14:17:38",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -523,7 +523,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 7,
+   "last_min": 0,
    "cur": "🚀 B4-47 발행 — 2027년 종부세 달라진다 — 실거주 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -532,7 +532,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10272,
+   "last_min": 10274,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -576,7 +576,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 7,
+   "last_min": 0,
    "cur": "🚀 B4-47 발행 — 2027년 종부세 달라진다 — 실거주 ",
    "lvl": "ok"
   },
@@ -584,7 +584,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 4,
+   "last_min": 7,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -592,7 +592,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10272,
+   "last_min": 10274,
    "cur": "",
    "lvl": "ok"
   },
@@ -600,7 +600,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 63,
+   "last_min": 65,
    "cur": "이부장 ack r5ecec0 — 결재함 4건 상정됨·사장님께 ",
    "lvl": "ok"
   },
@@ -1006,6 +1006,13 @@
    "src": "결재 도장"
   },
   {
+   "code": "B4-47",
+   "stage": "insta",
+   "at": "2026-12-10 14:16:46",
+   "src": "now_log 게시 URL",
+   "who": ""
+  },
+  {
    "code": "A1-33",
    "stage": "blog",
    "at": "",
@@ -1043,13 +1050,6 @@
    "at": "",
    "src": "DB osmu_at(날짜뿐)",
    "who": "lee"
-  },
-  {
-   "code": "B4-47",
-   "stage": "insta",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": ""
   },
   {
    "code": "C2-36",
@@ -1212,12 +1212,12 @@
  "exec_error": "",
  "reflect": {
   "state": "bad",
-  "ok": 4,
-  "stale": 2,
+  "ok": 5,
+  "stale": 1,
   "bad": 1,
   "na": 0,
-  "at": "2026-12-10 14:11:03",
-  "age_min": 4
+  "at": "2026-12-10 14:15:30",
+  "age_min": 2
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
