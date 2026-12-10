@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 14:43:19",
+ "at": "2026-12-10 14:45:21",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -150,20 +150,19 @@
     "code": "E1-08",
     "title": "국민신문고 휴대전화 인증 변경 — 2027년 1월 14",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-07",
@@ -493,7 +492,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "🚀 D4-18 발행 — 디지털 온누리상품권 할인율 10%, 1",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -502,7 +501,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10300,
+   "last_min": 10302,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -546,7 +545,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "🚀 D4-18 발행 — 디지털 온누리상품권 할인율 10%, 1",
    "lvl": "ok"
   },
@@ -554,7 +553,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 14,
+   "last_min": 16,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -562,7 +561,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10300,
+   "last_min": 10302,
    "cur": "",
    "lvl": "ok"
   },
@@ -570,7 +569,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 15,
+   "last_min": 17,
    "cur": "쓰레드 판정 3건 완료(PE-032 해당→aroma-threa",
    "lvl": "ok"
   },
@@ -809,6 +808,13 @@
      "who": ""
     },
     {
+     "code": "E1-08",
+     "title": "국민신문고 휴대전화 인증 변경 — 2027년 1월 14",
+     "url": "https://www.instagram.com/p/DgwbhJCEVcf/",
+     "at": "2026-12-10",
+     "who": ""
+    },
+    {
      "code": "D5-17",
      "title": "안전신문고 포상금 최대 100만 원 — 겨울철 신고 전",
      "url": "https://www.instagram.com/p/Dgndh7RE-qp/",
@@ -820,10 +826,6 @@
     {
      "code": "D4-18",
      "title": "디지털 온누리상품권 할인율 10%, 12월 31일까지 "
-    },
-    {
-     "code": "E1-08",
-     "title": "국민신문고 휴대전화 인증 변경 — 2027년 1월 14"
     }
    ]
   },
@@ -1066,6 +1068,13 @@
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
+  },
+  {
+   "code": "E1-08",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": ""
   }
  ],
  "approvals": [],
@@ -1197,12 +1206,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 6,
-  "stale": 1,
+  "ok": 5,
+  "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-10 14:38:19",
-  "age_min": 4
+  "at": "2026-12-10 14:44:54",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
