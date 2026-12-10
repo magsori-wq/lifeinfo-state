@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 21:51:13",
+ "at": "2026-12-10 21:53:55",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -105,6 +105,26 @@
     },
     "plan": {},
     "pub": "2026-12-10",
+    "last_at": "2026-12-10",
+    "lvl": "ok"
+   },
+   {
+    "code": "C4-16",
+    "title": "자가도뇨 카테터 지원금 인상, 처방전 날짜부터 보세요",
+    "left": [],
+    "ch": {
+     "blog": true,
+     "naver": true,
+     "insta": true,
+     "threads": true
+    },
+    "who": {
+     "naver": "lee",
+     "insta": "",
+     "threads": "lee"
+    },
+    "plan": {},
+    "pub": "2026-12-05",
     "last_at": "2026-12-10",
     "lvl": "ok"
    },
@@ -385,7 +405,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 2,
+   "last_min": 5,
    "cur": "C4-16 자가도뇨 카테터 지원금 인상 — 쓰레드",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -394,7 +414,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10728,
+   "last_min": 10730,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -416,13 +436,14 @@
  "producers": [
   {
    "who": "이과장",
-   "made": "새 글 초안·발행 7편 · 개선 반영 0편",
+   "made": "새 글 초안·발행 8편 · 개선 반영 0편",
    "codes": [
     "A1-33",
     "A5-28",
     "B1-13",
     "B4-47",
     "C2-36",
+    "C4-16",
     "D4-18",
     "E1-08"
    ]
@@ -438,7 +459,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 2,
+   "last_min": 5,
    "cur": "C4-16 자가도뇨 카테터 지원금 인상 — 쓰레드",
    "lvl": "ok"
   },
@@ -446,7 +467,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 32,
+   "last_min": 35,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -454,7 +475,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10728,
+   "last_min": 10730,
    "cur": "",
    "lvl": "ok"
   },
@@ -462,7 +483,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 56,
+   "last_min": 58,
    "cur": "[이부장 접수 20:54] 20:55 마감 보고(막힘·결재 대",
    "lvl": "ok"
   },
@@ -531,17 +552,18 @@
  ],
  "kpi": {
   "today": "2026-12-10",
-  "done_today": 7,
+  "done_today": 8,
   "done_codes": [
    "A1-33",
    "A5-28",
    "B1-13",
    "B4-47",
    "C2-36",
+   "C4-16",
    "D4-18",
    "E1-08"
   ],
-  "published_today": 7,
+  "published_today": 8,
   "boss_wait": 3,
   "incidents_by_code": {
    "0": 0,
@@ -608,6 +630,13 @@
      "url": "https://lifeinfo8975.blogspot.com/2026/12/100.html",
      "at": "2026-12-06",
      "who": ""
+    },
+    {
+     "code": "C4-16",
+     "title": "자가도뇨 카테터 지원금 인상, 처방전 날짜부터 보세요",
+     "url": "https://lifeinfo8975.blogspot.com/2026/12/blog-post_05.html",
+     "at": "2026-12-05",
+     "who": ""
     }
    ],
    "wait": []
@@ -661,6 +690,13 @@
      "title": "2027년 종부세 달라진다 — 실거주 14억·비거주 1",
      "url": "https://blog.naver.com/magsori8975/224510779522",
      "at": "2026-12-10",
+     "who": "lee"
+    },
+    {
+     "code": "C4-16",
+     "title": "자가도뇨 카테터 지원금 인상, 처방전 날짜부터 보세요",
+     "url": "https://blog.naver.com/magsori8975/224505963878",
+     "at": "2026-12-06",
      "who": "lee"
     },
     {
@@ -730,6 +766,13 @@
      "url": "https://www.instagram.com/p/Dgndh7RE-qp/",
      "at": "2026-12-07",
      "who": ""
+    },
+    {
+     "code": "C4-16",
+     "title": "자가도뇨 카테터 지원금 인상, 처방전 날짜부터 보세요",
+     "url": "https://www.instagram.com/p/Dgl_3MZkWNx/",
+     "at": "2026-12-06",
+     "who": ""
     }
    ],
    "wait": []
@@ -775,6 +818,13 @@
      "code": "C2-36",
      "title": "학생건강검진 2027년부터 달라진다 — 건보공단 위탁,",
      "url": "https://www.threads.com/@magsori8975/post/DgwdN_dgQXa",
+     "at": "2026-12-10",
+     "who": "lee"
+    },
+    {
+     "code": "C4-16",
+     "title": "자가도뇨 카테터 지원금 인상, 처방전 날짜부터 보세요",
+     "url": "https://www.threads.com/@magsori8975/post/DgxMp71kte8",
      "at": "2026-12-10",
      "who": "lee"
     },
@@ -1064,6 +1114,13 @@
    "src": "pub_dates(날짜뿐)"
   },
   {
+   "code": "C4-16",
+   "stage": "threads",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
    "code": "D4-18",
    "stage": "threads",
    "at": "",
@@ -1078,6 +1135,7 @@
   "B1-13": "완결",
   "B4-47": "완결",
   "C2-36": "완결",
+  "C4-16": "완결",
   "D4-18": "완결",
   "D5-17": "완결",
   "E1-08": "완결"
@@ -1134,6 +1192,14 @@
     "live": null
    },
    "C2-36": {
+    "stage": "no_fit",
+    "icon": "☑️",
+    "label": "붙일 것 없음",
+    "links": 0,
+    "attached": 0,
+    "live": null
+   },
+   "C4-16": {
     "stage": "no_fit",
     "icon": "☑️",
     "label": "붙일 것 없음",
@@ -1199,13 +1265,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "bad",
-  "ok": 4,
+  "state": "stale",
+  "ok": 5,
   "stale": 2,
-  "bad": 1,
+  "bad": 0,
   "na": 0,
-  "at": "2026-12-10 21:47:04",
-  "age_min": 4
+  "at": "2026-12-10 21:52:59",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
