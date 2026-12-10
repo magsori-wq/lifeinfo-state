@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 14:20:18",
+ "at": "2026-12-10 14:22:58",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -106,20 +106,19 @@
     "code": "C2-36",
     "title": "학생건강검진 2027년부터 달라진다 — 건보공단 위탁,",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-10",
@@ -530,7 +529,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "🚀 B4-47 발행 — 2027년 종부세 달라진다 — 실거주 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -539,7 +538,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10277,
+   "last_min": 10279,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -583,7 +582,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "🚀 B4-47 발행 — 2027년 종부세 달라진다 — 실거주 ",
    "lvl": "ok"
   },
@@ -591,7 +590,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 9,
+   "last_min": 12,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -599,7 +598,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10277,
+   "last_min": 10279,
    "cur": "",
    "lvl": "ok"
   },
@@ -607,7 +606,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 68,
+   "last_min": 70,
    "cur": "이부장 ack r5ecec0 — 결재함 4건 상정됨·사장님께 ",
    "lvl": "ok"
   },
@@ -818,6 +817,13 @@
      "who": ""
     },
     {
+     "code": "C2-36",
+     "title": "학생건강검진 2027년부터 달라진다 — 건보공단 위탁,",
+     "url": "https://www.instagram.com/p/DgwY7E4kTEh/",
+     "at": "2026-12-10",
+     "who": ""
+    },
+    {
      "code": "D5-17",
      "title": "안전신문고 포상금 최대 100만 원 — 겨울철 신고 전",
      "url": "https://www.instagram.com/p/Dgndh7RE-qp/",
@@ -837,10 +843,6 @@
     {
      "code": "B1-13",
      "title": "2027 신용카드 소득공제 대중교통 40% 삭제 — 추"
-    },
-    {
-     "code": "C2-36",
-     "title": "학생건강검진 2027년부터 달라진다 — 건보공단 위탁,"
     },
     {
      "code": "D4-18",
@@ -1060,6 +1062,13 @@
   },
   {
    "code": "C2-36",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": ""
+  },
+  {
+   "code": "C2-36",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -1223,7 +1232,7 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-10 14:20:08",
+  "at": "2026-12-10 14:22:08",
   "age_min": 0
  },
  "design_signals": [

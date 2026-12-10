@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 14:20:29",
+ "at": "2026-12-10 14:23:07",
  "errors": [],
  "rows": [
   {
@@ -369,7 +369,7 @@
   "who": "이대리",
   "state": "대기",
   "jobs": 0,
-  "last_min": 68,
+  "last_min": 70,
   "cur": "이부장 ack r5ecec0 — 결재함 4건 상정됨·사장님께 ",
   "lvl": "ok"
  },
@@ -380,37 +380,37 @@
    {
     "code": "AM-BO-025",
     "title": "",
-    "min": 3759,
+    "min": 3762,
     "lvl": "ok"
    },
    {
     "code": "AM-BO-026",
     "title": "seg1",
-    "min": 1,
+    "min": 4,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-032",
     "title": "TGA후보작스팀가격",
-    "min": 8,
+    "min": 11,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-032",
     "title": "seg1",
-    "min": 26,
+    "min": 29,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-035",
     "title": "",
-    "min": 4673,
+    "min": 4676,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-038",
     "title": "seg1",
-    "min": 6,
+    "min": 9,
     "lvl": "ok"
    }
   ],
@@ -1111,7 +1111,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 68,
+   "last_min": 70,
    "cur": "이부장 ack r5ecec0 — 결재함 4건 상정됨·사장님께 ",
    "lvl": "ok"
   },
@@ -1126,7 +1126,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 68,
+   "last_min": 70,
    "cur": "이부장 ack r5ecec0 — 결재함 4건 상정됨·사장님께 ",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1194,9 +1194,9 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-DG-032",
+   "code": "AM-SP-038",
    "stage": "proc",
-   "at": "2026-12-10 12:44:26",
+   "at": "2026-12-10 12:49:21",
    "src": "파일 수정 시각"
   },
   {
@@ -1206,15 +1206,15 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-SP-038",
-   "stage": "proc",
-   "at": "2026-12-10 12:49:21",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-PE-032",
    "stage": "proc",
    "at": "2026-12-10 12:41:31",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-032",
+   "stage": "proc",
+   "at": "2026-12-10 12:44:26",
    "src": "파일 수정 시각"
   },
   {
