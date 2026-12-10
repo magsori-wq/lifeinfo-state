@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 12:27:44",
+ "at": "2026-12-10 12:30:26",
  "errors": [],
  "rows": [
   {
@@ -10,6 +10,15 @@
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-BO-025_20261207.md · 판정 미확인"
+  },
+  {
+   "code": "AM-PE-032",
+   "approvals": [],
+   "title": "둠스데이듄러닝타임예매율",
+   "last_file_at": "2026-12-10 12:29",
+   "stage": "draft",
+   "label": "초안",
+   "detail": "1개 파일"
   }
  ],
  "old_inflight": [
@@ -259,7 +268,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-10 12:27:43",
+   "last_at": "2026-12-10 12:30:14",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -333,24 +342,31 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 3,
+  "last_min": 6,
   "cur": "⚠ 루틴 이상: 12-10 야간 글감 0/4 — 12:25 카",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
-  "draft": [],
+  "draft": [
+   {
+    "code": "AM-PE-032",
+    "title": "둠스데이듄러닝타임예매율",
+    "min": 1,
+    "lvl": "ok"
+   }
+  ],
   "v0": [
    {
     "code": "AM-BO-025",
     "title": "",
-    "min": 3646,
+    "min": 3649,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-035",
     "title": "",
-    "min": 4560,
+    "min": 4563,
     "lvl": "ok"
    }
   ],
@@ -1051,7 +1067,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 6,
    "cur": "⚠ 루틴 이상: 12-10 야간 글감 0/4 — 12:25 카",
    "lvl": "ok"
   },
@@ -1066,7 +1082,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 6,
    "cur": "⚠ 루틴 이상: 12-10 야간 글감 0/4 — 12:25 카",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1094,12 +1110,12 @@
   {
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
-   "ran": false,
-   "at": "",
-   "today": 0,
-   "lvl": "idle",
+   "ran": true,
+   "at": "12:29",
+   "today": 1,
+   "lvl": "ok",
    "order": null,
-   "note": "오늘 파일(drafts·previews)이 움직인 글 0편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
+   "note": "오늘 파일(drafts·previews)이 움직인 글 1편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
   },
   {
    "who": "루틴10(aroma 야간 글감)",
@@ -1113,13 +1129,22 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 0편",
-   "codes": []
+   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 1편",
+   "codes": [
+    "AM-PE-032"
+   ]
   }
  ],
  "approvals": [],
  "edits": [],
- "today_events": [],
+ "today_events": [
+  {
+   "code": "AM-PE-032",
+   "stage": "proc",
+   "at": "2026-12-10 12:29:18",
+   "src": "파일 수정 시각"
+  }
+ ],
  "incidents": [],
  "stage_of": {},
  "design_signals": [],
@@ -1153,7 +1178,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-10 12:27:43",
+     "chip": "2026-12-10 12:30:14",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
