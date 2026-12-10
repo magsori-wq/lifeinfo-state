@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 15:14:38",
+ "at": "2026-12-10 15:17:40",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -202,7 +202,7 @@
  ],
  "aside": {
   "state": "휴면 — 이과장 직접 게시(aside repl) · 2026-12-31 재연결",
-  "queue": 2,
+  "queue": 1,
   "busy": false,
   "lvl": "ok",
   "direct": "2026-12-31"
@@ -423,7 +423,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 0,
+   "last_min": 3,
    "cur": "🚀 D4-18 발행 — 디지털 온누리상품권 할인율 10%, 1",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -432,7 +432,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10331,
+   "last_min": 10334,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -440,7 +440,7 @@
   {
    "who": "Aside",
    "state": "휴면(2026-12-31 재연결 · 게시는 이과장)",
-   "jobs": 2,
+   "jobs": 1,
    "lvl": "ok",
    "role": "허브·4종착 배송"
   },
@@ -476,7 +476,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 0,
+   "last_min": 3,
    "cur": "🚀 D4-18 발행 — 디지털 온누리상품권 할인율 10%, 1",
    "lvl": "ok"
   },
@@ -484,7 +484,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 45,
+   "last_min": 48,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -492,7 +492,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10331,
+   "last_min": 10334,
    "cur": "",
    "lvl": "ok"
   },
@@ -500,14 +500,14 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 25,
+   "last_min": 28,
    "cur": "[이부장 접수 14:48] DG-032 게시·PE-032 쓰레",
    "lvl": "ok"
   },
   {
    "who": "Aside",
    "state": "휴면(2026-12-31 재연결 · 게시는 이과장)",
-   "jobs": 2,
+   "jobs": 1,
    "lvl": "ok"
   },
   {
@@ -1150,11 +1150,11 @@
     "live": null
    },
    "D4-18": {
-    "stage": "no_fit",
-    "icon": "☑️",
-    "label": "붙일 것 없음",
-    "links": 0,
-    "attached": 0,
+    "stage": "attached",
+    "icon": "📝",
+    "label": "원고 부착",
+    "links": 2,
+    "attached": 2,
     "live": null
    },
    "D5-17": {
@@ -1199,9 +1199,9 @@
    }
   },
   "summary": {
-   "links": 76,
+   "links": 78,
    "unattached": 34,
-   "posts_issued": 52,
+   "posts_issued": 53,
    "live_posts": 39
   }
  },
@@ -1213,7 +1213,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-10 15:13:07",
-  "age_min": 1
+  "age_min": 4
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1324,7 +1324,7 @@
  "fired": [
   {
    "day": "2026-12-10",
-   "total": 241,
+   "total": 245,
    "kinds": [
     [
      "ASIDE_ALERT",
