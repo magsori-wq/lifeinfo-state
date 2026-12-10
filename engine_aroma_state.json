@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 14:06:32",
+ "at": "2026-12-10 14:09:06",
  "errors": [],
  "rows": [
   {
@@ -24,7 +24,7 @@
    "code": "AM-DG-032",
    "approvals": [],
    "title": "TGA후보작스팀가격",
-   "last_file_at": "2026-12-10 12:44",
+   "last_file_at": "2026-12-10 14:06",
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-DG-032_20261210.md · 판정 미확인"
@@ -369,7 +369,7 @@
   "who": "이대리",
   "state": "대기",
   "jobs": 0,
-  "last_min": 54,
+  "last_min": 56,
   "cur": "이부장 ack r5ecec0 — 결재함 4건 상정됨·사장님께 ",
   "lvl": "ok"
  },
@@ -380,37 +380,37 @@
    {
     "code": "AM-BO-025",
     "title": "",
-    "min": 3745,
+    "min": 3748,
     "lvl": "ok"
    },
    {
     "code": "AM-BO-026",
     "title": "기프트 넷플릭스첫주순위 3회전따라잡기",
-    "min": 80,
+    "min": 83,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-032",
     "title": "TGA후보작스팀가격",
-    "min": 82,
+    "min": 3,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-032",
     "title": "seg1",
-    "min": 12,
+    "min": 15,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-035",
     "title": "",
-    "min": 4659,
+    "min": 4662,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-038",
     "title": "챔피언스리그6차전결과한국선수4팀",
-    "min": 77,
+    "min": 80,
     "lvl": "ok"
    }
   ],
@@ -1111,7 +1111,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 54,
+   "last_min": 56,
    "cur": "이부장 ack r5ecec0 — 결재함 4건 상정됨·사장님께 ",
    "lvl": "ok"
   },
@@ -1126,7 +1126,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 54,
+   "last_min": 56,
    "cur": "이부장 ack r5ecec0 — 결재함 4건 상정됨·사장님께 ",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1155,7 +1155,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "13:54",
+   "at": "14:06",
    "today": 4,
    "lvl": "ok",
    "order": null,
@@ -1186,9 +1186,9 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-BO-026",
+   "code": "AM-DG-032",
    "stage": "proc",
-   "at": "2026-12-10 12:46:26",
+   "at": "2026-12-10 12:44:26",
    "src": "파일 수정 시각"
   },
   {
@@ -1198,9 +1198,9 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-DG-032",
+   "code": "AM-BO-026",
    "stage": "proc",
-   "at": "2026-12-10 12:44:26",
+   "at": "2026-12-10 12:46:26",
    "src": "파일 수정 시각"
   },
   {
