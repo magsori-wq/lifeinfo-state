@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 15:27:19",
+ "at": "2026-12-10 15:29:32",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,20 +11,19 @@
     "code": "D4-18",
     "title": "디지털 온누리상품권 할인율 10%, 12월 31일까지 ",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-10",
@@ -405,7 +404,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 1,
+   "last_min": -1,
    "cur": "🚀 D4-18 발행 — 디지털 온누리상품권 할인율 10%, 1",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -414,7 +413,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10344,
+   "last_min": 10346,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -458,7 +457,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 1,
+   "last_min": -1,
    "cur": "🚀 D4-18 발행 — 디지털 온누리상품권 할인율 10%, 1",
    "lvl": "ok"
   },
@@ -466,7 +465,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 58,
+   "last_min": 60,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -474,7 +473,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10344,
+   "last_min": 10346,
    "cur": "",
    "lvl": "ok"
   },
@@ -482,7 +481,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 38,
+   "last_min": 40,
    "cur": "[이부장 접수 14:48] DG-032 게시·PE-032 쓰레",
    "lvl": "ok"
   },
@@ -694,6 +693,13 @@
   "insta": {
    "done": [
     {
+     "code": "D4-18",
+     "title": "디지털 온누리상품권 할인율 10%, 12월 31일까지 ",
+     "url": "https://www.instagram.com/p/DgwggK7EabU/",
+     "at": "2026-12-10",
+     "who": ""
+    },
+    {
      "code": "E1-08",
      "title": "국민신문고 휴대전화 인증 변경 — 2027년 1월 14",
      "url": "https://www.instagram.com/p/DgwbhJCEVcf/",
@@ -743,12 +749,7 @@
      "who": ""
     }
    ],
-   "wait": [
-    {
-     "code": "D4-18",
-     "title": "디지털 온누리상품권 할인율 10%, 12월 31일까지 "
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -974,6 +975,13 @@
    "who": "lee"
   },
   {
+   "code": "D4-18",
+   "stage": "insta",
+   "at": "2026-12-10 15:29:08",
+   "src": "now_log 게시 URL",
+   "who": ""
+  },
+  {
    "code": "A1-33",
    "stage": "threads",
    "at": "",
@@ -1194,8 +1202,8 @@
   "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-10 15:23:18",
-  "age_min": 4
+  "at": "2026-12-10 15:28:11",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
