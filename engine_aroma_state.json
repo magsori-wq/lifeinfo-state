@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 08:56:04",
+ "at": "2026-12-11 08:58:24",
  "errors": [],
  "rows": [
   {
@@ -10,6 +10,24 @@
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-SP-039_20261211.md · REVISE"
+  },
+  {
+   "code": "AM-BO-027",
+   "approvals": [],
+   "title": "가능한사랑골든글로브4부문",
+   "last_file_at": "2026-12-11 08:57",
+   "stage": "draft",
+   "label": "초안",
+   "detail": "1개 파일"
+  },
+  {
+   "code": "AM-PE-033",
+   "approvals": [],
+   "title": "크리스마스어린이영화개봉작비교",
+   "last_file_at": "2026-12-11 08:57",
+   "stage": "draft",
+   "label": "초안",
+   "detail": "1개 파일"
   }
  ],
  "old_inflight": [
@@ -289,7 +307,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-11 08:55:47",
+   "last_at": "2026-12-11 08:58:17",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -352,10 +370,10 @@
   {
    "name": "aromapv 자동 동기",
    "node": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사)",
-   "last_at": "2026-12-11 02:17",
+   "last_at": "2026-12-11 08:57",
    "src": "webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다)",
    "today_n": null,
-   "note": "복사된 미리보기 138개",
+   "note": "복사된 미리보기 140개",
    "at_node": "boss"
   }
  ],
@@ -363,30 +381,43 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 20,
+  "last_min": 22,
   "cur": "[이부장 접수 08:35] 08:20 빈 칸 3(방송·공연·디",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
-  "draft": [],
+  "draft": [
+   {
+    "code": "AM-BO-027",
+    "title": "가능한사랑골든글로브4부문",
+    "min": 1,
+    "lvl": "ok"
+   },
+   {
+    "code": "AM-PE-033",
+    "title": "크리스마스어린이영화개봉작비교",
+    "min": 1,
+    "lvl": "ok"
+   }
+  ],
   "v0": [
    {
     "code": "AM-BO-025",
     "title": "",
-    "min": 4875,
+    "min": 4877,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-035",
     "title": "",
-    "min": 5789,
+    "min": 5791,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-039",
     "title": "최하빈주니어그랑프리파이널프리",
-    "min": 395,
+    "min": 397,
     "lvl": "ok"
    }
   ],
@@ -1113,7 +1144,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 20,
+   "last_min": 22,
    "cur": "[이부장 접수 08:35] 08:20 빈 칸 3(방송·공연·디",
    "lvl": "ok"
   },
@@ -1128,7 +1159,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 20,
+   "last_min": 22,
    "cur": "[이부장 접수 08:35] 08:20 빈 칸 3(방송·공연·디",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1157,11 +1188,11 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "02:21",
-   "today": 1,
+   "at": "08:57",
+   "today": 3,
    "lvl": "ok",
    "order": null,
-   "note": "오늘 파일(drafts·previews)이 움직인 글 1편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
+   "note": "오늘 파일(drafts·previews)이 움직인 글 3편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
   },
   {
    "who": "루틴10(aroma 야간 글감)",
@@ -1175,8 +1206,10 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 1편",
+   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 3편",
    "codes": [
+    "AM-BO-027",
+    "AM-PE-033",
     "AM-SP-039"
    ]
   }
@@ -1193,9 +1226,21 @@
  "edits": [],
  "today_events": [
   {
+   "code": "AM-BO-027",
+   "stage": "proc",
+   "at": "2026-12-11 08:57:10",
+   "src": "파일 수정 시각"
+  },
+  {
    "code": "AM-SP-039",
    "stage": "proc",
    "at": "2026-12-11 02:17:36",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-PE-033",
+   "stage": "proc",
+   "at": "2026-12-11 08:57:10",
    "src": "파일 수정 시각"
   }
  ],
@@ -1232,7 +1277,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-11 08:55:47",
+     "chip": "2026-12-11 08:58:17",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1274,8 +1319,8 @@
     {
      "head": "aromapv 자동 동기",
      "lvl": "ok",
-     "chip": "2026-12-11 02:17",
-     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 138개"
+     "chip": "2026-12-11 08:57",
+     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 140개"
     }
    ]
   },
