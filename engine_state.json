@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 12:53:11",
+ "at": "2026-12-10 12:55:10",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -518,7 +518,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10190,
+   "last_min": 10192,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -569,7 +569,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 16,
+   "last_min": 18,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -577,7 +577,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 10190,
+   "last_min": 10192,
    "cur": "",
    "lvl": "ok"
   },
@@ -585,7 +585,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "⏸ 대기 — 12-10 새 글 4편 승인 대기(pe032·dg",
    "lvl": "ok"
   },
@@ -1141,7 +1141,7 @@
   "bad": 1,
   "na": 0,
   "at": "2026-12-10 12:53:15",
-  "age_min": 0
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1252,11 +1252,11 @@
  "fired": [
   {
    "day": "2026-12-10",
-   "total": 164,
+   "total": 167,
    "kinds": [
     [
      "ASIDE_ALERT",
-     21
+     22
     ],
     [
      "REPORT_UNACKED",
@@ -1264,7 +1264,7 @@
     ],
     [
      "CHKMON_REPORT",
-     15
+     16
     ],
     [
      "RLOG_BLOCKED_STALE",
