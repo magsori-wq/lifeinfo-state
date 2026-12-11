@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 13:30:46",
+ "at": "2026-12-11 13:32:44",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,20 +11,19 @@
     "code": "A2-52",
     "title": "겨울방학 틈새돌봄 신청 12월 14일부터, 초등생 점심",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-11",
@@ -459,7 +458,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "🚀 A2-52 발행 — 겨울방학 틈새돌봄 신청 12월 14일부",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -468,7 +467,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 11667,
+   "last_min": 11669,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -508,7 +507,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "🚀 A2-52 발행 — 겨울방학 틈새돌봄 신청 12월 14일부",
    "lvl": "ok"
   },
@@ -516,7 +515,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -524,7 +523,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 11667,
+   "last_min": 11669,
    "cur": "",
    "lvl": "ok"
   },
@@ -532,7 +531,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 17,
+   "last_min": 19,
    "cur": "[이부장 접수 13:12] 루틴10 12-10 23시 회차 비",
    "lvl": "ok"
   },
@@ -794,6 +793,13 @@
      "who": "lee"
     },
     {
+     "code": "A2-52",
+     "title": "겨울방학 틈새돌봄 신청 12월 14일부터, 초등생 점심",
+     "url": "https://www.instagram.com/p/Dgy4FXhkd1I/",
+     "at": "2026-12-11",
+     "who": ""
+    },
+    {
      "code": "A1-33",
      "title": "창업지원사업 통합공고 12월 31일 — 업력 7년 미만",
      "url": "https://www.instagram.com/p/DgwZYAtkd_X/",
@@ -851,10 +857,6 @@
     }
    ],
    "wait": [
-    {
-     "code": "A2-52",
-     "title": "겨울방학 틈새돌봄 신청 12월 14일부터, 초등생 점심"
-    },
     {
      "code": "F4-47",
      "title": "국립공원 생태탐방원 주중 20% 할인, 2027년 1~"
@@ -1084,6 +1086,13 @@
   },
   {
    "code": "A2-52",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": ""
+  },
+  {
+   "code": "A2-52",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -1256,13 +1265,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "bad",
-  "ok": 5,
+  "state": "stale",
+  "ok": 6,
   "stale": 1,
-  "bad": 1,
+  "bad": 0,
   "na": 0,
-  "at": "2026-12-11 13:29:20",
-  "age_min": 1
+  "at": "2026-12-11 13:32:44",
+  "age_min": 0
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
