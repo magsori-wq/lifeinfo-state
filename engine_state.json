@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 13:53:17",
+ "at": "2026-12-11 13:55:58",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,20 +11,19 @@
     "code": "F4-47",
     "title": "국립공원 생태탐방원 주중 20% 할인, 2027년 1~",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-11",
@@ -438,7 +437,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 11,
+   "last_min": 14,
    "cur": "🚀 F4-47 발행 — 국립공원 생태탐방원 주중 20% 할인,",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -447,7 +446,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 11690,
+   "last_min": 11692,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -487,7 +486,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 11,
+   "last_min": 14,
    "cur": "🚀 F4-47 발행 — 국립공원 생태탐방원 주중 20% 할인,",
    "lvl": "ok"
   },
@@ -495,7 +494,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 24,
+   "last_min": 27,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -503,7 +502,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 11690,
+   "last_min": 11692,
    "cur": "",
    "lvl": "ok"
   },
@@ -511,7 +510,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 40,
+   "last_min": 43,
    "cur": "[이부장 접수 13:12] 루틴10 12-10 23시 회차 비",
    "lvl": "ok"
   },
@@ -783,6 +782,13 @@
      "who": "lee"
     },
     {
+     "code": "F4-47",
+     "title": "국립공원 생태탐방원 주중 20% 할인, 2027년 1~",
+     "url": "https://www.instagram.com/p/Dgy5TZcEfDd/",
+     "at": "2026-12-11",
+     "who": ""
+    },
+    {
      "code": "A1-33",
      "title": "창업지원사업 통합공고 12월 31일 — 업력 7년 미만",
      "url": "https://www.instagram.com/p/DgwZYAtkd_X/",
@@ -839,12 +845,7 @@
      "who": ""
     }
    ],
-   "wait": [
-    {
-     "code": "F4-47",
-     "title": "국립공원 생태탐방원 주중 20% 할인, 2027년 1~"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -1105,6 +1106,13 @@
   },
   {
    "code": "F4-47",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": ""
+  },
+  {
+   "code": "F4-47",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -1271,7 +1279,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-11 13:51:19",
-  "age_min": 1
+  "age_min": 4
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
