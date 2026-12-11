@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 20:27:48",
+ "at": "2026-12-11 20:29:49",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -576,7 +576,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 3,
-   "last_min": 116,
+   "last_min": 118,
    "cur": "🚀 E4-22 발행 — 연계정보(CI) 주민등록번호 분리보관,",
    "lvl": "amber",
    "role": "②처리·④발행 운전"
@@ -585,7 +585,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12084,
+   "last_min": 12086,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -630,7 +630,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 3,
-   "last_min": 116,
+   "last_min": 118,
    "cur": "🚀 E4-22 발행 — 연계정보(CI) 주민등록번호 분리보관,",
    "lvl": "amber"
   },
@@ -638,7 +638,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 143,
+   "last_min": 145,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -646,7 +646,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12084,
+   "last_min": 12086,
    "cur": "",
    "lvl": "ok"
   },
@@ -654,7 +654,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 104,
+   "last_min": 106,
    "cur": "[이부장 접수 18:43] 이대리 18:27 회신 접수 — 대",
    "lvl": "ok"
   },
@@ -1817,7 +1817,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-11 20:22:56",
-  "age_min": 4
+  "age_min": 6
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1926,11 +1926,11 @@
  "fired": [
   {
    "day": "2026-12-11",
-   "total": 312,
+   "total": 319,
    "kinds": [
     [
      "ASIDE_ALERT",
-     48
+     49
     ],
     [
      "REPORT_UNACKED",
@@ -1949,15 +1949,15 @@
      23
     ],
     [
+     "CODE_UNVERIFIED",
+     16
+    ],
+    [
      "TOWER_OWED",
      11
     ],
     [
      "AUTO_CONFIRM",
-     10
-    ],
-    [
-     "CODE_UNVERIFIED",
      10
     ]
    ]
