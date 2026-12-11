@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 13:55:58",
+ "at": "2026-12-11 13:58:01",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -437,7 +437,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 14,
+   "last_min": -1,
    "cur": "🚀 F4-47 발행 — 국립공원 생태탐방원 주중 20% 할인,",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -446,7 +446,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 11692,
+   "last_min": 11694,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -486,7 +486,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 4,
-   "last_min": 14,
+   "last_min": -1,
    "cur": "🚀 F4-47 발행 — 국립공원 생태탐방원 주중 20% 할인,",
    "lvl": "ok"
   },
@@ -494,7 +494,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 27,
+   "last_min": 29,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -502,7 +502,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 11692,
+   "last_min": 11694,
    "cur": "",
    "lvl": "ok"
   },
@@ -510,7 +510,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 43,
+   "last_min": 45,
    "cur": "[이부장 접수 13:12] 루틴10 12-10 23시 회차 비",
    "lvl": "ok"
   },
@@ -768,6 +768,13 @@
   "insta": {
    "done": [
     {
+     "code": "F4-47",
+     "title": "국립공원 생태탐방원 주중 20% 할인, 2027년 1~",
+     "url": "https://www.instagram.com/p/Dgy5TZcEfDd/",
+     "at": "2026-12-11",
+     "who": ""
+    },
+    {
      "code": "A2-52",
      "title": "겨울방학 틈새돌봄 신청 12월 14일부터, 초등생 점심",
      "url": "https://www.instagram.com/p/Dgy4FXhkd1I/",
@@ -780,13 +787,6 @@
      "url": "https://www.instagram.com/p/DgyrJDNEZFn/",
      "at": "2026-12-11",
      "who": "lee"
-    },
-    {
-     "code": "F4-47",
-     "title": "국립공원 생태탐방원 주중 20% 할인, 2027년 1~",
-     "url": "https://www.instagram.com/p/Dgy5TZcEfDd/",
-     "at": "2026-12-11",
-     "who": ""
     },
     {
      "code": "A1-33",
@@ -1086,6 +1086,13 @@
    "who": "lee"
   },
   {
+   "code": "F4-47",
+   "stage": "insta",
+   "at": "2026-12-11 13:57:31",
+   "src": "now_log 게시 URL",
+   "who": ""
+  },
+  {
    "code": "A2-52",
    "stage": "threads",
    "at": "",
@@ -1103,13 +1110,6 @@
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
-  },
-  {
-   "code": "F4-47",
-   "stage": "insta",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": ""
   },
   {
    "code": "F4-47",
@@ -1274,12 +1274,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 5,
-  "stale": 2,
+  "ok": 4,
+  "stale": 3,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-11 13:51:19",
-  "age_min": 4
+  "at": "2026-12-11 13:56:49",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
@@ -1390,7 +1390,7 @@
  "fired": [
   {
    "day": "2026-12-11",
-   "total": 130,
+   "total": 132,
    "kinds": [
     [
      "ASIDE_ALERT",
@@ -1402,7 +1402,7 @@
     ],
     [
      "REPORT_UNACKED",
-     13
+     14
     ],
     [
      "NEW_BOSS_ITEM",
