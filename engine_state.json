@@ -1,12 +1,12 @@
 {
- "at": "2026-12-12 02:53:14",
+ "at": "2026-12-12 02:55:15",
  "nodes": {
   "draft": [],
   "v0": [
    {
     "code": "D1-35",
     "title": "군 경력증명서 8종, 12월 11일부터 정부24에서 발",
-    "min": 173,
+    "min": 175,
     "lvl": "red"
    }
   ],
@@ -450,7 +450,7 @@
   {
    "p": 1,
    "what": "V0 지연 D1-35 군 경력증명서 8종, 12월 11일부터 정부24에서 발",
-   "min": 173,
+   "min": 175,
    "owner": "이부장"
   },
   {
@@ -637,7 +637,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 7,
+   "last_min": 9,
    "cur": "✍️ D1-35 초안 — 군 경력증명서 8종 — 제대군인이 취",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -646,7 +646,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12470,
+   "last_min": 12472,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -685,7 +685,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 7,
+   "last_min": 9,
    "cur": "✍️ D1-35 초안 — 군 경력증명서 8종 — 제대군인이 취",
    "lvl": "ok"
   },
@@ -693,7 +693,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 19,
+   "last_min": 21,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -701,7 +701,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12470,
+   "last_min": 12472,
    "cur": "",
    "lvl": "ok"
   },
@@ -709,7 +709,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "02:53 점검 할 일 0·사장님 대기 0 (승인 4건 게시 ",
    "lvl": "ok"
   },
@@ -1653,12 +1653,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 6,
-  "stale": 1,
+  "ok": 5,
+  "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-12 02:51:02",
-  "age_min": 2
+  "at": "2026-12-12 02:55:04",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1767,23 +1767,27 @@
  "fired": [
   {
    "day": "2026-12-12",
-   "total": 52,
+   "total": 54,
    "kinds": [
     [
      "ASIDE_ALERT",
      14
     ],
     [
-     "NEW_BOSS_ITEM",
-     8
+     "REPORT_UNACKED",
+     9
     ],
     [
-     "REPORT_UNACKED",
+     "NEW_BOSS_ITEM",
      8
     ],
     [
      "BOSS_APPROVAL",
      7
+    ],
+    [
+     "DRAFT_READY",
+     2
     ],
     [
      "FUEL_LOW",
@@ -1795,10 +1799,6 @@
     ],
     [
      "CONFIRM_BACKLOG",
-     1
-    ],
-    [
-     "DAYCLOCK_APPROVAL",
      1
     ]
    ]
