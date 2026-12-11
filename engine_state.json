@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12 02:36:32",
+ "at": "2026-12-12 02:39:25",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,24 +11,24 @@
     "code": "C4-24",
     "title": "무알코올 맥주와 비알코올, 라벨에서 갈리는 1% 차이",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-12",
-    "last_at": "",
+    "last_at": "2026-12-12",
     "lvl": "amber"
    }
   ],
@@ -613,7 +613,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 19,
+   "last_min": 22,
    "cur": "🚀 C4-24 발행 — 무알코올 맥주와 비알코올, 라벨에서 갈",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -622,7 +622,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12453,
+   "last_min": 12456,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -660,7 +660,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 19,
+   "last_min": 22,
    "cur": "🚀 C4-24 발행 — 무알코올 맥주와 비알코올, 라벨에서 갈",
    "lvl": "ok"
   },
@@ -668,7 +668,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 2,
+   "last_min": 5,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -676,7 +676,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12453,
+   "last_min": 12456,
    "cur": "",
    "lvl": "ok"
   },
@@ -684,7 +684,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 1,
+   "last_min": 4,
    "cur": "⏸ 02:36 AM-PE-034 승인 완료·게시 대기 — 다른",
    "lvl": "ok"
   },
@@ -899,6 +899,13 @@
   "naver": {
    "done": [
     {
+     "code": "C4-24",
+     "title": "무알코올 맥주와 비알코올, 라벨에서 갈리는 1% 차이",
+     "url": "https://blog.naver.com/magsori8975/224513105061",
+     "at": "2026-12-12",
+     "who": "lee"
+    },
+    {
      "code": "A2-52",
      "title": "겨울방학 틈새돌봄 신청 12월 14일부터, 초등생 점심",
      "url": "https://blog.naver.com/magsori8975/224512365386",
@@ -1011,12 +1018,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "C4-24",
-     "title": "무알코올 맥주와 비알코올, 라벨에서 갈리는 1% 차이"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1344,6 +1346,13 @@
   },
   {
    "code": "C4-24",
+   "stage": "naver",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
+   "code": "C4-24",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -1621,7 +1630,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-12 02:31:09",
-  "age_min": 5
+  "age_min": 8
  },
  "design_signals": [
   "ALERT_CLASS",
