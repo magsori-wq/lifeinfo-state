@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12 00:10:08",
+ "at": "2026-12-12 00:12:31",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -522,9 +522,9 @@
   {
    "who": "3.세션",
    "kind": "글감",
-   "ran": false,
-   "at": "21:21",
-   "note": "[이부장 접수 21:23] 3. 21:20 처리 보고 — 석유 최고가격 13차는 신규로 내지 않음(H1-40 후속이라 중복),",
+   "ran": true,
+   "at": "00:11",
+   "note": "🙋 이부장: 글감 루틴6(디지털·통신 E 칸) 부족분 1편 — 통신 최적요금제·안면인증·가입제한은 기발행(E1-06·E4-09",
    "today": 0,
    "order": null,
    "lvl": "ok"
@@ -559,11 +559,11 @@
   {
    "who": "루틴6 글감·발행보조",
    "kind": "글감",
-   "ran": false,
-   "at": "",
-   "note": "",
+   "ran": true,
+   "at": "00:12",
+   "note": "[조사장부] 목록 3 · 원문 0 · 후보 0 · 탈락 3 · 검색어 1. 부족분: 추천 1편 · 후보 C칸(건강·의료) 1편",
    "today": 0,
-   "lvl": "idle"
+   "lvl": "ok"
   },
   {
    "who": "루틴8 상품(아침)",
@@ -589,7 +589,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 3,
-   "last_min": 338,
+   "last_min": 340,
    "cur": "🚀 E4-22 발행 — 연계정보(CI) 주민등록번호 분리보관,",
    "lvl": "amber",
    "role": "②처리·④발행 운전"
@@ -598,7 +598,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12307,
+   "last_min": 12309,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -634,15 +634,15 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 3,
-   "last_min": 338,
+   "last_min": 340,
    "cur": "🚀 E4-22 발행 — 연계정보(CI) 주민등록번호 분리보관,",
    "lvl": "amber"
   },
   {
    "who": "3.세션",
-   "state": "대기(상시 업무만)",
+   "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 169,
+   "last_min": 0,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -650,7 +650,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12307,
+   "last_min": 12309,
    "cur": "",
    "lvl": "ok"
   },
@@ -658,8 +658,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 18,
-   "cur": "23:52 자가점검 'V0 없음' 3건은 오탐(_v0_1211",
+   "last_min": 1,
+   "cur": "[이부장 접수 00:12] 이대리 23:52 점검기 오탐 수정",
    "lvl": "ok"
   },
   {
@@ -674,7 +674,29 @@
    "lvl": "ok"
   }
  ],
- "topics": [],
+ "topics": [
+  {
+   "code": "A1-34",
+   "title": "2027년 1월부터 학자금 상환기준소득 3,240만 원 — 취업 후 상환",
+   "src": "3.",
+   "state": "선별",
+   "at": "2026-12-12T00:12"
+  },
+  {
+   "code": "C4-22",
+   "title": "GMO 완전표시제 12월 31일 시행 — 간장·물엿·식용유, 어떤 제품에",
+   "src": "3.",
+   "state": "선별",
+   "at": "2026-12-12T00:12"
+  },
+  {
+   "code": "F4-48",
+   "title": "유엔관광기구 최우수 관광마을 인제 하추리·상주 함창명주 — 올해 뽑힌 두",
+   "src": "3.",
+   "state": "선별",
+   "at": "2026-12-12T00:12"
+  }
+ ],
  "kpi": {
   "today": "2026-12-12",
   "done_today": 0,
@@ -1158,7 +1180,26 @@
    "wait": []
   }
  },
- "today_events": [],
+ "today_events": [
+  {
+   "code": "A1-34",
+   "stage": "proc",
+   "at": "2026-12-12 00:12:00",
+   "src": "topicprop 선별"
+  },
+  {
+   "code": "C4-22",
+   "stage": "proc",
+   "at": "2026-12-12 00:12:12",
+   "src": "topicprop 선별"
+  },
+  {
+   "code": "F4-48",
+   "stage": "proc",
+   "at": "2026-12-12 00:12:24",
+   "src": "topicprop 선별"
+  }
+ ],
  "approvals": [
   {
    "no": 1,
@@ -1226,6 +1267,14 @@
     "stage": "no_fit",
     "icon": "☑️",
     "label": "붙일 것 없음",
+    "links": 0,
+    "attached": 0,
+    "live": null
+   },
+   "A1-34": {
+    "stage": "none",
+    "icon": "⬜",
+    "label": "미조사",
     "links": 0,
     "attached": 0,
     "live": null
@@ -1302,6 +1351,14 @@
     "attached": 0,
     "live": null
    },
+   "C4-22": {
+    "stage": "none",
+    "icon": "⬜",
+    "label": "미조사",
+    "links": 0,
+    "attached": 0,
+    "live": null
+   },
    "D4-18": {
     "stage": "live",
     "icon": "✅",
@@ -1330,6 +1387,14 @@
     "stage": "no_fit",
     "icon": "☑️",
     "label": "붙일 것 없음",
+    "links": 0,
+    "attached": 0,
+    "live": null
+   },
+   "F4-48": {
+    "stage": "none",
+    "icon": "⬜",
+    "label": "미조사",
     "links": 0,
     "attached": 0,
     "live": null
@@ -1366,7 +1431,7 @@
   "bad": 1,
   "na": 0,
   "at": "2026-12-12 00:09:19",
-  "age_min": 0
+  "age_min": 3
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1475,8 +1540,25 @@
  "fired": [
   {
    "day": "2026-12-12",
-   "total": 0,
-   "kinds": []
+   "total": 4,
+   "kinds": [
+    [
+     "CONFIRM_BACKLOG",
+     1
+    ],
+    [
+     "FUEL_LOW",
+     1
+    ],
+    [
+     "REPORT_UNACKED",
+     1
+    ],
+    [
+     "WAKE_SESSION",
+     1
+    ]
+   ]
   },
   {
    "day": "2026-12-11",
