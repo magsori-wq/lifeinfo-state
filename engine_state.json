@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12 07:38:57",
+ "at": "2026-12-12 07:41:18",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,13 +7,13 @@
    {
     "code": "C2-37",
     "title": "인도 니파바이러스 예방수칙 5가지, 귀국 후 14일 1",
-    "min": 71,
+    "min": 73,
     "lvl": "amber"
    },
    {
     "code": "F4-48",
     "title": "하추리 산촌마을 체험·예약, 함창명주마을 무료 시설 가",
-    "min": 8,
+    "min": 10,
     "lvl": "ok"
    }
   ],
@@ -495,7 +495,7 @@
   {
    "p": 1,
    "what": "사장님 결재 대기 C2-37 인도 니파바이러스 예방수칙 5가지, 귀국 후 14일 1",
-   "min": 71,
+   "min": 73,
    "owner": "사장님"
   },
   {
@@ -657,7 +657,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 6,
+   "last_min": 8,
    "cur": "✍️ F4-48 초안 — 유엔관광기구 최우수 관광마을 인제 하",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -666,7 +666,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12755,
+   "last_min": 12758,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -709,7 +709,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 6,
+   "last_min": 8,
    "cur": "✍️ F4-48 초안 — 유엔관광기구 최우수 관광마을 인제 하",
    "lvl": "ok"
   },
@@ -717,7 +717,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 305,
+   "last_min": 307,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -725,7 +725,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12755,
+   "last_min": 12758,
    "cur": "",
    "lvl": "ok"
   },
@@ -733,7 +733,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 110,
+   "last_min": 113,
    "cur": "이부장 ack r435f88 — [이부장 접수 05:49] 1",
    "lvl": "ok"
   },
@@ -1849,13 +1849,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 5,
-  "stale": 2,
-  "bad": 0,
+  "stale": 1,
+  "bad": 1,
   "na": 0,
-  "at": "2026-12-12 07:34:18",
-  "age_min": 4
+  "at": "2026-12-12 07:39:37",
+  "age_min": 1
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1964,15 +1964,15 @@
  "fired": [
   {
    "day": "2026-12-12",
-   "total": 157,
+   "total": 160,
    "kinds": [
+    [
+     "REPORT_UNACKED",
+     30
+    ],
     [
      "ASIDE_ALERT",
      29
-    ],
-    [
-     "REPORT_UNACKED",
-     28
     ],
     [
      "BOSS_APPROVAL",
@@ -1981,6 +1981,10 @@
     [
      "NEW_BOSS_ITEM",
      11
+    ],
+    [
+     "CHKMON_REPORT",
+     6
     ],
     [
      "CONFIRM_BACKLOG",
@@ -1993,10 +1997,6 @@
     [
      "TOWER_OWED",
      6
-    ],
-    [
-     "CHKMON_REPORT",
-     5
     ]
    ]
   },
