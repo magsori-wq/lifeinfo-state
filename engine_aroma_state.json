@@ -1,7 +1,25 @@
 {
- "at": "2026-12-11 09:05:05",
+ "at": "2026-12-11 09:07:05",
  "errors": [],
  "rows": [
+  {
+   "code": "AM-BO-027",
+   "approvals": [],
+   "title": "가능한사랑골든글로브4부문",
+   "last_file_at": "2026-12-11 09:06",
+   "stage": "v0",
+   "label": "V0 단계",
+   "detail": "_v0_AM-BO-027_20261211.md · 판정 미확인"
+  },
+  {
+   "code": "AM-PE-033",
+   "approvals": [],
+   "title": "크리스마스어린이영화개봉작비교",
+   "last_file_at": "2026-12-11 09:06",
+   "stage": "v0",
+   "label": "V0 단계",
+   "detail": "_v0_AM-PE-033_20261211.md · 판정 미확인"
+  },
   {
    "code": "AM-SP-039",
    "approvals": [],
@@ -10,24 +28,6 @@
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-SP-039_20261211.md · REVISE"
-  },
-  {
-   "code": "AM-BO-027",
-   "approvals": [],
-   "title": "가능한사랑골든글로브4부문",
-   "last_file_at": "2026-12-11 09:01",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "1개 파일"
-  },
-  {
-   "code": "AM-PE-033",
-   "approvals": [],
-   "title": "크리스마스어린이영화개봉작비교",
-   "last_file_at": "2026-12-11 09:01",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "1개 파일"
   }
  ],
  "old_inflight": [
@@ -307,7 +307,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-11 09:04:47",
+   "last_at": "2026-12-11 09:06:47",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -379,45 +379,44 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "현장(진행)",
+  "state": "대기",
   "jobs": 0,
-  "last_min": 29,
+  "last_min": 31,
   "cur": "[이부장 접수 08:35] 08:20 빈 칸 3(방송·공연·디",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
-  "draft": [
+  "draft": [],
+  "v0": [
+   {
+    "code": "AM-BO-025",
+    "title": "",
+    "min": 4886,
+    "lvl": "ok"
+   },
    {
     "code": "AM-BO-027",
     "title": "가능한사랑골든글로브4부문",
-    "min": 4,
+    "min": 1,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-033",
     "title": "크리스마스어린이영화개봉작비교",
-    "min": 4,
-    "lvl": "ok"
-   }
-  ],
-  "v0": [
-   {
-    "code": "AM-BO-025",
-    "title": "",
-    "min": 4884,
+    "min": 1,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-035",
     "title": "",
-    "min": 5798,
+    "min": 5800,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-039",
     "title": "최하빈주니어그랑프리파이널프리",
-    "min": 404,
+    "min": 406,
     "lvl": "ok"
    }
   ],
@@ -1142,9 +1141,9 @@
  "units": [
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기",
    "jobs": 0,
-   "last_min": 29,
+   "last_min": 31,
    "cur": "[이부장 접수 08:35] 08:20 빈 칸 3(방송·공연·디",
    "lvl": "ok"
   },
@@ -1157,9 +1156,9 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기",
    "jobs": 0,
-   "last_min": 29,
+   "last_min": 31,
    "cur": "[이부장 접수 08:35] 08:20 빈 칸 3(방송·공연·디",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1188,7 +1187,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "09:01",
+   "at": "09:06",
    "today": 3,
    "lvl": "ok",
    "order": null,
@@ -1277,7 +1276,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-11 09:04:47",
+     "chip": "2026-12-11 09:06:47",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
