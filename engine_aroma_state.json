@@ -1,15 +1,23 @@
 {
- "at": "2026-12-12 08:26:45",
+ "at": "2026-12-12 08:28:45",
  "errors": [],
  "rows": [
   {
    "code": "AM-SP-040",
-   "approvals": [],
+   "approvals": [
+    {
+     "id": "aroma-am-sp-040-approve-1212",
+     "state": "todo",
+     "kind": "approve",
+     "at": "2026-12-12"
+    }
+   ],
    "title": "V리그올스타전팬투표",
-   "last_file_at": "2026-12-12 08:26",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "1개 파일"
+   "last_file_at": "2026-12-12 08:28",
+   "stage": "boss_wait",
+   "label": "결재 대기",
+   "detail": "aroma-am-sp-040-approve-1212",
+   "no_preview": false
   }
  ],
  "old_inflight": [],
@@ -334,7 +342,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-12 08:26:20",
+   "last_at": "2026-12-12 08:28:20",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -397,10 +405,10 @@
   {
    "name": "aromapv 자동 동기",
    "node": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사)",
-   "last_at": "2026-12-11 23:26",
+   "last_at": "2026-12-12 08:28",
    "src": "webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다)",
    "today_n": null,
-   "note": "복사된 미리보기 146개",
+   "note": "복사된 미리보기 147개",
    "at_node": "boss"
   }
  ],
@@ -408,13 +416,15 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 5,
-  "cur": "08:25 자가점검: 쓰레드 판정 3건(PE-034·BO-02",
+  "last_min": 0,
+  "cur": "스포츠 AM-SP-040 V0 93 PASS → 결재 카드 a",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
-  "draft": [
+  "draft": [],
+  "v0": [],
+  "boss": [
    {
     "code": "AM-SP-040",
     "title": "V리그올스타전팬투표",
@@ -422,8 +432,6 @@
     "lvl": "ok"
    }
   ],
-  "v0": [],
-  "boss": [],
   "deploy": [],
   "publish": [],
   "osmu": []
@@ -1163,7 +1171,7 @@
   "today": "2026-12-12",
   "done_today": 3,
   "published_today": 3,
-  "boss_wait": 0,
+  "boss_wait": 1,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1187,8 +1195,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 5,
-   "cur": "08:25 자가점검: 쓰레드 판정 3건(PE-034·BO-02",
+   "last_min": 0,
+   "cur": "스포츠 AM-SP-040 V0 93 PASS → 결재 카드 a",
    "lvl": "ok"
   },
   {
@@ -1202,8 +1210,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 5,
-   "cur": "08:25 자가점검: 쓰레드 판정 3건(PE-034·BO-02",
+   "last_min": 0,
+   "cur": "스포츠 AM-SP-040 V0 93 PASS → 결재 카드 a",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1223,7 +1231,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "대기"
+   "state": "결재 대기 1건"
   }
  ],
  "suppliers": [
@@ -1231,7 +1239,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "08:26",
+   "at": "08:28",
    "today": 4,
    "lvl": "ok",
    "order": null,
@@ -1258,7 +1266,15 @@
    ]
   }
  ],
- "approvals": [],
+ "approvals": [
+  {
+   "kind": "aroma",
+   "id": "aroma-am-sp-040-approve-1212",
+   "what": "【권고】스포츠 새 글 AM-SP-040 게시(17시 전). 제목 「V리그 올스타전 팬투표 12월 18일까지, 팬 70%인데 1위가 만점 아닌 이",
+   "by": "이대리",
+   "waited": ""
+  }
+ ],
  "edits": [],
  "today_events": [
   {
@@ -1274,15 +1290,15 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-PE-034",
+   "code": "AM-SP-040",
    "stage": "proc",
-   "at": "2026-12-12 02:28:35",
+   "at": "2026-12-12 08:27:51",
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-SP-040",
+   "code": "AM-PE-034",
    "stage": "proc",
-   "at": "2026-12-12 08:26:34",
+   "at": "2026-12-12 02:28:35",
    "src": "파일 수정 시각"
   },
   {
@@ -1361,7 +1377,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-12 08:26:20",
+     "chip": "2026-12-12 08:28:20",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1403,8 +1419,8 @@
     {
      "head": "aromapv 자동 동기",
      "lvl": "ok",
-     "chip": "2026-12-11 23:26",
-     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 146개"
+     "chip": "2026-12-12 08:28",
+     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 147개"
     }
    ]
   },
