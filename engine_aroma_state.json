@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 12:49:17",
+ "at": "2026-12-11 12:51:32",
  "errors": [],
  "rows": [],
  "old_inflight": [
@@ -279,7 +279,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-11 12:48:57",
+   "last_at": "2026-12-11 12:51:27",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -351,10 +351,10 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "대기",
+  "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 38,
-  "cur": "이부장 ack re622ea — BO-027 게시됨(22451",
+  "last_min": 1,
+  "cur": "디지털 새 글(AM-DG-033 TGA 수상작 스팀 가격) 작",
   "lvl": "ok"
  },
  "open_requests": [],
@@ -364,13 +364,13 @@
    {
     "code": "AM-BO-025",
     "title": "",
-    "min": 5108,
+    "min": 5110,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-035",
     "title": "",
-    "min": 6022,
+    "min": 6024,
     "lvl": "ok"
    }
   ],
@@ -1104,16 +1104,16 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 1,
+  "age_min": 0,
   "lvl": "ok"
  },
  "units": [
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 38,
-   "cur": "이부장 ack re622ea — BO-027 게시됨(22451",
+   "last_min": 1,
+   "cur": "디지털 새 글(AM-DG-033 TGA 수상작 스팀 가격) 작",
    "lvl": "ok"
   },
   {
@@ -1125,10 +1125,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 38,
-   "cur": "이부장 ack re622ea — BO-027 게시됨(22451",
+   "last_min": 1,
+   "cur": "디지털 새 글(AM-DG-033 TGA 수상작 스팀 가격) 작",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1273,7 +1273,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-11 12:48:57",
+     "chip": "2026-12-11 12:51:27",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
