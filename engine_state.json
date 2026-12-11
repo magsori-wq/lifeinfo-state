@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 11:32:01",
+ "at": "2026-12-11 11:34:02",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,24 +11,24 @@
     "code": "C4-20",
     "title": "희귀질환 의료비 지원 1489개로, 부양의무자 기준 언",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-11",
-    "last_at": "",
+    "last_at": "2026-12-11",
     "lvl": "amber"
    }
   ],
@@ -409,7 +409,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 18,
+   "last_min": 0,
    "cur": "🚀 C4-20 발행 — 희귀질환 의료비 지원 1489개로, 부",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -418,7 +418,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 11548,
+   "last_min": 11550,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -456,7 +456,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 18,
+   "last_min": 0,
    "cur": "🚀 C4-20 발행 — 희귀질환 의료비 지원 1489개로, 부",
    "lvl": "ok"
   },
@@ -464,7 +464,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 5,
+   "last_min": 7,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -472,7 +472,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 11548,
+   "last_min": 11550,
    "cur": "",
    "lvl": "ok"
   },
@@ -480,7 +480,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "게시 완료: BO-027(224512230543) — 오늘 3",
    "lvl": "ok"
   },
@@ -639,6 +639,13 @@
   "naver": {
    "done": [
     {
+     "code": "C4-20",
+     "title": "희귀질환 의료비 지원 1489개로, 부양의무자 기준 언",
+     "url": "https://blog.naver.com/magsori8975/224512233920",
+     "at": "2026-12-11",
+     "who": "lee"
+    },
+    {
      "code": "A1-33",
      "title": "창업지원사업 통합공고 12월 31일 — 업력 7년 미만",
      "url": "https://blog.naver.com/magsori8975/224511045847",
@@ -695,12 +702,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "C4-20",
-     "title": "희귀질환 의료비 지원 1489개로, 부양의무자 기준 언"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -934,6 +936,13 @@
   },
   {
    "code": "C4-20",
+   "stage": "naver",
+   "at": "2026-12-11 11:33:46",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
+   "code": "C4-20",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -1097,8 +1106,8 @@
   "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-11 11:28:59",
-  "age_min": 3
+  "at": "2026-12-11 11:32:45",
+  "age_min": 1
  },
  "design_signals": [
   "APPROVE_SERVER_DOWN",
