@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 11:20:31",
+ "at": "2026-12-11 11:23:00",
  "errors": [],
  "rows": [
   {
@@ -10,24 +10,6 @@
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-BO-027_20261211.md · 판정 미확인"
-  },
-  {
-   "code": "AM-PE-033",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-11 11:20",
-   "stage": "v0",
-   "label": "V0 단계",
-   "detail": "_v0_AM-PE-033_20261211.md · 판정 미확인"
-  },
-  {
-   "code": "AM-SP-039",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-11 11:17",
-   "stage": "v0",
-   "label": "V0 단계",
-   "detail": "_v0_AM-SP-039_20261211.md · REVISE"
   }
  ],
  "old_inflight": [
@@ -50,6 +32,24 @@
   }
  ],
  "recent_published": [
+  {
+   "code": "AM-PE-033",
+   "approvals": [],
+   "title": "크리스마스 어린이 영화 개봉작 4편, 50분과 100분 중 뭐 볼까",
+   "last_file_at": "2026-12-11 11:20",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-11 11:22"
+  },
+  {
+   "code": "AM-SP-039",
+   "approvals": [],
+   "title": "최하빈 그랑프리 파이널 프리 12일 17시 15분, 5위에서 3위까지 몇 점",
+   "last_file_at": "2026-12-11 11:17",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-11 11:22"
+  },
   {
    "code": "AM-DG-032",
    "approvals": [],
@@ -85,27 +85,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-10 14:04"
-  },
-  {
-   "code": "AM-BO-024",
-   "approvals": [],
-   "title": "천천히 강렬하게 공개 날짜, 12월 11일·18일·25일 세 번 나눠 공개된다",
-   "last_file_at": "2026-12-07 08:35",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-07 15:21"
-  },
-  {
-   "code": "AM-SP-036",
-   "approvals": [],
-   "title": "챔피언스리그 순위 한국 선수 4개 팀, 포르투는 전승해도 승점 15",
-   "last_file_at": "2026-12-07 09:45",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-07 15:20"
   }
  ],
- "published_total": 125,
+ "published_total": 127,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -381,7 +363,7 @@
   "who": "이대리",
   "state": "대기",
   "jobs": 0,
-  "last_min": 114,
+  "last_min": 116,
   "cur": "[이부장 접수 09:26] 결재 대기 3건(sp039·bo02",
   "lvl": "ok"
  },
@@ -392,31 +374,19 @@
    {
     "code": "AM-BO-025",
     "title": "",
-    "min": 5019,
+    "min": 5022,
     "lvl": "ok"
    },
    {
     "code": "AM-BO-027",
     "title": "가능한사랑골든글로브4부문",
-    "min": 129,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-PE-033",
-    "title": "seg1",
-    "min": 0,
+    "min": 132,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-035",
     "title": "",
-    "min": 5933,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-SP-039",
-    "title": "seg1",
-    "min": 3,
+    "min": 5936,
     "lvl": "ok"
    }
   ],
@@ -479,6 +449,16 @@
   },
   "naver": {
    "done": [
+    {
+     "code": "AM-SP-039",
+     "title": "최하빈 그랑프리 파이널 프리 12일 17시 15분, 5위에서 3위까지 몇 점",
+     "url": "https://blog.naver.com/aroma-mag/224512216789"
+    },
+    {
+     "code": "AM-PE-033",
+     "title": "크리스마스 어린이 영화 개봉작 4편, 50분과 100분 중 뭐 볼까",
+     "url": "https://blog.naver.com/aroma-mag/224512220581"
+    },
     {
      "code": "AM-DG-032",
      "title": "더 게임 어워드 2026 후보작 스팀 가격, 007 디럭스가 본편보다 싸다",
@@ -1117,8 +1097,8 @@
  },
  "kpi": {
   "today": "2026-12-11",
-  "done_today": 0,
-  "published_today": 0,
+  "done_today": 2,
+  "published_today": 2,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1143,7 +1123,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 114,
+   "last_min": 116,
    "cur": "[이부장 접수 09:26] 결재 대기 3건(sp039·bo02",
    "lvl": "ok"
   },
@@ -1158,7 +1138,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 114,
+   "last_min": 116,
    "cur": "[이부장 접수 09:26] 결재 대기 3건(sp039·bo02",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1205,7 +1185,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 3편",
+   "made": "오늘 새 글 게시 2편 · 파일이 움직인 글 3편",
    "codes": [
     "AM-BO-027",
     "AM-PE-033",
@@ -1217,6 +1197,12 @@
  "edits": [],
  "today_events": [
   {
+   "code": "AM-PE-033",
+   "stage": "proc",
+   "at": "2026-12-11 09:10:45",
+   "src": "파일 수정 시각"
+  },
+  {
    "code": "AM-SP-039",
    "stage": "proc",
    "at": "2026-12-11 02:17:36",
@@ -1224,12 +1210,6 @@
   },
   {
    "code": "AM-BO-027",
-   "stage": "proc",
-   "at": "2026-12-11 09:10:45",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-PE-033",
    "stage": "proc",
    "at": "2026-12-11 09:10:45",
    "src": "파일 수정 시각"
@@ -1251,6 +1231,18 @@
    "stage": "boss",
    "at": "2026-12-11 11:11:12",
    "src": "결재 커밋 시각"
+  },
+  {
+   "code": "AM-SP-039",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
+  },
+  {
+   "code": "AM-PE-033",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1470,9 +1462,19 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 125편",
+   "title": "✅ 최근 게시 · 전체 127편",
    "empty": "게시 기록 없음",
    "rows": [
+    {
+     "head": "AM-SP-039",
+     "chip": "2026-12-11",
+     "sub": "최하빈 그랑프리 파이널 프리 12일 17시 15분, 5위에서 3위까지 몇 점"
+    },
+    {
+     "head": "AM-PE-033",
+     "chip": "2026-12-11",
+     "sub": "크리스마스 어린이 영화 개봉작 4편, 50분과 100분 중 뭐 볼까"
+    },
     {
      "head": "AM-DG-032",
      "chip": "2026-12-10",
@@ -1492,16 +1494,6 @@
      "head": "AM-PE-032",
      "chip": "2026-12-10",
      "sub": "둠스데이 듄 러닝타임 합치면 4시간 59분, 예매율은 66% vs 22.5%"
-    },
-    {
-     "head": "AM-BO-024",
-     "chip": "2026-12-07",
-     "sub": "천천히 강렬하게 공개 날짜, 12월 11일·18일·25일 세 번 나눠 공개된다"
-    },
-    {
-     "head": "AM-SP-036",
-     "chip": "2026-12-07",
-     "sub": "챔피언스리그 순위 한국 선수 4개 팀, 포르투는 전승해도 승점 15"
     }
    ]
   }
