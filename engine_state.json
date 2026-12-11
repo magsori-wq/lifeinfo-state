@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 13:28:24",
+ "at": "2026-12-11 13:30:46",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,24 +11,24 @@
     "code": "A2-52",
     "title": "겨울방학 틈새돌봄 신청 12월 14일부터, 초등생 점심",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-11",
-    "last_at": "",
+    "last_at": "2026-12-11",
     "lvl": "amber"
    },
    {
@@ -268,7 +268,7 @@
   "lvl": "ok"
  },
  "index": {
-  "requested": 174,
+  "requested": 176,
   "todo": 85,
   "indexed": 0
  },
@@ -459,7 +459,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 1,
+   "last_min": 0,
    "cur": "🚀 A2-52 발행 — 겨울방학 틈새돌봄 신청 12월 14일부",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -468,7 +468,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 11665,
+   "last_min": 11667,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -508,7 +508,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 1,
+   "last_min": 0,
    "cur": "🚀 A2-52 발행 — 겨울방학 틈새돌봄 신청 12월 14일부",
    "lvl": "ok"
   },
@@ -516,7 +516,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": -1,
+   "last_min": 2,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -524,7 +524,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 11665,
+   "last_min": 11667,
    "cur": "",
    "lvl": "ok"
   },
@@ -532,7 +532,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 15,
+   "last_min": 17,
    "cur": "[이부장 접수 13:12] 루틴10 12-10 23시 회차 비",
    "lvl": "ok"
   },
@@ -707,6 +707,13 @@
   "naver": {
    "done": [
     {
+     "code": "A2-52",
+     "title": "겨울방학 틈새돌봄 신청 12월 14일부터, 초등생 점심",
+     "url": "https://blog.naver.com/magsori8975/224512365386",
+     "at": "2026-12-11",
+     "who": "lee"
+    },
+    {
      "code": "C4-20",
      "title": "희귀질환 의료비 지원 1489개로, 부양의무자 기준 언",
      "url": "https://blog.naver.com/magsori8975/224512233920",
@@ -771,10 +778,6 @@
     }
    ],
    "wait": [
-    {
-     "code": "A2-52",
-     "title": "겨울방학 틈새돌봄 신청 12월 14일부터, 초등생 점심"
-    },
     {
      "code": "F4-47",
      "title": "국립공원 생태탐방원 주중 20% 할인, 2027년 1~"
@@ -1074,6 +1077,13 @@
   },
   {
    "code": "A2-52",
+   "stage": "naver",
+   "at": "2026-12-11 13:29:38",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
+   "code": "A2-52",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -1251,7 +1261,7 @@
   "stale": 1,
   "bad": 1,
   "na": 0,
-  "at": "2026-12-11 13:27:06",
+  "at": "2026-12-11 13:29:20",
   "age_min": 1
  },
  "design_signals": [
