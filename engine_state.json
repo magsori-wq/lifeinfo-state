@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12 02:31:55",
+ "at": "2026-12-12 02:34:31",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -547,8 +547,8 @@
    "who": "3.세션",
    "kind": "글감",
    "ran": true,
-   "at": "02:31",
-   "note": "[03:0x 3.] E칸 1편 현재 0 — 확보 못 함(시도한 경로): ① govlist 30일 3쪽 목록에서 통신·개인정보·",
+   "at": "02:33",
+   "note": "[02:4x 3.] A·B·H 부족분 점검(7일 목록 2쪽): 독자 행동·기한이 원문으로 확인되는 항목 아직 없음. 검토한 것",
    "today": 4,
    "order": null,
    "lvl": "ok"
@@ -613,7 +613,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 14,
+   "last_min": 17,
    "cur": "🚀 C4-24 발행 — 무알코올 맥주와 비알코올, 라벨에서 갈",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -622,7 +622,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12448,
+   "last_min": 12451,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -660,7 +660,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 14,
+   "last_min": 17,
    "cur": "🚀 C4-24 발행 — 무알코올 맥주와 비알코올, 라벨에서 갈",
    "lvl": "ok"
   },
@@ -668,7 +668,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": -1,
+   "last_min": 0,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -676,7 +676,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 12448,
+   "last_min": 12451,
    "cur": "",
    "lvl": "ok"
   },
@@ -684,7 +684,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 133,
+   "last_min": 135,
    "cur": "아로마 승인 4건(PE-034·BO-028·DG-034·SP-",
    "lvl": "ok"
   },
@@ -1621,7 +1621,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-12 02:31:09",
-  "age_min": 0
+  "age_min": 3
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1730,19 +1730,19 @@
  "fired": [
   {
    "day": "2026-12-12",
-   "total": 44,
+   "total": 45,
    "kinds": [
     [
      "ASIDE_ALERT",
      11
     ],
     [
-     "NEW_BOSS_ITEM",
+     "BOSS_APPROVAL",
      7
     ],
     [
-     "BOSS_APPROVAL",
-     6
+     "NEW_BOSS_ITEM",
+     7
     ],
     [
      "REPORT_UNACKED",
