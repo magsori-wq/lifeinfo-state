@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12 11:45:50",
+ "at": "2026-12-12 11:47:42",
  "errors": [],
  "rows": [
   {
@@ -7,17 +7,16 @@
    "approvals": [
     {
      "id": "aroma-am-sp-040-approve-1212",
-     "state": "todo",
+     "state": "done",
      "kind": "approve",
      "at": "2026-12-12"
     }
    ],
    "title": "V리그올스타전팬투표",
    "last_file_at": "2026-12-12 08:28",
-   "stage": "boss_wait",
-   "label": "결재 대기",
-   "detail": "aroma-am-sp-040-approve-1212",
-   "no_preview": false
+   "stage": "approved",
+   "label": "승인됨(게시 전)",
+   "detail": "watch done + 커밋 ac45f5f3d"
   }
  ],
  "old_inflight": [],
@@ -342,7 +341,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-12 11:45:27",
+   "last_at": "2026-12-12 11:47:28",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -387,7 +386,7 @@
   {
    "name": "ASIDE_ALERT",
    "node": "이대리 🙋·⏸·👤 → 이부장 즉시",
-   "last_at": "2026-12-12 08:50:13",
+   "last_at": "2026-12-12 11:47:39",
    "src": "now_log(bid=aroma)",
    "today_n": 33,
    "note": "횟수는 전체 세션",
@@ -416,7 +415,7 @@
   "who": "이대리",
   "state": "대기",
   "jobs": 0,
-  "last_min": 159,
+  "last_min": 161,
   "cur": "이부장 ack re954ce — [이부장 09:07] 접수 —",
   "lvl": "ok"
  },
@@ -424,16 +423,16 @@
  "nodes": {
   "draft": [],
   "v0": [],
-  "boss": [
+  "boss": [],
+  "deploy": [],
+  "publish": [
    {
     "code": "AM-SP-040",
     "title": "V리그올스타전팬투표",
-    "min": 197,
+    "min": 0,
     "lvl": "ok"
    }
   ],
-  "deploy": [],
-  "publish": [],
   "osmu": []
  },
  "channels": {
@@ -1157,7 +1156,11 @@
      "url": "https://blog.naver.com/aroma-mag/224454765191"
     }
    ],
-   "wait": []
+   "wait": [
+    {
+     "code": "AM-SP-040"
+    }
+   ]
   }
  },
  "topics": [],
@@ -1171,7 +1174,7 @@
   "today": "2026-12-12",
   "done_today": 3,
   "published_today": 3,
-  "boss_wait": 1,
+  "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1187,7 +1190,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 0,
+  "age_min": 2,
   "lvl": "ok"
  },
  "units": [
@@ -1195,7 +1198,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 159,
+   "last_min": 161,
    "cur": "이부장 ack re954ce — [이부장 09:07] 접수 —",
    "lvl": "ok"
   },
@@ -1210,7 +1213,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 159,
+   "last_min": 161,
    "cur": "이부장 ack re954ce — [이부장 09:07] 접수 —",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1231,7 +1234,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 1건"
+   "state": "대기"
   }
  ],
  "suppliers": [
@@ -1266,15 +1269,7 @@
    ]
   }
  ],
- "approvals": [
-  {
-   "kind": "aroma",
-   "id": "aroma-am-sp-040-approve-1212",
-   "what": "【권고】스포츠 새 글 AM-SP-040 게시(17시 전). 제목 「V리그 올스타전 팬투표 12월 18일까지, 팬 70%인데 1위가 만점 아닌 이",
-   "by": "이대리",
-   "waited": ""
-  }
- ],
+ "approvals": [],
  "edits": [],
  "today_events": [
   {
@@ -1323,6 +1318,12 @@
    "code": "aroma-am-sp-031u-approve-1211",
    "stage": "boss",
    "at": "2026-12-12 02:30:35",
+   "src": "결재 커밋 시각"
+  },
+  {
+   "code": "AM-SP-040",
+   "stage": "boss",
+   "at": "2026-12-12 11:47:29",
    "src": "결재 커밋 시각"
   },
   {
@@ -1377,7 +1378,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-12 11:45:27",
+     "chip": "2026-12-12 11:47:28",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1407,7 +1408,7 @@
     {
      "head": "ASIDE_ALERT",
      "lvl": "ok",
-     "chip": "2026-12-12 08:50:13",
+     "chip": "2026-12-12 11:47:39",
      "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 33회 · 횟수는 전체 세션"
     },
     {
