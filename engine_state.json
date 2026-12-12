@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13 05:26:34",
+ "at": "2026-12-13 05:28:35",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,24 +11,24 @@
     "code": "C3-12",
     "title": "2027 장기요양보험료 인상, 건강보험료 기준 월 얼마",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-13",
-    "last_at": "",
+    "last_at": "2026-12-13",
     "lvl": "amber"
    }
   ],
@@ -764,7 +764,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 8,
+   "last_min": 0,
    "cur": "🚀 C3-12 발행 — 2027 장기요양보험료 인상, 건강보험",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -773,7 +773,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 14063,
+   "last_min": 14065,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -813,7 +813,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 8,
+   "last_min": 0,
    "cur": "🚀 C3-12 발행 — 2027 장기요양보험료 인상, 건강보험",
    "lvl": "ok"
   },
@@ -821,7 +821,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 18,
+   "last_min": 20,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -829,7 +829,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 14063,
+   "last_min": 14065,
    "cur": "",
    "lvl": "ok"
   },
@@ -837,7 +837,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "[이부장 접수 05:25] 이부장 접수 05:34 — 야간 4",
    "lvl": "ok"
   },
@@ -1097,6 +1097,13 @@
   "naver": {
    "done": [
     {
+     "code": "C3-12",
+     "title": "2027 장기요양보험료 인상, 건강보험료 기준 월 얼마",
+     "url": "https://blog.naver.com/magsori8975/224514083402",
+     "at": "2026-12-13",
+     "who": "lee"
+    },
+    {
      "code": "B4-48",
      "title": "2027년 달라지는 세금 3가지, 월세 한도 1400만",
      "url": "https://blog.naver.com/magsori8975/224513982718",
@@ -1279,12 +1286,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "C3-12",
-     "title": "2027 장기요양보험료 인상, 건강보험료 기준 월 얼마"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1749,6 +1751,13 @@
    "src": "topicprop 선별"
   },
   {
+   "code": "C3-12",
+   "stage": "naver",
+   "at": "2026-12-13 05:28:15",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "B4-48",
    "stage": "threads",
    "at": "",
@@ -2065,12 +2074,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 5,
-  "stale": 2,
+  "ok": 6,
+  "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-13 05:25:20",
-  "age_min": 1
+  "at": "2026-12-13 05:27:40",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
