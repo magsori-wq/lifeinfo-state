@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12 11:47:06",
+ "at": "2026-12-12 11:50:01",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,19 +9,19 @@
    {
     "code": "C2-37",
     "title": "인도 니파바이러스 예방수칙 5가지, 귀국 후 14일 1",
-    "min": 1,
+    "min": 3,
     "lvl": "ok"
    },
    {
     "code": "F4-48",
     "title": "하추리 산촌마을 체험·예약, 함창명주마을 무료 시설 가",
-    "min": 0,
+    "min": 3,
     "lvl": "ok"
    },
    {
     "code": "A2-53",
     "title": "참전명예수당 인상 2027 월 59만 원, 무공·4·1",
-    "min": 0,
+    "min": 3,
     "lvl": "ok"
    }
   ],
@@ -665,9 +665,9 @@
  "drivers": [
   {
    "who": "이과장",
-   "state": "대기(보고 완료·다음 지시 기다림)",
-   "jobs": 9,
-   "last_min": 145,
+   "state": "현장(진행)",
+   "jobs": 10,
+   "last_min": 0,
    "cur": "✍️ F4-48 초안 — 유엔관광기구 최우수 관광마을 인제 하",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -676,7 +676,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 13004,
+   "last_min": 13006,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -718,9 +718,9 @@
  "units": [
   {
    "who": "이과장",
-   "state": "대기(보고 완료·다음 지시 기다림)",
-   "jobs": 9,
-   "last_min": 145,
+   "state": "현장(진행)",
+   "jobs": 10,
+   "last_min": 0,
    "cur": "✍️ F4-48 초안 — 유엔관광기구 최우수 관광마을 인제 하",
    "lvl": "ok"
   },
@@ -728,7 +728,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 103,
+   "last_min": 106,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -736,16 +736,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 13004,
+   "last_min": 13006,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 161,
-   "cur": "이부장 ack re954ce — [이부장 09:07] 접수 —",
+   "last_min": 2,
+   "cur": "⏸ 대기 — aroma-am-sp-040-approve-121",
    "lvl": "ok"
   },
   {
@@ -1967,13 +1967,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 4,
-  "stale": 3,
-  "bad": 0,
+  "stale": 2,
+  "bad": 1,
   "na": 0,
-  "at": "2026-12-12 11:43:18",
-  "age_min": 3
+  "at": "2026-12-12 11:49:23",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2082,7 +2082,7 @@
  "fired": [
   {
    "day": "2026-12-12",
-   "total": 207,
+   "total": 214,
    "kinds": [
     [
      "REPORT_UNACKED",
@@ -2090,11 +2090,11 @@
     ],
     [
      "ASIDE_ALERT",
-     33
+     35
     ],
     [
      "BOSS_APPROVAL",
-     17
+     22
     ],
     [
      "NEW_BOSS_ITEM",
