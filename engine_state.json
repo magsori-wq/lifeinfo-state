@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13 05:07:53",
+ "at": "2026-12-13 05:10:13",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -35,20 +35,19 @@
     "code": "B5-17",
     "title": "청약 무주택, 결혼 전 집 1채씩이면 인정 추진",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": "lee"
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-13",
@@ -817,7 +816,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 11,
+   "last_min": 0,
    "cur": "🚀 C3-12 발행 — 2027 장기요양보험료 인상, 건강보험",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -826,7 +825,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 14044,
+   "last_min": 14047,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -866,7 +865,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 11,
+   "last_min": 0,
    "cur": "🚀 C3-12 발행 — 2027 장기요양보험료 인상, 건강보험",
    "lvl": "ok"
   },
@@ -874,7 +873,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -882,7 +881,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 14044,
+   "last_min": 14047,
    "cur": "",
    "lvl": "ok"
   },
@@ -890,7 +889,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "[이부장 접수 05:04] 이부장 접수 05:10 — 결재 커",
    "lvl": "ok"
   },
@@ -1339,6 +1338,13 @@
   "insta": {
    "done": [
     {
+     "code": "B5-17",
+     "title": "청약 무주택, 결혼 전 집 1채씩이면 인정 추진",
+     "url": "https://www.instagram.com/magsori8975/p/Dg3H9n_E9P1/",
+     "at": "2026-12-13",
+     "who": "lee"
+    },
+    {
      "code": "A1-34",
      "title": "2027년 학자금 상환기준소득 3,240만 원, 연봉별",
      "url": "https://www.instagram.com/p/Dg0pYbpE28r/",
@@ -1511,10 +1517,6 @@
     {
      "code": "B4-48",
      "title": "2027년 달라지는 세금 3가지, 월세 한도 1400만"
-    },
-    {
-     "code": "B5-17",
-     "title": "청약 무주택, 결혼 전 집 1채씩이면 인정 추진"
     },
     {
      "code": "C3-12",
@@ -1771,6 +1773,13 @@
    "stage": "proc",
    "at": "2026-12-13 05:04:00",
    "src": "topicprop 선별"
+  },
+  {
+   "code": "B5-17",
+   "stage": "insta",
+   "at": "2026-12-13 05:10:10",
+   "src": "now_log 게시 URL",
+   "who": "lee"
   },
   {
    "code": "B4-48",
@@ -2084,11 +2093,11 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 6,
-  "stale": 1,
+  "ok": 5,
+  "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-13 05:06:09",
+  "at": "2026-12-13 05:09:03",
   "age_min": 1
  },
  "design_signals": [
