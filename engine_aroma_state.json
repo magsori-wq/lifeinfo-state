@@ -1,17 +1,7 @@
 {
- "at": "2026-12-14 04:48:18",
+ "at": "2026-12-14 04:51:00",
  "errors": [],
- "rows": [
-  {
-   "code": "AM-DG-036",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-14 04:19",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "5개 파일"
-  }
- ],
+ "rows": [],
  "old_inflight": [],
  "discarded": [
   {
@@ -35,6 +25,15 @@
    "code": "AM-BO-030",
    "approvals": [],
    "title": "에밀리 파리에 가다 시즌6, 12월 24일 마지막 시즌",
+   "last_file_at": "2026-12-14 04:19",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-14"
+  },
+  {
+   "code": "AM-DG-036",
+   "approvals": [],
+   "title": "에픽게임즈 할인 1월 8일 새벽 1시까지, 최대 75%",
    "last_file_at": "2026-12-14 04:19",
    "stage": "published",
    "label": "게시됨",
@@ -89,25 +88,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-13"
-  },
-  {
-   "code": "AM-PE-035",
-   "approvals": [
-    {
-     "id": "aroma-am-pe-035-approve-1212",
-     "state": "done",
-     "kind": "approve",
-     "at": "2026-12-13"
-    }
-   ],
-   "title": "캣츠 세종 내한공연 티켓오픈 12월 16일, VIP 18만원",
-   "last_file_at": "2026-12-13 04:56",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-13"
   }
  ],
- "published_total": 141,
+ "published_total": 142,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -334,7 +317,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-14 04:48:02",
+   "last_at": "2026-12-14 04:50:32",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -344,7 +327,7 @@
    "name": "AROMA_PUBLISH_STALL",
    "node": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖)",
    "last_at": "",
-   "src": "시각 저장 없음(진행 중 3건)",
+   "src": "시각 저장 없음(진행 중 1건)",
    "today_n": 0,
    "note": "",
    "at_node": "pub"
@@ -406,22 +389,15 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "현장(진행)",
+  "state": "대기(보고 완료·다음 지시 기다림)",
   "jobs": 0,
-  "last_min": 11,
-  "cur": "[이부장 접수 04:37] AM-SP-042 결승 박스 반영·",
+  "last_min": 0,
+  "cur": "12-14 04:51 승인 5건 처리 완료 — 새 글 4편(B",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
-  "draft": [
-   {
-    "code": "AM-DG-036",
-    "title": "seg1",
-    "min": 29,
-    "lvl": "ok"
-   }
-  ],
+  "draft": [],
   "v0": [],
   "boss": [],
   "deploy": [],
@@ -502,6 +478,11 @@
      "code": "AM-SP-043",
      "title": "2027 여자 월드컵 한국 E조, 첫 경기 6월 28일 오전 9시",
      "url": "https://blog.naver.com/aroma-mag/224515058972"
+    },
+    {
+     "code": "AM-DG-036",
+     "title": "에픽게임즈 할인 1월 8일 새벽 1시까지, 최대 75%",
+     "url": "https://blog.naver.com/aroma-mag/224515059769"
     },
     {
      "code": "AM-BO-029",
@@ -1206,8 +1187,8 @@
  },
  "kpi": {
   "today": "2026-12-14",
-  "done_today": 3,
-  "published_today": 3,
+  "done_today": 4,
+  "published_today": 4,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1224,16 +1205,16 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 1,
+  "age_min": 2,
   "lvl": "ok"
  },
  "units": [
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 11,
-   "cur": "[이부장 접수 04:37] AM-SP-042 결승 박스 반영·",
+   "last_min": 0,
+   "cur": "12-14 04:51 승인 5건 처리 완료 — 새 글 4편(B",
    "lvl": "ok"
   },
   {
@@ -1245,10 +1226,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 11,
-   "cur": "[이부장 접수 04:37] AM-SP-042 결승 박스 반영·",
+   "last_min": 0,
+   "cur": "12-14 04:51 승인 5건 처리 완료 — 새 글 4편(B",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1294,7 +1275,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 3편 · 파일이 움직인 글 4편",
+   "made": "오늘 새 글 게시 4편 · 파일이 움직인 글 4편",
    "codes": [
     "AM-BO-030",
     "AM-DG-036",
@@ -1307,12 +1288,6 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-BO-030",
-   "stage": "proc",
-   "at": "2026-12-14 04:19:24",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-DG-036",
    "stage": "proc",
    "at": "2026-12-14 04:19:35",
@@ -1322,6 +1297,12 @@
    "code": "AM-PE-036",
    "stage": "proc",
    "at": "2026-12-14 04:19:28",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-030",
+   "stage": "proc",
+   "at": "2026-12-14 04:19:24",
    "src": "파일 수정 시각"
   },
   {
@@ -1377,6 +1358,12 @@
    "stage": "naver",
    "at": "",
    "src": "db.json published(날짜만)"
+  },
+  {
+   "code": "AM-DG-036",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1412,14 +1399,14 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-14 04:48:02",
+     "chip": "2026-12-14 04:50:32",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
      "head": "AROMA_PUBLISH_STALL",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖) · 출처 시각 저장 없음(진행 중 3건) · 오늘 0회"
+     "sub": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖) · 출처 시각 저장 없음(진행 중 1건) · 오늘 0회"
     },
     {
      "head": "AROMA_PUBLISH_RESOLVED",
@@ -1604,7 +1591,7 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 141편",
+   "title": "✅ 최근 게시 · 전체 142편",
    "empty": "게시 기록 없음",
    "rows": [
     {
@@ -1623,6 +1610,11 @@
      "sub": "2027 여자 월드컵 한국 E조, 첫 경기 6월 28일 오전 9시"
     },
     {
+     "head": "AM-DG-036",
+     "chip": "2026-12-14",
+     "sub": "에픽게임즈 할인 1월 8일 새벽 1시까지, 최대 75%"
+    },
+    {
      "head": "AM-BO-029",
      "chip": "2026-12-13",
      "sub": "2026 SBS 연기대상 MC 신동엽, 닷새 전엔 KBS 연예대상"
@@ -1631,11 +1623,6 @@
      "head": "AM-PE-035",
      "chip": "2026-12-13",
      "sub": "캣츠 세종 내한공연 티켓오픈 12월 16일, VIP 18만원"
-    },
-    {
-     "head": "AM-DG-035",
-     "chip": "2026-12-13",
-     "sub": "더스크블러드 스위치2 한정판 778,000원, 게임은 별매"
     }
    ]
   }
