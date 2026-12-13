@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14 00:18:42",
+ "at": "2026-12-14 00:21:23",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,7 +7,7 @@
    {
     "code": "F4-49",
     "title": "모두의 AI 출시일 12월 15일, KTX 말로 예매는",
-    "min": 153,
+    "min": 156,
     "lvl": "amber"
    }
   ],
@@ -16,7 +16,7 @@
    {
     "code": "B2-32",
     "title": "햇살론 특례 이자 환급, 2027년부터 1년 성실상환 ",
-    "min": 18,
+    "min": 21,
     "lvl": "amber"
    }
   ],
@@ -25,24 +25,24 @@
     "code": "A2-55",
     "title": "신생아 특공 또 받나, 비수도권은 1회 더 추진",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-14",
-    "last_at": "",
+    "last_at": "2026-12-14",
     "lvl": "amber"
    }
   ],
@@ -559,7 +559,7 @@
  },
  "index": {
   "requested": 197,
-  "todo": 85,
+  "todo": 86,
   "indexed": 0
  },
  "limit": {
@@ -592,13 +592,13 @@
   {
    "p": 1,
    "what": "사장님 결재 대기 F4-49 모두의 AI 출시일 12월 15일, KTX 말로 예매는",
-   "min": 153,
+   "min": 156,
    "owner": "사장님"
   },
   {
    "p": 1,
    "what": "결재 뒤 미발행 B2-32 햇살론 특례 이자 환급, 2027년부터 1년 성실상환 ",
-   "min": 18,
+   "min": 21,
    "owner": "이부장"
   },
   {
@@ -803,7 +803,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 7,
+   "last_min": 10,
    "cur": "🚀 A2-55 발행 — 신생아 특공 또 받나, 비수도권은 1회",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -812,7 +812,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 372,
+   "last_min": 375,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -850,7 +850,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 7,
+   "last_min": 10,
    "cur": "🚀 A2-55 발행 — 신생아 특공 또 받나, 비수도권은 1회",
    "lvl": "ok"
   },
@@ -858,7 +858,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -866,7 +866,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 372,
+   "last_min": 375,
    "cur": "",
    "lvl": "ok"
   },
@@ -874,7 +874,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 1,
+   "last_min": 4,
    "cur": "루틴10 점검 PASS 4/4 (후보기록_20261213_23",
    "lvl": "ok"
   },
@@ -1101,6 +1101,13 @@
   "naver": {
    "done": [
     {
+     "code": "A2-55",
+     "title": "신생아 특공 또 받나, 비수도권은 1회 더 추진",
+     "url": "https://blog.naver.com/magsori8975/224514951280",
+     "at": "2026-12-14",
+     "who": "lee"
+    },
+    {
      "code": "B4-48",
      "title": "2027년 달라지는 세금 3가지, 월세 한도 1400만",
      "url": "https://blog.naver.com/magsori8975/224513982718",
@@ -1255,12 +1262,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "A2-55",
-     "title": "신생아 특공 또 받나, 비수도권은 1회 더 추진"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1618,6 +1620,13 @@
   },
   {
    "code": "A2-55",
+   "stage": "naver",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
+   "code": "A2-55",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -1966,8 +1975,8 @@
   "stale": 2,
   "bad": 1,
   "na": 0,
-  "at": "2026-12-14 00:14:39",
-  "age_min": 4
+  "at": "2026-12-14 00:20:29",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
