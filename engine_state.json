@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13 12:25:25",
+ "at": "2026-12-13 12:28:07",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,19 +9,19 @@
    {
     "code": "H1-57",
     "title": "석유 최고가격제 13차 60원 인하, 휘발유 공급가 1",
-    "min": 8,
+    "min": 11,
     "lvl": "ok"
    },
    {
     "code": "D5-31",
     "title": "부동산 허위광고 신고, 관리비 10만 원부터 세부표시",
-    "min": 8,
+    "min": 10,
     "lvl": "ok"
    },
    {
     "code": "E4-23",
     "title": "옷 환불 기간 7일, 라이브방송 ‘환불 불가’라면",
-    "min": 8,
+    "min": 10,
     "lvl": "ok"
    }
   ],
@@ -772,7 +772,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 1,
+   "last_min": 0,
    "cur": "🚀 H1-57 발행 — 석유 최고가격제 13차 60원 인하, ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -781,7 +781,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 14482,
+   "last_min": 14485,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -824,7 +824,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 1,
+   "last_min": 0,
    "cur": "🚀 H1-57 발행 — 석유 최고가격제 13차 60원 인하, ",
    "lvl": "ok"
   },
@@ -832,7 +832,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 52,
+   "last_min": 55,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -840,7 +840,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 14482,
+   "last_min": 14485,
    "cur": "",
    "lvl": "ok"
   },
@@ -848,7 +848,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "AM-SP-042 승인 확인(12:19 결재 d498cd69d",
    "lvl": "ok"
   },
@@ -2276,7 +2276,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-13 12:22:46",
-  "age_min": 2
+  "age_min": 5
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2385,19 +2385,19 @@
  "fired": [
   {
    "day": "2026-12-13",
-   "total": 146,
+   "total": 147,
    "kinds": [
     [
      "BOSS_APPROVAL",
      20
     ],
     [
-     "REPORT_UNACKED",
+     "ASIDE_ALERT",
      18
     ],
     [
-     "ASIDE_ALERT",
-     17
+     "REPORT_UNACKED",
+     18
     ],
     [
      "CHKMON_REPORT",
