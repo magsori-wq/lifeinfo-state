@@ -1,7 +1,44 @@
 {
- "at": "2026-12-13 23:36:25",
+ "at": "2026-12-13 23:38:48",
  "errors": [],
- "rows": [],
+ "rows": [
+  {
+   "code": "AM-BO-030",
+   "approvals": [],
+   "title": "에밀리파리에가다시즌6",
+   "last_file_at": "2026-12-13 23:37",
+   "stage": "draft",
+   "label": "초안",
+   "detail": "1개 파일"
+  },
+  {
+   "code": "AM-DG-036",
+   "approvals": [],
+   "title": "에픽게임즈홀리데이세일",
+   "last_file_at": "2026-12-13 23:37",
+   "stage": "draft",
+   "label": "초안",
+   "detail": "1개 파일"
+  },
+  {
+   "code": "AM-PE-036",
+   "approvals": [],
+   "title": "뮤지컬시카고3차티켓오픈",
+   "last_file_at": "2026-12-13 23:37",
+   "stage": "draft",
+   "label": "초안",
+   "detail": "1개 파일"
+  },
+  {
+   "code": "AM-SP-043",
+   "approvals": [],
+   "title": "2027여자월드컵한국E조",
+   "last_file_at": "2026-12-13 23:37",
+   "stage": "draft",
+   "label": "초안",
+   "detail": "1개 파일"
+  }
+ ],
  "old_inflight": [],
  "discarded": [
   {
@@ -338,7 +375,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-13 23:36:20",
+   "last_at": "2026-12-13 23:38:20",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -412,13 +449,38 @@
   "who": "이대리",
   "state": "대기",
   "jobs": 0,
-  "last_min": 135,
+  "last_min": 137,
   "cur": "이부장 ack r538cde — 같은 결재(aroma-sp04",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
-  "draft": [],
+  "draft": [
+   {
+    "code": "AM-BO-030",
+    "title": "에밀리파리에가다시즌6",
+    "min": 1,
+    "lvl": "ok"
+   },
+   {
+    "code": "AM-DG-036",
+    "title": "에픽게임즈홀리데이세일",
+    "min": 1,
+    "lvl": "ok"
+   },
+   {
+    "code": "AM-PE-036",
+    "title": "뮤지컬시카고3차티켓오픈",
+    "min": 1,
+    "lvl": "ok"
+   },
+   {
+    "code": "AM-SP-043",
+    "title": "2027여자월드컵한국E조",
+    "min": 1,
+    "lvl": "ok"
+   }
+  ],
   "v0": [],
   "boss": [],
   "deploy": [],
@@ -1214,7 +1276,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 135,
+   "last_min": 137,
    "cur": "이부장 ack r538cde — 같은 결재(aroma-sp04",
    "lvl": "ok"
   },
@@ -1229,7 +1291,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 135,
+   "last_min": 137,
    "cur": "이부장 ack r538cde — 같은 결재(aroma-sp04",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1258,11 +1320,11 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "20:52",
-   "today": 5,
+   "at": "23:37",
+   "today": 9,
    "lvl": "ok",
    "order": null,
-   "note": "오늘 파일(drafts·previews)이 움직인 글 5편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
+   "note": "오늘 파일(drafts·previews)이 움직인 글 9편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
   },
   {
    "who": "루틴10(aroma 야간 글감)",
@@ -1276,13 +1338,17 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 4편 · 파일이 움직인 글 5편",
+   "made": "오늘 새 글 게시 4편 · 파일이 움직인 글 9편",
    "codes": [
     "AM-BO-029",
+    "AM-BO-030",
     "AM-DG-035",
+    "AM-DG-036",
     "AM-PE-035",
+    "AM-PE-036",
     "AM-SP-033",
-    "AM-SP-042"
+    "AM-SP-042",
+    "AM-SP-043"
    ]
   }
  ],
@@ -1298,15 +1364,21 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-SP-033",
+   "code": "AM-PE-036",
    "stage": "proc",
-   "at": "2026-12-13 13:28:13",
+   "at": "2026-12-13 23:37:47",
    "src": "파일 수정 시각"
   },
   {
    "code": "AM-SP-042",
    "stage": "proc",
    "at": "2026-12-13 08:51:34",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-030",
+   "stage": "proc",
+   "at": "2026-12-13 23:37:47",
    "src": "파일 수정 시각"
   },
   {
@@ -1325,6 +1397,24 @@
    "code": "AM-PE-035",
    "stage": "proc",
    "at": "2026-12-13 04:56:42",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-SP-043",
+   "stage": "proc",
+   "at": "2026-12-13 23:37:47",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-SP-033",
+   "stage": "proc",
+   "at": "2026-12-13 13:28:13",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-036",
+   "stage": "proc",
+   "at": "2026-12-13 23:37:48",
    "src": "파일 수정 시각"
   },
   {
@@ -1421,7 +1511,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-13 23:36:20",
+     "chip": "2026-12-13 23:38:20",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
