@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13 14:15:52",
+ "at": "2026-12-13 14:18:12",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,20 +11,19 @@
     "code": "E4-23",
     "title": "옷 환불 기간 7일, 라이브방송 ‘환불 불가’라면",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-13",
@@ -843,7 +842,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 1,
+   "last_min": 0,
    "cur": "🚀 E4-23 발행 — 옷 환불 기간 7일, 라이브방송 ‘환불",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -852,7 +851,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 14592,
+   "last_min": 14595,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -895,7 +894,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 1,
+   "last_min": 0,
    "cur": "🚀 E4-23 발행 — 옷 환불 기간 7일, 라이브방송 ‘환불",
    "lvl": "ok"
   },
@@ -903,7 +902,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 71,
+   "last_min": 73,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -911,7 +910,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 14592,
+   "last_min": 14595,
    "cur": "",
    "lvl": "ok"
   },
@@ -919,7 +918,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 24,
+   "last_min": 27,
    "cur": "이부장 ack rc1952a — 확인: 결재함 대기 중(사장님",
    "lvl": "ok"
   },
@@ -1446,6 +1445,13 @@
   "insta": {
    "done": [
     {
+     "code": "E4-23",
+     "title": "옷 환불 기간 7일, 라이브방송 ‘환불 불가’라면",
+     "url": "https://www.instagram.com/p/Dg4GuSCETWP/",
+     "at": "2026-12-13",
+     "who": ""
+    },
+    {
      "code": "D5-31",
      "title": "부동산 허위광고 신고, 관리비 10만 원부터 세부표시",
      "url": "https://www.instagram.com/p/Dg4FZAzkQ3C/",
@@ -1649,12 +1655,7 @@
      "who": ""
     }
    ],
-   "wait": [
-    {
-     "code": "E4-23",
-     "title": "옷 환불 기간 7일, 라이브방송 ‘환불 불가’라면"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -2090,6 +2091,13 @@
    "who": "lee"
   },
   {
+   "code": "E4-23",
+   "stage": "insta",
+   "at": "2026-12-13 14:17:40",
+   "src": "now_log 게시 URL",
+   "who": ""
+  },
+  {
    "code": "B4-48",
    "stage": "blog",
    "at": "",
@@ -2466,8 +2474,8 @@
   "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-13 14:15:46",
-  "age_min": 0
+  "at": "2026-12-13 14:16:46",
+  "age_min": 1
  },
  "design_signals": [
   "ALERT_CLASS",
