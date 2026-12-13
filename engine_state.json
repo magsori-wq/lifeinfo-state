@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13 13:54:52",
+ "at": "2026-12-13 13:57:28",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -648,8 +648,8 @@
   "lvl": "ok"
  },
  "index": {
-  "requested": 193,
-  "todo": 89,
+  "requested": 194,
+  "todo": 88,
   "indexed": 0
  },
  "limit": {
@@ -853,7 +853,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 6,
+   "last_min": 9,
    "cur": "✍️ A2-55 초안 — 둘째 낳으면 신생아 특공 또 받나 —",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -862,7 +862,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 14571,
+   "last_min": 14574,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -905,7 +905,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 6,
+   "last_min": 9,
    "cur": "✍️ A2-55 초안 — 둘째 낳으면 신생아 특공 또 받나 —",
    "lvl": "ok"
   },
@@ -913,7 +913,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 50,
+   "last_min": 52,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -921,7 +921,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 14571,
+   "last_min": 14574,
    "cur": "",
    "lvl": "ok"
   },
@@ -929,7 +929,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 6,
    "cur": "이부장 ack rc1952a — 확인: 결재함 대기 중(사장님",
    "lvl": "ok"
   },
@@ -2437,7 +2437,7 @@
   "bad": 0,
   "na": 1,
   "at": "2026-12-13 13:51:09",
-  "age_min": 3
+  "age_min": 6
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2546,11 +2546,11 @@
  "fired": [
   {
    "day": "2026-12-13",
-   "total": 176,
+   "total": 181,
    "kinds": [
     [
      "ASIDE_ALERT",
-     28
+     29
     ],
     [
      "REPORT_UNACKED",
@@ -2577,7 +2577,7 @@
      7
     ],
     [
-     "BOSS_REMIND",
+     "AUTO_CONFIRM",
      5
     ]
    ]
