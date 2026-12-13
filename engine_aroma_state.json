@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14 04:22:09",
+ "at": "2026-12-14 04:25:01",
  "errors": [],
  "rows": [
   {
@@ -449,7 +449,7 @@
   "who": "이대리",
   "state": "대기",
   "jobs": 0,
-  "last_min": 227,
+  "last_min": 230,
   "cur": "[이부장 접수 00:34] 이대리 루틴10 점검 PASS 4/",
   "lvl": "ok"
  },
@@ -459,25 +459,25 @@
    {
     "code": "AM-BO-030",
     "title": "seg1",
-    "min": 3,
+    "min": 6,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-036",
     "title": "seg1",
-    "min": 3,
+    "min": 6,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-036",
     "title": "seg1",
-    "min": 3,
+    "min": 6,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-043",
     "title": "2027여자월드컵한국E조",
-    "min": 3,
+    "min": 6,
     "lvl": "ok"
    }
   ],
@@ -1268,7 +1268,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 1,
+  "age_min": 2,
   "lvl": "ok"
  },
  "units": [
@@ -1276,7 +1276,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 227,
+   "last_min": 230,
    "cur": "[이부장 접수 00:34] 이대리 루틴10 점검 PASS 4/",
    "lvl": "ok"
   },
@@ -1291,7 +1291,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 227,
+   "last_min": 230,
    "cur": "[이부장 접수 00:34] 이대리 루틴10 점검 PASS 4/",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1351,27 +1351,27 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-DG-036",
-   "stage": "proc",
-   "at": "2026-12-14 04:19:35",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-PE-036",
    "stage": "proc",
    "at": "2026-12-14 04:19:28",
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-SP-043",
-   "stage": "proc",
-   "at": "2026-12-14 04:19:32",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-BO-030",
    "stage": "proc",
    "at": "2026-12-14 04:19:24",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-036",
+   "stage": "proc",
+   "at": "2026-12-14 04:19:35",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-SP-043",
+   "stage": "proc",
+   "at": "2026-12-14 04:19:32",
    "src": "파일 수정 시각"
   },
   {
@@ -1383,8 +1383,8 @@
   {
    "code": "aroma-bo030-approve-1213",
    "stage": "boss",
-   "at": "",
-   "src": "watch done_at(날짜뿐)"
+   "at": "2026-12-14 04:24:35",
+   "src": "결재 커밋 시각"
   },
   {
    "code": "aroma-pe036-approve-1213",
