@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15 00:25:19",
+ "at": "2026-12-15 00:27:31",
  "errors": [],
  "rows": [
   {
@@ -10,15 +10,6 @@
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-BO-031_1215.md · 판정 미확인"
-  },
-  {
-   "code": "AM-DG-037",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-15 00:09",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "5개 파일"
   },
   {
    "code": "AM-PE-037",
@@ -49,6 +40,15 @@
   }
  ],
  "recent_published": [
+  {
+   "code": "AM-DG-037",
+   "approvals": [],
+   "title": "로아 윈터 쇼케이스 초대권 응모, 12월 16일 오후 2시 마감",
+   "last_file_at": "2026-12-15 00:09",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-15"
+  },
   {
    "code": "AM-SP-044",
    "approvals": [],
@@ -93,25 +93,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-14"
-  },
-  {
-   "code": "AM-BO-029",
-   "approvals": [
-    {
-     "id": "aroma-am-bo-029-approve-1212",
-     "state": "done",
-     "kind": "approve",
-     "at": "2026-12-13"
-    }
-   ],
-   "title": "2026 SBS 연기대상 MC 신동엽, 닷새 전엔 KBS 연예대상",
-   "last_file_at": "2026-12-13 04:51",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-13"
   }
  ],
- "published_total": 143,
+ "published_total": 144,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -338,7 +322,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-15 00:25:02",
+   "last_at": "2026-12-15 00:27:31",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -412,7 +396,7 @@
   "who": "이대리",
   "state": "대기(보고 완료·다음 지시 기다림)",
   "jobs": 0,
-  "last_min": 1,
+  "last_min": 4,
   "cur": "AM-SP-044 게시·검증 완료 https://blog.na",
   "lvl": "ok"
  },
@@ -420,15 +404,9 @@
  "nodes": {
   "draft": [
    {
-    "code": "AM-DG-037",
-    "title": "seg1",
-    "min": 16,
-    "lvl": "ok"
-   },
-   {
     "code": "AM-PE-037",
     "title": "seg1",
-    "min": 16,
+    "min": 18,
     "lvl": "ok"
    }
   ],
@@ -436,7 +414,7 @@
    {
     "code": "AM-BO-031",
     "title": "MBC연예대상베스트커플투표",
-    "min": 6,
+    "min": 8,
     "lvl": "ok"
    }
   ],
@@ -509,6 +487,11 @@
      "code": "AM-SP-044",
      "title": "WKBL 올스타 투표 12월 20일 마감, 10명 채우는 2가지 방법",
      "url": "https://blog.naver.com/aroma-mag/224516371796"
+    },
+    {
+     "code": "AM-DG-037",
+     "title": "로아 윈터 쇼케이스 초대권 응모, 12월 16일 오후 2시 마감",
+     "url": "https://blog.naver.com/aroma-mag/224516375810"
     },
     {
      "code": "AM-BO-030",
@@ -1233,8 +1216,8 @@
  },
  "kpi": {
   "today": "2026-12-15",
-  "done_today": 1,
-  "published_today": 1,
+  "done_today": 2,
+  "published_today": 2,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1259,7 +1242,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 1,
+   "last_min": 4,
    "cur": "AM-SP-044 게시·검증 완료 https://blog.na",
    "lvl": "ok"
   },
@@ -1274,7 +1257,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 1,
+   "last_min": 4,
    "cur": "AM-SP-044 게시·검증 완료 https://blog.na",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1321,7 +1304,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 1편 · 파일이 움직인 글 4편",
+   "made": "오늘 새 글 게시 2편 · 파일이 움직인 글 4편",
    "codes": [
     "AM-BO-031",
     "AM-DG-037",
@@ -1334,18 +1317,6 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-DG-037",
-   "stage": "proc",
-   "at": "2026-12-15 00:09:42",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-BO-031",
-   "stage": "proc",
-   "at": "2026-12-15 00:19:29",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-SP-044",
    "stage": "proc",
    "at": "2026-12-15 00:08:02",
@@ -1355,6 +1326,18 @@
    "code": "AM-PE-037",
    "stage": "proc",
    "at": "2026-12-15 00:09:38",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-031",
+   "stage": "proc",
+   "at": "2026-12-15 00:19:29",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-037",
+   "stage": "proc",
+   "at": "2026-12-15 00:09:42",
    "src": "파일 수정 시각"
   },
   {
@@ -1389,6 +1372,12 @@
   },
   {
    "code": "AM-SP-044",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
+  },
+  {
+   "code": "AM-DG-037",
    "stage": "naver",
    "at": "",
    "src": "db.json published(날짜만)"
@@ -1427,7 +1416,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-15 00:25:02",
+     "chip": "2026-12-15 00:27:31",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1619,13 +1608,18 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 143편",
+   "title": "✅ 최근 게시 · 전체 144편",
    "empty": "게시 기록 없음",
    "rows": [
     {
      "head": "AM-SP-044",
      "chip": "2026-12-15",
      "sub": "WKBL 올스타 투표 12월 20일 마감, 10명 채우는 2가지 방법"
+    },
+    {
+     "head": "AM-DG-037",
+     "chip": "2026-12-15",
+     "sub": "로아 윈터 쇼케이스 초대권 응모, 12월 16일 오후 2시 마감"
     },
     {
      "head": "AM-BO-030",
@@ -1646,11 +1640,6 @@
      "head": "AM-DG-036",
      "chip": "2026-12-14",
      "sub": "에픽게임즈 할인 1월 8일 새벽 1시까지, 최대 75%"
-    },
-    {
-     "head": "AM-BO-029",
-     "chip": "2026-12-13",
-     "sub": "2026 SBS 연기대상 MC 신동엽, 닷새 전엔 KBS 연예대상"
     }
    ]
   }
