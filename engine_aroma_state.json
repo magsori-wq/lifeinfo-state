@@ -1,24 +1,15 @@
 {
- "at": "2026-12-15 00:29:26",
+ "at": "2026-12-15 00:31:53",
  "errors": [],
  "rows": [
   {
    "code": "AM-BO-031",
    "approvals": [],
    "title": "MBC연예대상베스트커플투표",
-   "last_file_at": "2026-12-15 00:19",
+   "last_file_at": "2026-12-15 00:31",
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-BO-031_1215.md · 판정 미확인"
-  },
-  {
-   "code": "AM-PE-037",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-15 00:09",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "5개 파일"
   }
  ],
  "old_inflight": [],
@@ -44,6 +35,15 @@
    "code": "AM-DG-037",
    "approvals": [],
    "title": "로아 윈터 쇼케이스 초대권 응모, 12월 16일 오후 2시 마감",
+   "last_file_at": "2026-12-15 00:09",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-15"
+  },
+  {
+   "code": "AM-PE-037",
+   "approvals": [],
+   "title": "겨울왕국 뮤지컬 마지막 티켓오픈 12월 23일, VIP 19만원",
    "last_file_at": "2026-12-15 00:09",
    "stage": "published",
    "label": "게시됨",
@@ -84,18 +84,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-14"
-  },
-  {
-   "code": "AM-SP-043",
-   "approvals": [],
-   "title": "2027 여자 월드컵 한국 E조, 첫 경기 6월 28일 오전 9시",
-   "last_file_at": "2026-12-14 04:19",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-14"
   }
  ],
- "published_total": 144,
+ "published_total": 145,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -322,7 +313,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-15 00:29:03",
+   "last_at": "2026-12-15 00:31:32",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -396,25 +387,18 @@
   "who": "이대리",
   "state": "대기(보고 완료·다음 지시 기다림)",
   "jobs": 0,
-  "last_min": 5,
+  "last_min": 8,
   "cur": "AM-SP-044 게시·검증 완료 https://blog.na",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
-  "draft": [
-   {
-    "code": "AM-PE-037",
-    "title": "seg1",
-    "min": 20,
-    "lvl": "ok"
-   }
-  ],
+  "draft": [],
   "v0": [
    {
     "code": "AM-BO-031",
     "title": "MBC연예대상베스트커플투표",
-    "min": 10,
+    "min": 0,
     "lvl": "ok"
    }
   ],
@@ -492,6 +476,11 @@
      "code": "AM-DG-037",
      "title": "로아 윈터 쇼케이스 초대권 응모, 12월 16일 오후 2시 마감",
      "url": "https://blog.naver.com/aroma-mag/224516375810"
+    },
+    {
+     "code": "AM-PE-037",
+     "title": "겨울왕국 뮤지컬 마지막 티켓오픈 12월 23일, VIP 19만원",
+     "url": "https://blog.naver.com/aroma-mag/224516379649"
     },
     {
      "code": "AM-BO-030",
@@ -1216,8 +1205,8 @@
  },
  "kpi": {
   "today": "2026-12-15",
-  "done_today": 2,
-  "published_today": 2,
+  "done_today": 3,
+  "published_today": 3,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1234,7 +1223,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 1,
+  "age_min": 0,
   "lvl": "ok"
  },
  "units": [
@@ -1242,7 +1231,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 5,
+   "last_min": 8,
    "cur": "AM-SP-044 게시·검증 완료 https://blog.na",
    "lvl": "ok"
   },
@@ -1257,7 +1246,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 5,
+   "last_min": 8,
    "cur": "AM-SP-044 게시·검증 완료 https://blog.na",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1286,7 +1275,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "00:19",
+   "at": "00:31",
    "today": 4,
    "lvl": "ok",
    "order": null,
@@ -1304,7 +1293,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 2편 · 파일이 움직인 글 4편",
+   "made": "오늘 새 글 게시 3편 · 파일이 움직인 글 4편",
    "codes": [
     "AM-BO-031",
     "AM-DG-037",
@@ -1323,15 +1312,15 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-BO-031",
-   "stage": "proc",
-   "at": "2026-12-15 00:19:29",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-PE-037",
    "stage": "proc",
    "at": "2026-12-15 00:09:38",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-031",
+   "stage": "proc",
+   "at": "2026-12-15 00:19:29",
    "src": "파일 수정 시각"
   },
   {
@@ -1381,6 +1370,12 @@
    "stage": "naver",
    "at": "",
    "src": "db.json published(날짜만)"
+  },
+  {
+   "code": "AM-PE-037",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1416,7 +1411,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-15 00:29:03",
+     "chip": "2026-12-15 00:31:32",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1608,7 +1603,7 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 144편",
+   "title": "✅ 최근 게시 · 전체 145편",
    "empty": "게시 기록 없음",
    "rows": [
     {
@@ -1620,6 +1615,11 @@
      "head": "AM-DG-037",
      "chip": "2026-12-15",
      "sub": "로아 윈터 쇼케이스 초대권 응모, 12월 16일 오후 2시 마감"
+    },
+    {
+     "head": "AM-PE-037",
+     "chip": "2026-12-15",
+     "sub": "겨울왕국 뮤지컬 마지막 티켓오픈 12월 23일, VIP 19만원"
     },
     {
      "head": "AM-BO-030",
@@ -1635,11 +1635,6 @@
      "head": "AM-SP-043",
      "chip": "2026-12-14",
      "sub": "2027 여자 월드컵 한국 E조, 첫 경기 6월 28일 오전 9시"
-    },
-    {
-     "head": "AM-DG-036",
-     "chip": "2026-12-14",
-     "sub": "에픽게임즈 할인 1월 8일 새벽 1시까지, 최대 75%"
     }
    ]
   }
