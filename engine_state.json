@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15 00:27:24",
+ "at": "2026-12-15 00:29:08",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -81,24 +81,24 @@
     "code": "E4-24",
     "title": "광고 수신거부, 앱이 로그인하라면 법 위반입니다",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "",
-    "last_at": "",
+    "last_at": "2026-12-15",
     "lvl": "amber"
    },
    {
@@ -853,7 +853,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 11,
+   "last_min": 13,
    "cur": "🚀 E4-24 발행 — 광고 수신거부, 앱이 로그인하라면 법 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -862,7 +862,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 375,
+   "last_min": 376,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -884,8 +884,10 @@
  "producers": [
   {
    "who": "이과장",
-   "made": "새 글 초안·발행 0편 · 개선 반영 0편",
-   "codes": []
+   "made": "새 글 초안·발행 1편 · 개선 반영 0편",
+   "codes": [
+    "E4-24"
+   ]
   },
   {
    "who": "에이전트",
@@ -898,7 +900,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 11,
+   "last_min": 13,
    "cur": "🚀 E4-24 발행 — 광고 수신거부, 앱이 로그인하라면 법 ",
    "lvl": "ok"
   },
@@ -906,7 +908,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 13,
+   "last_min": 15,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -914,7 +916,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 375,
+   "last_min": 376,
    "cur": "",
    "lvl": "ok"
   },
@@ -922,7 +924,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 4,
+   "last_min": 5,
    "cur": "AM-SP-044 게시·검증 완료 https://blog.na",
    "lvl": "ok"
   },
@@ -943,7 +945,7 @@
   "today": "2026-12-15",
   "done_today": 0,
   "done_codes": [],
-  "published_today": 0,
+  "published_today": 1,
   "boss_wait": 5,
   "incidents_by_code": {
    "0": 0,
@@ -1122,6 +1124,13 @@
   "naver": {
    "done": [
     {
+     "code": "E4-24",
+     "title": "광고 수신거부, 앱이 로그인하라면 법 위반입니다",
+     "url": "https://blog.naver.com/magsori8975/224516376950",
+     "at": "2026-12-15",
+     "who": "lee"
+    },
+    {
      "code": "A2-55",
      "title": "신생아 특공 또 받나, 비수도권은 1회 더 추진",
      "url": "https://blog.naver.com/magsori8975/224514951280",
@@ -1276,12 +1285,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "E4-24",
-     "title": "광고 수신거부, 앱이 로그인하라면 법 위반입니다"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1597,7 +1601,15 @@
    ]
   }
  },
- "today_events": [],
+ "today_events": [
+  {
+   "code": "E4-24",
+   "stage": "naver",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  }
+ ],
  "approvals": [],
  "stage_of": {
   "D5-33": "4채널",
@@ -1826,7 +1838,7 @@
   "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-15 00:27:12",
+  "at": "2026-12-15 00:28:37",
   "age_min": 0
  },
  "design_signals": [
@@ -1937,7 +1949,7 @@
  "fired": [
   {
    "day": "2026-12-15",
-   "total": 41,
+   "total": 43,
    "kinds": [
     [
      "CODE_UNVERIFIED",
@@ -1968,8 +1980,8 @@
      2
     ],
     [
-     "BLOCK_RECUR",
-     1
+     "REPORT_UNACKED",
+     2
     ]
    ]
   },
