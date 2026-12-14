@@ -1,15 +1,15 @@
 {
- "at": "2026-12-15 00:05:32",
+ "at": "2026-12-15 00:08:02",
  "errors": [],
  "rows": [
   {
    "code": "AM-BO-031",
    "approvals": [],
    "title": "MBC연예대상베스트커플투표",
-   "last_file_at": "2026-12-14 23:58",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "1개 파일"
+   "last_file_at": "2026-12-15 00:05",
+   "stage": "v0",
+   "label": "V0 단계",
+   "detail": "_v0_AM-BO-031_1215.md · 판정 미확인"
   },
   {
    "code": "AM-DG-037",
@@ -33,10 +33,10 @@
    "code": "AM-SP-044",
    "approvals": [],
    "title": "WKBL올스타팬투표",
-   "last_file_at": "2026-12-14 23:38",
+   "last_file_at": "2026-12-15 00:08",
    "stage": "draft",
    "label": "초안",
-   "detail": "1개 파일"
+   "detail": "5개 파일"
   }
  ],
  "old_inflight": [],
@@ -354,7 +354,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-15 00:05:30",
+   "last_at": "2026-12-15 00:08:00",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -364,7 +364,7 @@
    "name": "AROMA_PUBLISH_STALL",
    "node": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖)",
    "last_at": "",
-   "src": "시각 저장 없음(진행 중 0건)",
+   "src": "시각 저장 없음(진행 중 3건)",
    "today_n": 0,
    "note": "",
    "at_node": "pub"
@@ -393,15 +393,15 @@
    "last_at": "",
    "src": "tick owed(aroma 건)",
    "today_n": null,
-   "note": "aroma 건은 울린 적 없음 — 장부에 미처리 aroma 건 없음",
+   "note": "aroma 건은 울린 적 없음 — 미처리 1건 · 가장 오래된 2분째 (15분 넘으면 경보)",
    "at_node": ""
   },
   {
    "name": "ASIDE_ALERT",
    "node": "이대리 🙋·⏸·👤 → 이부장 즉시",
-   "last_at": "2026-12-13 23:52:27",
+   "last_at": "2026-12-15 00:05:45",
    "src": "now_log(bid=aroma)",
-   "today_n": 0,
+   "today_n": 1,
    "note": "횟수는 전체 세션",
    "at_node": ""
   },
@@ -426,41 +426,42 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "현장(진행)",
+  "state": "⏸ 대기(남의 차례)",
   "jobs": 0,
-  "last_min": 13,
-  "cur": "[이부장 접수 23:51] 23시 루틴: 카드 3편 상정, 방",
+  "last_min": 2,
+  "cur": "⏸ aroma-pe037·sp044-approve-1214 결",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
   "draft": [
    {
-    "code": "AM-BO-031",
-    "title": "MBC연예대상베스트커플투표",
-    "min": 7,
-    "lvl": "ok"
-   },
-   {
     "code": "AM-DG-037",
     "title": "로아윈터쇼케이스초대권",
-    "min": 26,
+    "min": 29,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-037",
     "title": "겨울왕국뮤지컬마지막티켓오픈",
-    "min": 27,
+    "min": 30,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-044",
     "title": "WKBL올스타팬투표",
-    "min": 27,
+    "min": 0,
     "lvl": "ok"
    }
   ],
-  "v0": [],
+  "v0": [
+   {
+    "code": "AM-BO-031",
+    "title": "MBC연예대상베스트커플투표",
+    "min": 3,
+    "lvl": "ok"
+   }
+  ],
   "boss": [],
   "deploy": [],
   "publish": [],
@@ -1251,7 +1252,7 @@
   "today": "2026-12-15",
   "done_today": 0,
   "published_today": 0,
-  "boss_wait": 2,
+  "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1273,10 +1274,10 @@
  "units": [
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 13,
-   "cur": "[이부장 접수 23:51] 23시 루틴: 카드 3편 상정, 방",
+   "last_min": 2,
+   "cur": "⏸ aroma-pe037·sp044-approve-1214 결",
    "lvl": "ok"
   },
   {
@@ -1288,10 +1289,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 13,
-   "cur": "[이부장 접수 23:51] 23시 루틴: 카드 3편 상정, 방",
+   "last_min": 2,
+   "cur": "⏸ aroma-pe037·sp044-approve-1214 결",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1311,19 +1312,19 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 2건"
+   "state": "대기"
   }
  ],
  "suppliers": [
   {
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
-   "ran": false,
-   "at": "",
-   "today": 0,
-   "lvl": "idle",
+   "ran": true,
+   "at": "00:08",
+   "today": 2,
+   "lvl": "ok",
    "order": null,
-   "note": "오늘 파일(drafts·previews)이 움직인 글 0편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
+   "note": "오늘 파일(drafts·previews)이 움직인 글 2편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
   },
   {
    "who": "루틴10(aroma 야간 글감)",
@@ -1337,30 +1338,42 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 0편",
-   "codes": []
+   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 2편",
+   "codes": [
+    "AM-BO-031",
+    "AM-SP-044"
+   ]
   }
  ],
- "approvals": [
-  {
-   "kind": "aroma",
-   "id": "aroma-sp044-approve-1214",
-   "what": "【권고】AM-SP-044 WKBL 올스타 투표 12월 20일 마감, 10명 채우는 2가지 방법 — 승인(게시 12/15) 【근거】자동완성 「WK",
-   "by": "이대리",
-   "waited": ""
-  },
-  {
-   "kind": "aroma",
-   "id": "aroma-dg037-approve-1214",
-   "what": "【권고】AM-DG-037 로아 윈터 쇼케이스 초대권 응모, 12월 16일 오후 2시 마감 — 승인(12/15 오전 게시 권장) 【근거】자동완성 ",
-   "by": "이대리",
-   "waited": ""
-  }
- ],
+ "approvals": [],
  "edits": [],
  "today_events": [
   {
+   "code": "AM-SP-044",
+   "stage": "proc",
+   "at": "2026-12-15 00:08:02",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-031",
+   "stage": "proc",
+   "at": "2026-12-15 00:05:57",
+   "src": "파일 수정 시각"
+  },
+  {
    "code": "aroma-pe037-approve-1214",
+   "stage": "boss",
+   "at": "",
+   "src": "watch done_at(날짜뿐)"
+  },
+  {
+   "code": "aroma-sp044-approve-1214",
+   "stage": "boss",
+   "at": "2026-12-15 00:06:00",
+   "src": "결재 커밋 시각"
+  },
+  {
+   "code": "aroma-dg037-approve-1214",
    "stage": "boss",
    "at": "",
    "src": "watch done_at(날짜뿐)"
@@ -1399,14 +1412,14 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-15 00:05:30",
+     "chip": "2026-12-15 00:08:00",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
      "head": "AROMA_PUBLISH_STALL",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖) · 출처 시각 저장 없음(진행 중 0건) · 오늘 0회"
+     "sub": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖) · 출처 시각 저장 없음(진행 중 3건) · 오늘 0회"
     },
     {
      "head": "AROMA_PUBLISH_RESOLVED",
@@ -1424,13 +1437,13 @@
      "head": "TOWER_OWED",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "이대리 🙋·⏸ → 이부장(15분 안에 처리 기록이 없으면 · 같은 건 30분 간격 재알림) · 출처 tick owed(aroma 건) · aroma 건은 울린 적 없음 — 장부에 미처리 aroma 건 없음"
+     "sub": "이대리 🙋·⏸ → 이부장(15분 안에 처리 기록이 없으면 · 같은 건 30분 간격 재알림) · 출처 tick owed(aroma 건) · aroma 건은 울린 적 없음 — 미처리 1건 · 가장 오래된 2분째 (15분 넘으면 경보)"
     },
     {
      "head": "ASIDE_ALERT",
      "lvl": "ok",
-     "chip": "2026-12-13 23:52:27",
-     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 0회 · 횟수는 전체 세션"
+     "chip": "2026-12-15 00:05:45",
+     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 1회 · 횟수는 전체 세션"
     },
     {
      "head": "ROUTINE_DONE",
