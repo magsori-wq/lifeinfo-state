@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14 14:25:35",
+ "at": "2026-12-14 14:28:10",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,7 +7,7 @@
    {
     "code": "D5-35",
     "title": "안심상속 재산조회 기한 1년→2년, 4순위 상속인도",
-    "min": 6,
+    "min": 9,
     "lvl": "ok"
    }
   ],
@@ -42,24 +42,24 @@
     "code": "D5-34",
     "title": "국외여행허가 12월 31일 18시 중단, 연초 출국 전",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-14",
-    "last_at": "",
+    "last_at": "2026-12-14",
     "lvl": "amber"
    },
    {
@@ -854,7 +854,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 17,
+   "last_min": 20,
    "cur": "🚀 D5-34 발행 — 국외여행허가 12월 31일 18시 중단",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -863,7 +863,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1219,
+   "last_min": 1222,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -908,7 +908,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 17,
+   "last_min": 20,
    "cur": "🚀 D5-34 발행 — 국외여행허가 12월 31일 18시 중단",
    "lvl": "ok"
   },
@@ -916,7 +916,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 4,
+   "last_min": 7,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -924,7 +924,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1219,
+   "last_min": 1222,
    "cur": "",
    "lvl": "ok"
   },
@@ -932,7 +932,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 153,
+   "last_min": 156,
    "cur": "[이부장 접수 11:52] 11:32 회신(할 일 0·결재 대",
    "lvl": "ok"
   },
@@ -1292,6 +1292,13 @@
      "who": "lee"
     },
     {
+     "code": "D5-34",
+     "title": "국외여행허가 12월 31일 18시 중단, 연초 출국 전",
+     "url": "https://blog.naver.com/magsori8975/224515595787",
+     "at": "2026-12-14",
+     "who": "lee"
+    },
+    {
      "code": "B4-48",
      "title": "2027년 달라지는 세금 3가지, 월세 한도 1400만",
      "url": "https://blog.naver.com/magsori8975/224513982718",
@@ -1446,12 +1453,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "D5-34",
-     "title": "국외여행허가 12월 31일 18시 중단, 연초 출국 전"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -2103,6 +2105,13 @@
    "src": "pub_dates(날짜뿐)"
   },
   {
+   "code": "D5-34",
+   "stage": "naver",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
    "code": "F4-49",
    "stage": "threads",
    "at": "",
@@ -2462,8 +2471,8 @@
   "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-14 14:23:58",
-  "age_min": 1
+  "at": "2026-12-14 14:27:26",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
