@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15 00:14:26",
+ "at": "2026-12-15 00:18:07",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -851,18 +851,18 @@
  "drivers": [
   {
    "who": "이과장",
-   "state": "지연·확인 필요",
+   "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 195,
-   "cur": "🚀 D5-34 발행 — 국외여행허가 12월 31일 18시 중단",
-   "lvl": "amber",
+   "last_min": 2,
+   "cur": "🚀 E4-24 발행 — 광고 수신거부, 앱이 로그인하라면 법 ",
+   "lvl": "ok",
    "role": "②처리·④발행 운전"
   },
   {
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 362,
+   "last_min": 365,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -896,17 +896,17 @@
  "units": [
   {
    "who": "이과장",
-   "state": "지연·확인 필요",
+   "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 195,
-   "cur": "🚀 D5-34 발행 — 국외여행허가 12월 31일 18시 중단",
-   "lvl": "amber"
+   "last_min": 2,
+   "cur": "🚀 E4-24 발행 — 광고 수신거부, 앱이 로그인하라면 법 ",
+   "lvl": "ok"
   },
   {
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 0,
+   "last_min": 4,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -914,7 +914,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 362,
+   "last_min": 365,
    "cur": "",
    "lvl": "ok"
   },
@@ -922,8 +922,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 1,
-   "cur": "🙋 이대리: ⚠ 루틴10 이상 — 3/4, 방송·OTT 칸을 ",
+   "last_min": 0,
+   "cur": "⚠ 루틴10 이상 — 점검기 PASS 4/4 오판(실제 3/4",
    "lvl": "ok"
   },
   {
@@ -1821,13 +1821,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 4,
-  "stale": 1,
-  "bad": 0,
-  "na": 2,
-  "at": "2026-12-14 15:09:19",
-  "age_min": 5
+  "stale": 2,
+  "bad": 1,
+  "na": 0,
+  "at": "2026-12-15 00:18:01",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1937,7 +1937,7 @@
  "fired": [
   {
    "day": "2026-12-15",
-   "total": 34,
+   "total": 37,
    "kinds": [
     [
      "CODE_UNVERIFIED",
@@ -1952,16 +1952,16 @@
      4
     ],
     [
+     "ASIDE_ALERT",
+     3
+    ],
+    [
      "CHKMON_REPORT",
      3
     ],
     [
      "NEW_BOSS_ITEM",
      3
-    ],
-    [
-     "ASIDE_ALERT",
-     2
     ],
     [
      "ORDER_UNREAD",
