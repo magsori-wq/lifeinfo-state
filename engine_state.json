@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15 08:21:32",
+ "at": "2026-12-15 08:23:51",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -863,7 +863,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 8,
-   "last_min": 455,
+   "last_min": 457,
    "cur": "🚀 E4-24 발행 — 광고 수신거부, 앱이 로그인하라면 법 ",
    "lvl": "amber",
    "role": "②처리·④발행 운전"
@@ -872,7 +872,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 849,
+   "last_min": 851,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -910,7 +910,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 8,
-   "last_min": 455,
+   "last_min": 457,
    "cur": "🚀 E4-24 발행 — 광고 수신거부, 앱이 로그인하라면 법 ",
    "lvl": "amber"
   },
@@ -918,7 +918,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 410,
+   "last_min": 412,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -926,16 +926,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 849,
+   "last_min": 851,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 384,
-   "cur": "이부장 ack r617329 — 풀림: 결재 커밋 243558",
+   "last_min": 0,
+   "cur": "이부장 ack rac0622 — 결재 대기 접수·카톡 알림 발",
    "lvl": "ok"
   },
   {
@@ -1874,7 +1874,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-15 08:17:19",
-  "age_min": 4
+  "age_min": 6
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1984,30 +1984,30 @@
  "fired": [
   {
    "day": "2026-12-15",
-   "total": 61,
+   "total": 64,
    "kinds": [
     [
      "CODE_UNVERIFIED",
      11
     ],
     [
+     "ASIDE_ALERT",
+     6
+    ],
+    [
      "BOSS_APPROVAL",
      6
     ],
     [
-     "ASIDE_ALERT",
-     5
+     "CHKMON_REPORT",
+     6
     ],
     [
-     "CHKMON_REPORT",
+     "NEW_BOSS_ITEM",
      5
     ],
     [
      "CONFIRM_BACKLOG",
-     4
-    ],
-    [
-     "NEW_BOSS_ITEM",
      4
     ],
     [
