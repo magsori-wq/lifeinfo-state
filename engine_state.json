@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14 12:32:14",
+ "at": "2026-12-14 12:34:29",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,7 +9,7 @@
    {
     "code": "F4-50",
     "title": "특별여행주의보 해제·연장 12개국, 내 여행지는? (1",
-    "min": 15,
+    "min": 17,
     "lvl": "amber"
    }
   ],
@@ -66,20 +66,19 @@
     "code": "F4-49",
     "title": "모두의 AI 출시일 12월 15일, KTX 말로 예매는",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-14",
@@ -605,7 +604,7 @@
  },
  "index": {
   "requested": 201,
-  "todo": 85,
+  "todo": 86,
   "indexed": 0
  },
  "limit": {
@@ -638,7 +637,7 @@
   {
    "p": 1,
    "what": "결재 뒤 미발행 F4-50 특별여행주의보 해제·연장 12개국, 내 여행지는? (1",
-   "min": 15,
+   "min": 17,
    "owner": "이부장"
   },
   {
@@ -747,8 +746,8 @@
    "who": "3.세션",
    "kind": "글감",
    "ran": true,
-   "at": "09:34",
-   "note": "B칸 부족분 보고(12-14 09:4x): ① B2-33 삼성전자 배당 — 확인된 것: DART 사업보고서(접수 2026031",
+   "at": "12:32",
+   "note": "연료 부족 보고(12-14 12:3x, 재고 1편 F4-50, 하한 3 · 목표 2건 이상): 등록 0건. ① 병무청 「12월",
    "today": 2,
    "order": null,
    "lvl": "ok"
@@ -813,7 +812,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 7,
+   "last_min": 1,
    "cur": "✍️ F4-50 초안 — 엘살바도르·멕시코 특별여행주의보 해제",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -822,7 +821,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1106,
+   "last_min": 1108,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -865,7 +864,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 7,
+   "last_min": 1,
    "cur": "✍️ F4-50 초안 — 엘살바도르·멕시코 특별여행주의보 해제",
    "lvl": "ok"
   },
@@ -873,7 +872,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 0,
+   "last_min": 1,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -881,7 +880,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1106,
+   "last_min": 1108,
    "cur": "",
    "lvl": "ok"
   },
@@ -889,7 +888,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 40,
+   "last_min": 42,
    "cur": "[이부장 접수 11:52] 11:32 회신(할 일 0·결재 대",
    "lvl": "ok"
   },
@@ -1388,6 +1387,13 @@
      "who": ""
     },
     {
+     "code": "F4-49",
+     "title": "모두의 AI 출시일 12월 15일, KTX 말로 예매는",
+     "url": "https://www.instagram.com/p/Dg6fhhGkadq/",
+     "at": "2026-12-14",
+     "who": ""
+    },
+    {
      "code": "B4-48",
      "title": "2027년 달라지는 세금 3가지, 월세 한도 1400만",
      "url": "https://www.instagram.com/magsori8975/p/Dg3I7Dhk7rn/",
@@ -1550,10 +1556,6 @@
     {
      "code": "D5-33",
      "title": "전기장판·난로 화재 5년 2,354건, 접어 쓰면 위험"
-    },
-    {
-     "code": "F4-49",
-     "title": "모두의 AI 출시일 12월 15일, KTX 말로 예매는"
     }
    ]
   },
@@ -1923,6 +1925,13 @@
   },
   {
    "code": "F4-49",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": ""
+  },
+  {
+   "code": "F4-49",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -2250,8 +2259,8 @@
   "stale": 2,
   "bad": 1,
   "na": 0,
-  "at": "2026-12-14 12:30:48",
-  "age_min": 1
+  "at": "2026-12-14 12:34:02",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2360,7 +2369,7 @@
  "fired": [
   {
    "day": "2026-12-14",
-   "total": 123,
+   "total": 125,
    "kinds": [
     [
      "BOSS_APPROVAL",
@@ -2372,11 +2381,11 @@
     ],
     [
      "REPORT_UNACKED",
-     12
+     13
     ],
     [
      "CHKMON_REPORT",
-     11
+     12
     ],
     [
      "CONFIRM_BACKLOG",
