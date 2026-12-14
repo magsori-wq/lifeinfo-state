@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15 01:50:26",
+ "at": "2026-12-15 01:52:44",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -845,7 +845,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 8,
-   "last_min": 64,
+   "last_min": 66,
    "cur": "🚀 E4-24 발행 — 광고 수신거부, 앱이 로그인하라면 법 ",
    "lvl": "amber",
    "role": "②처리·④발행 운전"
@@ -854,7 +854,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 458,
+   "last_min": 460,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -892,7 +892,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 8,
-   "last_min": 64,
+   "last_min": 66,
    "cur": "🚀 E4-24 발행 — 광고 수신거부, 앱이 로그인하라면 법 ",
    "lvl": "amber"
   },
@@ -900,7 +900,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 19,
+   "last_min": 21,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -908,7 +908,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 458,
+   "last_min": 460,
    "cur": "",
    "lvl": "ok"
   },
@@ -916,7 +916,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 72,
+   "last_min": 74,
    "cur": "[이부장 접수 00:37] 12-15 4편 게시 — verif",
    "lvl": "ok"
   },
@@ -1841,13 +1841,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 5,
-  "stale": 2,
-  "bad": 0,
+  "stale": 1,
+  "bad": 1,
   "na": 0,
-  "at": "2026-12-15 01:45:47",
-  "age_min": 4
+  "at": "2026-12-15 01:50:45",
+  "age_min": 1
  },
  "design_signals": [
   "ALERT_CLASS",
