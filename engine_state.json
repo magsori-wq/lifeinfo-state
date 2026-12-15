@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16 03:29:25",
+ "at": "2026-12-16 03:31:43",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -598,7 +598,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 6,
-   "last_min": 829,
+   "last_min": 831,
    "cur": "시험 블로그 — 리디렉션 오류가 블로거 공통인지 우리 블로그만",
    "lvl": "amber",
    "role": "②처리·④발행 운전"
@@ -607,7 +607,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1997,
+   "last_min": 1999,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -643,7 +643,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 6,
-   "last_min": 829,
+   "last_min": 831,
    "cur": "시험 블로그 — 리디렉션 오류가 블로거 공통인지 우리 블로그만",
    "lvl": "amber"
   },
@@ -651,7 +651,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 374,
+   "last_min": 376,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -659,7 +659,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1997,
+   "last_min": 1999,
    "cur": "",
    "lvl": "ok"
   },
@@ -667,7 +667,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 161,
+   "last_min": 163,
    "cur": "[이부장 접수 00:48] 이부장 접수 00:49 — 이대리 ",
    "lvl": "ok"
   },
@@ -1337,7 +1337,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-16 03:26:57",
-  "age_min": 2
+  "age_min": 4
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1447,18 +1447,18 @@
  "fired": [
   {
    "day": "2026-12-16",
-   "total": 38,
+   "total": 39,
    "kinds": [
     [
      "CODE_UNVERIFIED",
      11
     ],
     [
-     "RLOG_BLOCKED_STALE",
-     7
+     "TOWER_OWED",
+     8
     ],
     [
-     "TOWER_OWED",
+     "RLOG_BLOCKED_STALE",
      7
     ],
     [
