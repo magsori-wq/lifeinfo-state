@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15 09:34:30",
+ "at": "2026-12-15 09:36:51",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -34,24 +34,23 @@
     "code": "D5-34",
     "title": "국외여행허가 12월 31일 18시 중단, 연초 출국 전",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-14",
-    "last_at": "2026-12-14",
+    "last_at": "2026-12-15",
     "lvl": "amber"
    }
   ],
@@ -815,7 +814,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 18,
+   "last_min": 20,
    "cur": "🚀 D5-34 발행 — 국외여행허가 12월 31일 18시 중단",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -824,7 +823,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 922,
+   "last_min": 924,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -846,8 +845,9 @@
  "producers": [
   {
    "who": "이과장",
-   "made": "새 글 초안·발행 3편 · 개선 반영 0편",
+   "made": "새 글 초안·발행 4편 · 개선 반영 0편",
    "codes": [
+    "D5-34",
     "D5-35",
     "E4-24",
     "F4-50"
@@ -864,7 +864,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 18,
+   "last_min": 20,
    "cur": "🚀 D5-34 발행 — 국외여행허가 12월 31일 18시 중단",
    "lvl": "ok"
   },
@@ -872,7 +872,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 13,
+   "last_min": 16,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -880,7 +880,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 922,
+   "last_min": 924,
    "cur": "",
    "lvl": "ok"
   },
@@ -888,7 +888,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 71,
+   "last_min": 73,
    "cur": "이부장 ack rac0622 — 결재 대기 접수·카톡 알림 발",
    "lvl": "ok"
   },
@@ -928,7 +928,7 @@
    "E4-24",
    "F4-50"
   ],
-  "published_today": 3,
+  "published_today": 4,
   "boss_wait": 6,
   "incidents_by_code": {
    "0": 0,
@@ -1280,6 +1280,13 @@
      "who": ""
     },
     {
+     "code": "D5-34",
+     "title": "국외여행허가 12월 31일 18시 중단, 연초 출국 전",
+     "url": "https://www.instagram.com/p/Dg8wIt0k38g/",
+     "at": "2026-12-15",
+     "who": ""
+    },
+    {
      "code": "A2-55",
      "title": "신생아 특공 또 받나, 비수도권은 1회 더 추진",
      "url": "https://www.instagram.com/p/Dg5o-COEy0b/",
@@ -1427,12 +1434,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "D5-34",
-     "title": "국외여행허가 12월 31일 18시 중단, 연초 출국 전"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -1635,6 +1637,13 @@
    "stage": "proc",
    "at": "2026-12-15 09:19:18",
    "src": "topicprop 선별"
+  },
+  {
+   "code": "D5-34",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": ""
   },
   {
    "code": "D5-35",
@@ -1910,8 +1919,8 @@
   "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-15 09:29:04",
-  "age_min": 5
+  "at": "2026-12-15 09:36:11",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2021,7 +2030,7 @@
  "fired": [
   {
    "day": "2026-12-15",
-   "total": 71,
+   "total": 75,
    "kinds": [
     [
      "CODE_UNVERIFIED",
@@ -2040,6 +2049,10 @@
      6
     ],
     [
+     "REPORT_UNACKED",
+     6
+    ],
+    [
      "NEW_BOSS_ITEM",
      5
     ],
@@ -2049,10 +2062,6 @@
     ],
     [
      "FUEL_LOW",
-     4
-    ],
-    [
-     "REPORT_UNACKED",
      4
     ]
    ]
