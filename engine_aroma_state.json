@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16 04:15:12",
+ "at": "2026-12-16 04:17:33",
  "errors": [],
  "rows": [
   {
@@ -14,11 +14,11 @@
   {
    "code": "AM-PE-038",
    "approvals": [],
-   "title": "아가사뮤지컬3차티켓오픈",
-   "last_file_at": "2026-12-15 23:53",
+   "title": "seg1",
+   "last_file_at": "2026-12-16 04:16",
    "stage": "draft",
    "label": "초안",
-   "detail": "1개 파일"
+   "detail": "5개 파일"
   }
  ],
  "old_inflight": [],
@@ -357,7 +357,7 @@
    "name": "AROMA_PUBLISH_STALL",
    "node": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖)",
    "last_at": "",
-   "src": "시각 저장 없음(진행 중 1건)",
+   "src": "시각 저장 없음(진행 중 2건)",
    "today_n": 0,
    "note": "",
    "at_node": "pub"
@@ -421,7 +421,7 @@
   "who": "이대리",
   "state": "대기",
   "jobs": 0,
-  "last_min": 206,
+  "last_min": 209,
   "cur": "[이부장 접수 00:48] 이부장 접수 00:49 — 이대리 ",
   "lvl": "ok"
  },
@@ -431,13 +431,13 @@
    {
     "code": "AM-DG-038",
     "title": "스위치2예약작가격",
-    "min": 262,
+    "min": 264,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-038",
-    "title": "아가사뮤지컬3차티켓오픈",
-    "min": 262,
+    "title": "seg1",
+    "min": 1,
     "lvl": "ok"
    }
   ],
@@ -1274,7 +1274,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 1,
+  "age_min": 0,
   "lvl": "ok"
  },
  "units": [
@@ -1282,7 +1282,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 206,
+   "last_min": 209,
    "cur": "[이부장 접수 00:48] 이부장 접수 00:49 — 이대리 ",
    "lvl": "ok"
   },
@@ -1297,7 +1297,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 206,
+   "last_min": 209,
    "cur": "[이부장 접수 00:48] 이부장 접수 00:49 — 이대리 ",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1325,12 +1325,12 @@
   {
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
-   "ran": false,
-   "at": "",
-   "today": 0,
-   "lvl": "idle",
+   "ran": true,
+   "at": "04:16",
+   "today": 1,
+   "lvl": "ok",
    "order": null,
-   "note": "오늘 파일(drafts·previews)이 움직인 글 0편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
+   "note": "오늘 파일(drafts·previews)이 움직인 글 1편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
   },
   {
    "who": "루틴10(aroma 야간 글감)",
@@ -1344,13 +1344,21 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 0편",
-   "codes": []
+   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 1편",
+   "codes": [
+    "AM-PE-038"
+   ]
   }
  ],
  "approvals": [],
  "edits": [],
  "today_events": [
+  {
+   "code": "AM-PE-038",
+   "stage": "proc",
+   "at": "2026-12-16 04:16:39",
+   "src": "파일 수정 시각"
+  },
   {
    "code": "aroma-pe038-approve-1215",
    "stage": "boss",
@@ -1404,7 +1412,7 @@
      "head": "AROMA_PUBLISH_STALL",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖) · 출처 시각 저장 없음(진행 중 1건) · 오늘 0회"
+     "sub": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖) · 출처 시각 저장 없음(진행 중 2건) · 오늘 0회"
     },
     {
      "head": "AROMA_PUBLISH_RESOLVED",
