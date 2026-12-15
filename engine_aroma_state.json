@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16 04:13:08",
+ "at": "2026-12-16 04:15:12",
  "errors": [],
  "rows": [
   {
@@ -347,7 +347,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-16 04:13:05",
+   "last_at": "2026-12-16 04:15:05",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -357,7 +357,7 @@
    "name": "AROMA_PUBLISH_STALL",
    "node": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖)",
    "last_at": "",
-   "src": "시각 저장 없음(진행 중 0건)",
+   "src": "시각 저장 없음(진행 중 1건)",
    "today_n": 0,
    "note": "",
    "at_node": "pub"
@@ -421,7 +421,7 @@
   "who": "이대리",
   "state": "대기",
   "jobs": 0,
-  "last_min": 204,
+  "last_min": 206,
   "cur": "[이부장 접수 00:48] 이부장 접수 00:49 — 이대리 ",
   "lvl": "ok"
  },
@@ -431,13 +431,13 @@
    {
     "code": "AM-DG-038",
     "title": "스위치2예약작가격",
-    "min": 260,
+    "min": 262,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-038",
     "title": "아가사뮤지컬3차티켓오픈",
-    "min": 260,
+    "min": 262,
     "lvl": "ok"
    }
   ],
@@ -1258,7 +1258,7 @@
   "today": "2026-12-16",
   "done_today": 0,
   "published_today": 0,
-  "boss_wait": 2,
+  "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1282,7 +1282,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 204,
+   "last_min": 206,
    "cur": "[이부장 접수 00:48] 이부장 접수 00:49 — 이대리 ",
    "lvl": "ok"
   },
@@ -1297,7 +1297,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 204,
+   "last_min": 206,
    "cur": "[이부장 접수 00:48] 이부장 접수 00:49 — 이대리 ",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1318,7 +1318,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 2건"
+   "state": "대기"
   }
  ],
  "suppliers": [
@@ -1348,24 +1348,22 @@
    "codes": []
   }
  ],
- "approvals": [
+ "approvals": [],
+ "edits": [],
+ "today_events": [
   {
-   "kind": "aroma",
-   "id": "aroma-pe038-approve-1215",
-   "what": "【권고】AM-PE-038 아가사 뮤지컬 예매 12/18 11시, 안내문 날짜가 서로 다르다 승인 【근거】NOL 상품화면 12/15 확인·검색형·",
-   "by": "이대리",
-   "waited": ""
+   "code": "aroma-pe038-approve-1215",
+   "stage": "boss",
+   "at": "2026-12-16 04:14:18",
+   "src": "결재 커밋 시각"
   },
   {
-   "kind": "aroma",
-   "id": "aroma-dg038-approve-1215",
-   "what": "【권고】AM-DG-038 닌텐도 스위치2 가격, 커비 98,000원·젤다무쌍 83,000원 승인 【근거】닌텐도 공식 사이트·스토어 12/15 확",
-   "by": "이대리",
-   "waited": ""
+   "code": "aroma-dg038-approve-1215",
+   "stage": "boss",
+   "at": "2026-12-16 04:14:55",
+   "src": "결재 커밋 시각"
   }
  ],
- "edits": [],
- "today_events": [],
  "incidents": [],
  "stage_of": {},
  "design_signals": [],
@@ -1399,14 +1397,14 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-16 04:13:05",
+     "chip": "2026-12-16 04:15:05",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
      "head": "AROMA_PUBLISH_STALL",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖) · 출처 시각 저장 없음(진행 중 0건) · 오늘 0회"
+     "sub": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖) · 출처 시각 저장 없음(진행 중 1건) · 오늘 0회"
     },
     {
      "head": "AROMA_PUBLISH_RESOLVED",
