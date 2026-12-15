@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16 04:22:51",
+ "at": "2026-12-16 04:25:12",
  "errors": [],
  "rows": [
   {
@@ -10,15 +10,6 @@
    "stage": "draft",
    "label": "초안",
    "detail": "1개 파일"
-  },
-  {
-   "code": "AM-PE-038",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-16 04:16",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "5개 파일"
   }
  ],
  "old_inflight": [],
@@ -40,6 +31,15 @@
   }
  ],
  "recent_published": [
+  {
+   "code": "AM-PE-038",
+   "approvals": [],
+   "title": "아가사 뮤지컬 예매 12/18 11시, 안내문 날짜가 서로 다르다",
+   "last_file_at": "2026-12-16 04:16",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-16"
+  },
   {
    "code": "AM-BO-031",
    "approvals": [],
@@ -84,18 +84,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-14"
-  },
-  {
-   "code": "AM-DG-036",
-   "approvals": [],
-   "title": "에픽게임즈 할인 1월 8일 새벽 1시까지, 최대 75%",
-   "last_file_at": "2026-12-14 04:19",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-14"
   }
  ],
- "published_total": 146,
+ "published_total": 147,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -347,7 +338,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-16 04:15:05",
+   "last_at": "2026-12-16 04:25:05",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -419,10 +410,10 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "대기",
+  "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 214,
-  "cur": "[이부장 접수 00:48] 이부장 접수 00:49 — 이대리 ",
+  "last_min": 0,
+  "cur": "[이부장 접수 04:24] 이부장 접수 04:25 — 이대리 ",
   "lvl": "ok"
  },
  "open_requests": [],
@@ -431,13 +422,7 @@
    {
     "code": "AM-DG-038",
     "title": "스위치2예약작가격",
-    "min": 269,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-PE-038",
-    "title": "seg1",
-    "min": 6,
+    "min": 272,
     "lvl": "ok"
    }
   ],
@@ -513,6 +498,11 @@
   },
   "naver": {
    "done": [
+    {
+     "code": "AM-PE-038",
+     "title": "아가사 뮤지컬 예매 12/18 11시, 안내문 날짜가 서로 다르다",
+     "url": "https://blog.naver.com/aroma-mag/224518148306"
+    },
     {
      "code": "AM-SP-044",
      "title": "WKBL 올스타 투표 12월 20일 마감, 10명 채우는 2가지 방법",
@@ -1256,8 +1246,8 @@
  },
  "kpi": {
   "today": "2026-12-16",
-  "done_today": 0,
-  "published_today": 0,
+  "done_today": 1,
+  "published_today": 1,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1274,16 +1264,16 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 0,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 214,
-   "cur": "[이부장 접수 00:48] 이부장 접수 00:49 — 이대리 ",
+   "last_min": 0,
+   "cur": "[이부장 접수 04:24] 이부장 접수 04:25 — 이대리 ",
    "lvl": "ok"
   },
   {
@@ -1295,10 +1285,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 214,
-   "cur": "[이부장 접수 00:48] 이부장 접수 00:49 — 이대리 ",
+   "last_min": 0,
+   "cur": "[이부장 접수 04:24] 이부장 접수 04:25 — 이대리 ",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1344,7 +1334,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 1편",
+   "made": "오늘 새 글 게시 1편 · 파일이 움직인 글 1편",
    "codes": [
     "AM-PE-038"
    ]
@@ -1370,6 +1360,12 @@
    "stage": "boss",
    "at": "2026-12-16 04:14:55",
    "src": "결재 커밋 시각"
+  },
+  {
+   "code": "AM-PE-038",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1405,7 +1401,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-16 04:15:05",
+     "chip": "2026-12-16 04:25:05",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1610,9 +1606,14 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 146편",
+   "title": "✅ 최근 게시 · 전체 147편",
    "empty": "게시 기록 없음",
    "rows": [
+    {
+     "head": "AM-PE-038",
+     "chip": "2026-12-16",
+     "sub": "아가사 뮤지컬 예매 12/18 11시, 안내문 날짜가 서로 다르다"
+    },
     {
      "head": "AM-SP-044",
      "chip": "2026-12-15",
@@ -1637,11 +1638,6 @@
      "head": "AM-BO-030",
      "chip": "2026-12-14",
      "sub": "에밀리 파리에 가다 시즌6, 12월 24일 마지막 시즌"
-    },
-    {
-     "head": "AM-PE-036",
-     "chip": "2026-12-14",
-     "sub": "뮤지컬 시카고 3차 티켓오픈 12월 16일, VIP 17만원"
     }
    ]
   }
