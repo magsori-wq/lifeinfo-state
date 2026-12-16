@@ -1,26 +1,7 @@
 {
- "at": "2026-12-16 12:12:53",
+ "at": "2026-12-16 12:14:59",
  "errors": [],
- "rows": [
-  {
-   "code": "AM-BO-032",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-16 12:07",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "6개 파일"
-  },
-  {
-   "code": "AM-SP-045",
-   "approvals": [],
-   "title": "2027아시안컵연기새일정",
-   "last_file_at": "2026-12-16 12:01",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "4개 파일"
-  }
- ],
+ "rows": [],
  "old_inflight": [],
  "discarded": [
   {
@@ -41,6 +22,15 @@
  ],
  "recent_published": [
   {
+   "code": "AM-BO-032",
+   "approvals": [],
+   "title": "천천히 강렬하게 넷플릭스 한국 1위, 글로벌은 기프트가 앞섰다",
+   "last_file_at": "2026-12-16 12:14",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-16"
+  },
+  {
    "code": "AM-DG-038",
    "approvals": [],
    "title": "닌텐도 스위치2 가격, 커비 98,000원·젤다무쌍 83,000원",
@@ -54,6 +44,15 @@
    "approvals": [],
    "title": "아가사 뮤지컬 예매 12/18 11시, 안내문 날짜가 서로 다르다",
    "last_file_at": "2026-12-16 04:16",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-16"
+  },
+  {
+   "code": "AM-SP-045",
+   "approvals": [],
+   "title": "2027 아시안컵 연기, 개막 1월 7일에서 12월 23일로 350일 밀렸다",
+   "last_file_at": "2026-12-16 12:14",
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-16"
@@ -75,27 +74,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-15"
-  },
-  {
-   "code": "AM-PE-037",
-   "approvals": [],
-   "title": "겨울왕국 뮤지컬 마지막 티켓오픈 12월 23일, VIP 19만원",
-   "last_file_at": "2026-12-15 00:09",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-15"
-  },
-  {
-   "code": "AM-SP-044",
-   "approvals": [],
-   "title": "WKBL 올스타 투표 12월 20일 마감, 10명 채우는 2가지 방법",
-   "last_file_at": "2026-12-15 00:08",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-15"
   }
  ],
- "published_total": 148,
+ "published_total": 150,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -347,7 +328,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-16 12:12:48",
+   "last_at": "2026-12-16 12:14:48",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -357,7 +338,7 @@
    "name": "AROMA_PUBLISH_STALL",
    "node": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖)",
    "last_at": "",
-   "src": "시각 저장 없음(진행 중 2건)",
+   "src": "시각 저장 없음(진행 중 0건)",
    "today_n": 0,
    "note": "",
    "at_node": "pub"
@@ -410,10 +391,10 @@
   {
    "name": "aromapv 자동 동기",
    "node": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사)",
-   "last_at": "2026-12-16 08:40",
+   "last_at": "2026-12-16 12:14",
    "src": "webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다)",
    "today_n": null,
-   "note": "복사된 미리보기 170개",
+   "note": "복사된 미리보기 172개",
    "at_node": "boss"
   }
  ],
@@ -421,26 +402,13 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 11,
-  "cur": "[이부장 접수 12:01] 이부장 접수 12:02 — SP-0",
+  "last_min": 0,
+  "cur": "[이부장 접수 12:13] 이부장 접수 12:14 — 게시 2",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
-  "draft": [
-   {
-    "code": "AM-BO-032",
-    "title": "seg1",
-    "min": 5,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-SP-045",
-    "title": "2027아시안컵연기새일정",
-    "min": 11,
-    "lvl": "ok"
-   }
-  ],
+  "draft": [],
   "v0": [],
   "boss": [],
   "deploy": [],
@@ -522,6 +490,16 @@
      "code": "AM-DG-038",
      "title": "닌텐도 스위치2 가격, 커비 98,000원·젤다무쌍 83,000원",
      "url": "https://blog.naver.com/aroma-mag/224518154810"
+    },
+    {
+     "code": "AM-SP-045",
+     "title": "2027 아시안컵 연기, 개막 1월 7일에서 12월 23일로 350일 밀렸다",
+     "url": "https://blog.naver.com/aroma-mag/224518673672"
+    },
+    {
+     "code": "AM-BO-032",
+     "title": "천천히 강렬하게 넷플릭스 한국 1위, 글로벌은 기프트가 앞섰다",
+     "url": "https://blog.naver.com/aroma-mag/224518681957"
     },
     {
      "code": "AM-SP-044",
@@ -1266,8 +1244,8 @@
  },
  "kpi": {
   "today": "2026-12-16",
-  "done_today": 2,
-  "published_today": 2,
+  "done_today": 4,
+  "published_today": 4,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1292,8 +1270,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 11,
-   "cur": "[이부장 접수 12:01] 이부장 접수 12:02 — SP-0",
+   "last_min": 0,
+   "cur": "[이부장 접수 12:13] 이부장 접수 12:14 — 게시 2",
    "lvl": "ok"
   },
   {
@@ -1307,8 +1285,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 11,
-   "cur": "[이부장 접수 12:01] 이부장 접수 12:02 — SP-0",
+   "last_min": 0,
+   "cur": "[이부장 접수 12:13] 이부장 접수 12:14 — 게시 2",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1336,7 +1314,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "12:07",
+   "at": "12:14",
    "today": 4,
    "lvl": "ok",
    "order": null,
@@ -1354,7 +1332,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 2편 · 파일이 움직인 글 4편",
+   "made": "오늘 새 글 게시 4편 · 파일이 움직인 글 4편",
    "codes": [
     "AM-BO-032",
     "AM-DG-038",
@@ -1366,12 +1344,6 @@
  "approvals": [],
  "edits": [],
  "today_events": [
-  {
-   "code": "AM-DG-038",
-   "stage": "proc",
-   "at": "2026-12-16 04:25:41",
-   "src": "파일 수정 시각"
-  },
   {
    "code": "AM-PE-038",
    "stage": "proc",
@@ -1387,7 +1359,13 @@
   {
    "code": "AM-SP-045",
    "stage": "proc",
-   "at": "2026-12-16 08:34:21",
+   "at": "2026-12-16 08:35:01",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-038",
+   "stage": "proc",
+   "at": "2026-12-16 04:25:41",
    "src": "파일 수정 시각"
   },
   {
@@ -1431,6 +1409,18 @@
    "stage": "naver",
    "at": "",
    "src": "db.json published(날짜만)"
+  },
+  {
+   "code": "AM-SP-045",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
+  },
+  {
+   "code": "AM-BO-032",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1466,14 +1456,14 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-16 12:12:48",
+     "chip": "2026-12-16 12:14:48",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
      "head": "AROMA_PUBLISH_STALL",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖) · 출처 시각 저장 없음(진행 중 2건) · 오늘 0회"
+     "sub": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖) · 출처 시각 저장 없음(진행 중 0건) · 오늘 0회"
     },
     {
      "head": "AROMA_PUBLISH_RESOLVED",
@@ -1508,8 +1498,8 @@
     {
      "head": "aromapv 자동 동기",
      "lvl": "ok",
-     "chip": "2026-12-16 08:40",
-     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 170개"
+     "chip": "2026-12-16 12:14",
+     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 172개"
     }
    ]
   },
@@ -1671,7 +1661,7 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 148편",
+   "title": "✅ 최근 게시 · 전체 150편",
    "empty": "게시 기록 없음",
    "rows": [
     {
@@ -1685,6 +1675,16 @@
      "sub": "닌텐도 스위치2 가격, 커비 98,000원·젤다무쌍 83,000원"
     },
     {
+     "head": "AM-SP-045",
+     "chip": "2026-12-16",
+     "sub": "2027 아시안컵 연기, 개막 1월 7일에서 12월 23일로 350일 밀렸다"
+    },
+    {
+     "head": "AM-BO-032",
+     "chip": "2026-12-16",
+     "sub": "천천히 강렬하게 넷플릭스 한국 1위, 글로벌은 기프트가 앞섰다"
+    },
+    {
      "head": "AM-SP-044",
      "chip": "2026-12-15",
      "sub": "WKBL 올스타 투표 12월 20일 마감, 10명 채우는 2가지 방법"
@@ -1693,16 +1693,6 @@
      "head": "AM-DG-037",
      "chip": "2026-12-15",
      "sub": "로아 윈터 쇼케이스 초대권 응모, 12월 16일 오후 2시 마감"
-    },
-    {
-     "head": "AM-PE-037",
-     "chip": "2026-12-15",
-     "sub": "겨울왕국 뮤지컬 마지막 티켓오픈 12월 23일, VIP 19만원"
-    },
-    {
-     "head": "AM-BO-031",
-     "chip": "2026-12-15",
-     "sub": "2026 MBC 연예대상 베스트커플 투표, 홈페이지 하루 1표·앱은 복수"
     }
    ]
   }
