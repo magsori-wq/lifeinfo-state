@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17 01:33:56",
+ "at": "2026-12-17 01:36:06",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -519,7 +519,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 17,
+   "last_min": 19,
    "cur": "✍️ B4-51 초안 — 연말 배당기준일 앞두고 확인 — 고배",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -528,7 +528,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3321,
+   "last_min": 3323,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -564,7 +564,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 17,
+   "last_min": 19,
    "cur": "✍️ B4-51 초안 — 연말 배당기준일 앞두고 확인 — 고배",
    "lvl": "ok"
   },
@@ -572,7 +572,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 11,
+   "last_min": 14,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -580,7 +580,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3321,
+   "last_min": 3323,
    "cur": "",
    "lvl": "ok"
   },
@@ -588,7 +588,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 63,
+   "last_min": 65,
    "cur": "[이부장 접수 00:30] 00:17 루틴10 점검 PASS ",
    "lvl": "ok"
   },
@@ -1268,9 +1268,9 @@
     "live": null
    },
    "G4-19": {
-    "stage": "none",
-    "icon": "⬜",
-    "label": "미조사",
+    "stage": "no_fit",
+    "icon": "☑️",
+    "label": "붙일 것 없음",
     "links": 0,
     "attached": 0,
     "live": null
@@ -1299,7 +1299,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-17 01:25:37",
-  "age_min": 8
+  "age_min": 10
  },
  "design_signals": [
   "ALERT_CLASS",
