@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17 06:35:06",
+ "at": "2026-12-17 06:37:52",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -607,7 +607,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 12,
-   "last_min": 0,
+   "last_min": 3,
    "cur": "✍️ F4-51 초안 — 2026-27 스키장 개장 현황과 리",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -616,7 +616,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3622,
+   "last_min": 3625,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -657,7 +657,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 12,
-   "last_min": 0,
+   "last_min": 3,
    "cur": "✍️ F4-51 초안 — 2026-27 스키장 개장 현황과 리",
    "lvl": "ok"
   },
@@ -665,7 +665,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 12,
+   "last_min": 15,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -673,15 +673,15 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3622,
+   "last_min": 3625,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기",
    "jobs": 0,
-   "last_min": 28,
+   "last_min": 30,
    "cur": "이부장 ack rf6e536 — 접수 05:39. 이대리 판단",
    "lvl": "ok"
   },
@@ -706,16 +706,16 @@
    "at": "2026-12-17T06:30"
   },
   {
-   "code": "G4-20",
-   "title": "부산 시민의 종 타종행사 2026~2027 — 용두산공원 12월 31일 ",
-   "src": "lifeinfo-travel-prep",
+   "code": "H1-58",
+   "title": "2027년 예산 825조 확정 — 청년 구직촉진수당 60만→65만 원 '",
+   "src": "3.",
    "state": "선별",
    "at": "2026-12-17T06:30"
   },
   {
-   "code": "H1-58",
-   "title": "2027년 예산 825조 확정 — 청년 구직촉진수당 60만→65만 원 '",
-   "src": "3.",
+   "code": "G3-44",
+   "title": "부산 시민의 종 타종행사 2026~2027 — 용두산공원 12월 31일 ",
+   "src": "lifeinfo-travel-prep",
    "state": "선별",
    "at": "2026-12-17T06:30"
   },
@@ -1375,7 +1375,7 @@
    "src": "topicprop 선별"
   },
   {
-   "code": "G4-20",
+   "code": "G3-44",
    "stage": "proc",
    "at": "2026-12-17 06:30:41",
    "src": "topicprop 선별"
@@ -1639,18 +1639,18 @@
     "attached": 0,
     "live": null
    },
-   "G4-19": {
-    "stage": "no_fit",
-    "icon": "☑️",
-    "label": "붙일 것 없음",
+   "G3-44": {
+    "stage": "none",
+    "icon": "⬜",
+    "label": "미조사",
     "links": 0,
     "attached": 0,
     "live": null
    },
-   "G4-20": {
-    "stage": "none",
-    "icon": "⬜",
-    "label": "미조사",
+   "G4-19": {
+    "stage": "no_fit",
+    "icon": "☑️",
+    "label": "붙일 것 없음",
     "links": 0,
     "attached": 0,
     "live": null
@@ -1673,13 +1673,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 5,
-  "stale": 2,
-  "bad": 0,
+  "stale": 1,
+  "bad": 1,
   "na": 0,
-  "at": "2026-12-17 06:26:17",
-  "age_min": 8
+  "at": "2026-12-17 06:35:40",
+  "age_min": 2
  },
  "design_signals": [
   "ALERT_CLASS",
