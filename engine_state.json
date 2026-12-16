@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16 12:50:08",
+ "at": "2026-12-16 12:52:27",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -606,7 +606,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 6,
-   "last_min": 1390,
+   "last_min": 1392,
    "cur": "시험 블로그 — 리디렉션 오류가 블로거 공통인지 우리 블로그만",
    "lvl": "amber",
    "role": "②처리·④발행 운전"
@@ -615,7 +615,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2557,
+   "last_min": 2560,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -651,7 +651,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 6,
-   "last_min": 1390,
+   "last_min": 1392,
    "cur": "시험 블로그 — 리디렉션 오류가 블로거 공통인지 우리 블로그만",
    "lvl": "amber"
   },
@@ -659,7 +659,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 212,
+   "last_min": 215,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -667,16 +667,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 2557,
+   "last_min": 2560,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 26,
-   "cur": "[이부장 접수 12:23] 이부장 접수 12:25 — 쓰레드 ",
+   "last_min": 2,
+   "cur": "⏸ 사장님 결재 대기 4건: editortab-close-12",
    "lvl": "ok"
   },
   {
@@ -1374,7 +1374,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-16 12:49:41",
-  "age_min": 0
+  "age_min": 2
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1484,7 +1484,7 @@
  "fired": [
   {
    "day": "2026-12-16",
-   "total": 134,
+   "total": 138,
    "kinds": [
     [
      "TOWER_OWED",
@@ -1492,7 +1492,7 @@
     ],
     [
      "RLOG_BLOCKED_STALE",
-     29
+     32
     ],
     [
      "ROUTINE_DONE",
@@ -1511,11 +1511,11 @@
      7
     ],
     [
-     "BOSS_APPROVAL",
+     "ASIDE_ALERT",
      5
     ],
     [
-     "FUEL_LOW",
+     "BOSS_APPROVAL",
      5
     ]
    ]
