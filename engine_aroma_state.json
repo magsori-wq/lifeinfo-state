@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 02:55:20",
+ "at": "2026-12-18 02:57:22",
  "errors": [],
  "rows": [],
  "old_inflight": [],
@@ -381,7 +381,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-18 02:55:08",
+   "last_at": "2026-12-18 02:57:08",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -455,7 +455,7 @@
   "who": "이대리",
   "state": "대기",
   "jobs": 0,
-  "last_min": 87,
+  "last_min": 89,
   "cur": "[이부장 접수 01:27] 이대리 01:1x aroma-dai",
   "lvl": "ok"
  },
@@ -1325,7 +1325,7 @@
   "today": "2026-12-18",
   "done_today": 0,
   "published_today": 0,
-  "boss_wait": 8,
+  "boss_wait": 7,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1349,7 +1349,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 87,
+   "last_min": 89,
    "cur": "[이부장 접수 01:27] 이대리 01:1x aroma-dai",
    "lvl": "ok"
   },
@@ -1364,7 +1364,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 87,
+   "last_min": 89,
    "cur": "[이부장 접수 01:27] 이대리 01:1x aroma-dai",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1385,7 +1385,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 8건"
+   "state": "결재 대기 7건"
   }
  ],
  "suppliers": [
@@ -1416,13 +1416,6 @@
   }
  ],
  "approvals": [
-  {
-   "kind": "aroma",
-   "id": "aroma-dg039u-1217",
-   "what": "【권고】(재상정 2차·사장님 12-17 반려 후 재조사 보강) 라이브 AM-DG-039(224519631255) 본문·제목·썸네일 교체 승인. ",
-   "by": "이대리",
-   "waited": ""
-  },
   {
    "kind": "aroma",
    "id": "aroma-bo033u-1217",
@@ -1480,6 +1473,12 @@
    "stage": "boss",
    "at": "2026-12-18 01:14:40",
    "src": "결재 커밋 시각"
+  },
+  {
+   "code": "aroma-dg039u-1217",
+   "stage": "boss",
+   "at": "",
+   "src": "watch done_at(날짜뿐)"
   }
  ],
  "incidents": [],
@@ -1515,7 +1514,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-18 02:55:08",
+     "chip": "2026-12-18 02:57:08",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
