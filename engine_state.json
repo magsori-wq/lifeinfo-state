@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 01:14:26",
+ "at": "2026-12-18 01:16:34",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,7 +9,7 @@
    {
     "code": "G3-44",
     "title": "부산 제야의 종 2026 용두산공원 12월 31일, 지",
-    "min": 505,
+    "min": 507,
     "lvl": "red"
    }
   ],
@@ -552,7 +552,7 @@
   {
    "p": 1,
    "what": "결재 뒤 미발행 G3-44 부산 제야의 종 2026 용두산공원 12월 31일, 지",
-   "min": 505,
+   "min": 507,
    "owner": "이부장"
   },
   {
@@ -877,7 +877,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4742,
+   "last_min": 4744,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -924,7 +924,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 13,
+   "last_min": 15,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -932,16 +932,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4742,
+   "last_min": 4744,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 31,
-   "cur": "[이부장 접수 00:42] 이대리 루틴10 재시도 결과(12-",
+   "last_min": 1,
+   "cur": "12-18 01:1x aroma-daily-1217 사장님 승",
    "lvl": "ok"
   },
   {
@@ -1781,7 +1781,7 @@
   "bad": 1,
   "na": 0,
   "at": "2026-12-18 01:13:34",
-  "age_min": 0
+  "age_min": 2
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1891,11 +1891,11 @@
  "fired": [
   {
    "day": "2026-12-18",
-   "total": 33,
+   "total": 37,
    "kinds": [
     [
      "TOWER_OWED",
-     6
+     7
     ],
     [
      "CONFIRM_BACKLOG",
@@ -1906,23 +1906,23 @@
      4
     ],
     [
-     "REPORT_UNACKED",
+     "CHKMON_REPORT",
      4
     ],
     [
-     "CHKMON_REPORT",
-     3
+     "REPORT_UNACKED",
+     4
     ],
     [
      "PUBLISH_RUN_DONE",
      2
     ],
     [
-     "FUEL_LOW",
+     "ASIDE_DRAFT",
      1
     ],
     [
-     "LEDGER_DRIFT",
+     "BOSS_APPROVAL",
      1
     ]
    ]
