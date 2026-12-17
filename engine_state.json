@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17 12:33:43",
+ "at": "2026-12-17 12:36:05",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -107,24 +107,24 @@
     "code": "E4-26",
     "title": "모두의 AI 사용방법, 전화·카톡·TV 뭘로 쓸까",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-17",
-    "last_at": "",
+    "last_at": "2026-12-17",
     "lvl": "amber"
    },
    {
@@ -676,7 +676,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "🚀 E4-26 발행 — 모두의 AI 사용방법, 전화·카톡·TV",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -685,7 +685,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3981,
+   "last_min": 3983,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -728,7 +728,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "🚀 E4-26 발행 — 모두의 AI 사용방법, 전화·카톡·TV",
    "lvl": "ok"
   },
@@ -736,7 +736,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 1,
+   "last_min": 4,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -744,7 +744,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 3981,
+   "last_min": 3983,
    "cur": "",
    "lvl": "ok"
   },
@@ -752,7 +752,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 4,
+   "last_min": 7,
    "cur": "13:0x AM-PE-038 업데이트 박스 게시 완료(결재 a",
    "lvl": "ok"
   },
@@ -1051,6 +1051,13 @@
      "who": "lee"
     },
     {
+     "code": "E4-26",
+     "title": "모두의 AI 사용방법, 전화·카톡·TV 뭘로 쓸까",
+     "url": "https://blog.naver.com/magsori8975/224520100801",
+     "at": "2026-12-17",
+     "who": "lee"
+    },
+    {
      "code": "E4-24",
      "title": "광고 수신거부, 앱이 로그인하라면 법 위반입니다",
      "url": "https://blog.naver.com/magsori8975/224516376950",
@@ -1118,10 +1125,6 @@
     {
      "code": "A2-58",
      "title": "아동수당 소급, 60일 넘겼다면 심의가 갈림길 (202"
-    },
-    {
-     "code": "E4-26",
-     "title": "모두의 AI 사용방법, 전화·카톡·TV 뭘로 쓸까"
     }
    ]
   },
@@ -1575,6 +1578,13 @@
   },
   {
    "code": "E4-26",
+   "stage": "naver",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
+   "code": "E4-26",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -1864,7 +1874,7 @@
   "bad": 1,
   "na": 0,
   "at": "2026-12-17 12:31:48",
-  "age_min": 1
+  "age_min": 4
  },
  "design_signals": [
   "ALERT_CLASS",
