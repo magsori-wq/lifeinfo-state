@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17 17:04:46",
+ "at": "2026-12-17 17:07:18",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,13 +7,13 @@
    {
     "code": "C2-41",
     "title": "2027 의료급여 입원 식대 수가 4,230→4,810",
-    "min": 9,
+    "min": 12,
     "lvl": "ok"
    },
    {
     "code": "G3-42",
     "title": "울산 성남동 눈꽃축제 12월 24~27일, 14~20시",
-    "min": 2,
+    "min": 4,
     "lvl": "ok"
    }
   ],
@@ -22,7 +22,7 @@
    {
     "code": "G3-44",
     "title": "부산 제야의 종 2026 용두산공원 12월 31일, 지",
-    "min": 15,
+    "min": 18,
     "lvl": "amber"
    }
   ],
@@ -151,20 +151,19 @@
     "code": "D5-37",
     "title": "교통법규 상습위반 과태료 가중 — 1년 안 3회면 최대",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-17",
@@ -530,7 +529,7 @@
  },
  "index": {
   "requested": 218,
-  "todo": 90,
+  "todo": 91,
   "indexed": 0
  },
  "limit": {
@@ -563,7 +562,7 @@
   {
    "p": 1,
    "what": "결재 뒤 미발행 G3-44 부산 제야의 종 2026 용두산공원 12월 31일, 지",
-   "min": 15,
+   "min": 18,
    "owner": "이부장"
   },
   {
@@ -830,7 +829,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "🚀 D5-37 발행 — 교통법규 상습위반 과태료 가중 — 1년",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -839,7 +838,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4252,
+   "last_min": 4254,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -886,7 +885,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 9,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "🚀 D5-37 발행 — 교통법규 상습위반 과태료 가중 — 1년",
    "lvl": "ok"
   },
@@ -894,7 +893,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 208,
+   "last_min": 210,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -902,7 +901,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4252,
+   "last_min": 4254,
    "cur": "",
    "lvl": "ok"
   },
@@ -910,7 +909,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "17:0x AM-PE-028 마감 점검: 결재 aroma-pe",
    "lvl": "ok"
   },
@@ -1374,6 +1373,13 @@
      "who": ""
     },
     {
+     "code": "D5-37",
+     "title": "교통법규 상습위반 과태료 가중 — 1년 안 3회면 최대",
+     "url": "https://www.instagram.com/magsori8975/p/DhCs9CDkbHg/",
+     "at": "2026-12-17",
+     "who": ""
+    },
+    {
      "code": "D5-34",
      "title": "국외여행허가 12월 31일 18시 중단, 연초 출국 전",
      "url": "https://www.instagram.com/p/Dg8wIt0k38g/",
@@ -1457,10 +1463,6 @@
     {
      "code": "C2-40",
      "title": "독감 예방접종 지금 맞아도 되나 — 무료 대상·마감 4"
-    },
-    {
-     "code": "D5-37",
-     "title": "교통법규 상습위반 과태료 가중 — 1년 안 3회면 최대"
     },
     {
      "code": "E4-25",
@@ -1949,6 +1951,13 @@
   },
   {
    "code": "D5-37",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": ""
+  },
+  {
+   "code": "D5-37",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -2264,13 +2273,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 4,
-  "stale": 1,
-  "bad": 0,
-  "na": 2,
-  "at": "2026-12-17 08:00:26",
-  "age_min": 4
+  "stale": 2,
+  "bad": 1,
+  "na": 0,
+  "at": "2026-12-17 17:06:04",
+  "age_min": 1
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2380,7 +2389,7 @@
  "fired": [
   {
    "day": "2026-12-17",
-   "total": 312,
+   "total": 318,
    "kinds": [
     [
      "BOSS_APPROVAL",
@@ -2396,11 +2405,11 @@
     ],
     [
      "TOWER_OWED",
-     29
+     30
     ],
     [
      "CONFIRM_BACKLOG",
-     18
+     19
     ],
     [
      "NEW_BOSS_ITEM",
