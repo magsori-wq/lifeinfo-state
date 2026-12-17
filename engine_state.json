@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17 13:36:07",
+ "at": "2026-12-17 13:38:26",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,25 +7,25 @@
    {
     "code": "D5-37",
     "title": "교통법규 상습위반 과태료 가중 — 1년 안 3회면 최대",
-    "min": 22,
+    "min": 24,
     "lvl": "ok"
    },
    {
     "code": "B2-35",
     "title": "민생지킴대출(가칭) 100만원 연 4.5% — 신용 하",
-    "min": 26,
+    "min": 29,
     "lvl": "ok"
    },
    {
     "code": "E4-25",
     "title": "SK텔링크 국제전화 구독형 부당 가입 과징금 14.4억",
-    "min": 25,
+    "min": 28,
     "lvl": "ok"
    },
    {
     "code": "F4-51",
     "title": "스키장 개장일 2026-27 확인된 두 곳과 리프트 요",
-    "min": 4,
+    "min": 6,
     "lvl": "ok"
    }
   ],
@@ -661,8 +661,8 @@
    "who": "3.세션",
    "kind": "글감",
    "ran": true,
-   "at": "13:22",
-   "note": "🙋 이부장: 13:2x 지시에 따라 A칸 재시도 없이 B칸 재조사 1회: 웹검색 3회(국세청·정책브리핑 12월 세금·금융 시행",
+   "at": "13:36",
+   "note": "🙋 이부장: 13:38 지시대로 B칸 topicprop add (추천 B4-52 중소기업 취업자 소득세 감면, --rank r",
    "today": 8,
    "order": null,
    "lvl": "ok"
@@ -727,7 +727,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 21,
+   "last_min": 23,
    "cur": "🚀 E4-26 발행 — 모두의 AI 사용방법, 전화·카톡·TV",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -736,7 +736,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4043,
+   "last_min": 4046,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -782,7 +782,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 21,
+   "last_min": 23,
    "cur": "🚀 E4-26 발행 — 모두의 AI 사용방법, 전화·카톡·TV",
    "lvl": "ok"
   },
@@ -790,7 +790,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 13,
+   "last_min": 1,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -798,7 +798,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4043,
+   "last_min": 4046,
    "cur": "",
    "lvl": "ok"
   },
@@ -806,7 +806,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 67,
+   "last_min": 69,
    "cur": "13:0x AM-PE-038 업데이트 박스 게시 완료(결재 a",
    "lvl": "ok"
   },
@@ -1946,9 +1946,9 @@
     "live": null
    },
    "F4-51": {
-    "stage": "none",
-    "icon": "⬜",
-    "label": "미조사",
+    "stage": "no_fit",
+    "icon": "☑️",
+    "label": "붙일 것 없음",
     "links": 0,
     "attached": 0,
     "live": null
@@ -2008,8 +2008,8 @@
   "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-17 13:34:43",
-  "age_min": 1
+  "at": "2026-12-17 13:37:41",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2119,15 +2119,15 @@
  "fired": [
   {
    "day": "2026-12-17",
-   "total": 223,
+   "total": 225,
    "kinds": [
     [
-     "BOSS_APPROVAL",
+     "ASIDE_ALERT",
      29
     ],
     [
-     "ASIDE_ALERT",
-     28
+     "BOSS_APPROVAL",
+     29
     ],
     [
      "REPORT_UNACKED",
