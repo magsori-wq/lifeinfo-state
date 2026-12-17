@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 08:35:26",
+ "at": "2026-12-18 08:37:44",
  "errors": [],
  "rows": [
   {
@@ -33,10 +33,10 @@
    "code": "AM-SP-047",
    "approvals": [],
    "title": "ACL2 16강 서울강원",
-   "last_file_at": "2026-12-18 08:34",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "1개 파일"
+   "last_file_at": "2026-12-18 08:37",
+   "stage": "v0",
+   "label": "V0 단계",
+   "detail": "_v0_AM-SP-047_20261218.md · REVISE"
   }
  ],
  "old_inflight": [],
@@ -418,7 +418,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-18 08:35:18",
+   "last_at": "2026-12-18 08:37:19",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -481,7 +481,7 @@
   {
    "name": "aromapv 자동 동기",
    "node": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사)",
-   "last_at": "2026-12-18 08:34",
+   "last_at": "2026-12-18 08:37",
    "src": "webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다)",
    "today_n": null,
    "note": "복사된 미리보기 193개",
@@ -492,37 +492,36 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 3,
+  "last_min": 5,
   "cur": "12-18 오전 결재 카드 3장 상정(게시 아님): aroma",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
-  "draft": [
-   {
-    "code": "AM-SP-047",
-    "title": "ACL2 16강 서울강원",
-    "min": 1,
-    "lvl": "ok"
-   }
-  ],
+  "draft": [],
   "v0": [
    {
     "code": "AM-BO-034",
     "title": "가요대축제 3사교차",
-    "min": 5,
+    "min": 7,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-040",
     "title": "롤2027시즌1월초기화",
-    "min": 8,
+    "min": 10,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-040",
     "title": "오페라의유령마지막티켓오픈",
-    "min": 7,
+    "min": 9,
+    "lvl": "ok"
+   },
+   {
+    "code": "AM-SP-047",
+    "title": "ACL2 16강 서울강원",
+    "min": 0,
     "lvl": "ok"
    }
   ],
@@ -1404,7 +1403,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 1,
+  "age_min": 0,
   "lvl": "ok"
  },
  "units": [
@@ -1412,7 +1411,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "12-18 오전 결재 카드 3장 상정(게시 아님): aroma",
    "lvl": "ok"
   },
@@ -1427,7 +1426,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "12-18 오전 결재 카드 3장 상정(게시 아님): aroma",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1456,7 +1455,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "08:34",
+   "at": "08:37",
    "today": 12,
    "lvl": "ok",
    "order": null,
@@ -1517,27 +1516,9 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-PE-034",
+   "code": "AM-BO-034",
    "stage": "proc",
-   "at": "2026-12-18 03:17:28",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-BO-033",
-   "stage": "proc",
-   "at": "2026-12-18 03:09:45",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-SP-047",
-   "stage": "proc",
-   "at": "2026-12-18 08:33:51",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-BO-028",
-   "stage": "proc",
-   "at": "2026-12-18 03:17:28",
+   "at": "2026-12-18 08:30:07",
    "src": "파일 수정 시각"
   },
   {
@@ -1553,9 +1534,9 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-DG-039",
+   "code": "AM-SP-047",
    "stage": "proc",
-   "at": "2026-12-18 03:00:32",
+   "at": "2026-12-18 08:36:44",
    "src": "파일 수정 시각"
   },
   {
@@ -1571,9 +1552,15 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-BO-034",
+   "code": "AM-DG-040",
    "stage": "proc",
-   "at": "2026-12-18 08:30:07",
+   "at": "2026-12-18 08:27:49",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-028",
+   "stage": "proc",
+   "at": "2026-12-18 03:17:28",
    "src": "파일 수정 시각"
   },
   {
@@ -1583,9 +1570,21 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-DG-040",
+   "code": "AM-DG-039",
    "stage": "proc",
-   "at": "2026-12-18 08:27:49",
+   "at": "2026-12-18 03:00:32",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-033",
+   "stage": "proc",
+   "at": "2026-12-18 03:09:45",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-PE-034",
+   "stage": "proc",
+   "at": "2026-12-18 03:17:28",
    "src": "파일 수정 시각"
   },
   {
@@ -1676,7 +1675,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-18 08:35:18",
+     "chip": "2026-12-18 08:37:19",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1718,7 +1717,7 @@
     {
      "head": "aromapv 자동 동기",
      "lvl": "ok",
-     "chip": "2026-12-18 08:34",
+     "chip": "2026-12-18 08:37",
      "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 193개"
     }
    ]
