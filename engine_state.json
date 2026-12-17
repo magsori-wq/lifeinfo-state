@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17 14:33:29",
+ "at": "2026-12-17 14:35:47",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -770,7 +770,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 12,
-   "last_min": 10,
+   "last_min": 1,
    "cur": "🚀 D5-37 발행 — 교통법규 상습위반 과태료 가중 — 1년",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -779,7 +779,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4101,
+   "last_min": 4103,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -826,7 +826,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 12,
-   "last_min": 10,
+   "last_min": 1,
    "cur": "🚀 D5-37 발행 — 교통법규 상습위반 과태료 가중 — 1년",
    "lvl": "ok"
   },
@@ -834,7 +834,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 57,
+   "last_min": 59,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -842,7 +842,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4101,
+   "last_min": 4103,
    "cur": "",
    "lvl": "ok"
   },
@@ -850,7 +850,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 10,
+   "last_min": 12,
    "cur": "[이부장 접수 14:23] [이부장 14:35 접수] 이대리 ",
    "lvl": "ok"
   },
@@ -1149,6 +1149,13 @@
   "naver": {
    "done": [
     {
+     "code": "D5-37",
+     "title": "교통법규 상습위반 과태료 가중 — 1년 안 3회면 최대",
+     "url": "https://blog.naver.com/magsori8975/224520258985",
+     "at": "2026-12-17",
+     "who": "lee"
+    },
+    {
      "code": "A2-58",
      "title": "아동수당 소급, 60일 넘겼다면 심의가 갈림길 (202",
      "url": "https://blog.naver.com/magsori8975/224520108891",
@@ -1187,13 +1194,6 @@
      "code": "C2-40",
      "title": "독감 예방접종 지금 맞아도 되나 — 무료 대상·마감 4",
      "url": "https://blog.naver.com/magsori8975/224519694678",
-     "at": "2026-12-17",
-     "who": "lee"
-    },
-    {
-     "code": "D5-37",
-     "title": "교통법규 상습위반 과태료 가중 — 1년 안 3회면 최대",
-     "url": "https://blog.naver.com/magsori8975/224520258985",
      "at": "2026-12-17",
      "who": "lee"
     },
@@ -1789,6 +1789,13 @@
    "src": "topicprop 선별"
   },
   {
+   "code": "D5-37",
+   "stage": "naver",
+   "at": "2026-12-17 14:33:58",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "B2-35",
    "stage": "blog",
    "at": "",
@@ -1811,13 +1818,6 @@
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
-  },
-  {
-   "code": "D5-37",
-   "stage": "naver",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": "lee"
   },
   {
    "code": "D5-37",
@@ -2102,12 +2102,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 5,
-  "stale": 2,
+  "ok": 6,
+  "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-17 14:28:25",
-  "age_min": 5
+  "at": "2026-12-17 14:34:10",
+  "age_min": 1
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2217,7 +2217,7 @@
  "fired": [
   {
    "day": "2026-12-17",
-   "total": 256,
+   "total": 260,
    "kinds": [
     [
      "BOSS_APPROVAL",
@@ -2225,7 +2225,7 @@
     ],
     [
      "REPORT_UNACKED",
-     36
+     38
     ],
     [
      "ASIDE_ALERT",
@@ -2241,7 +2241,7 @@
     ],
     [
      "CONFIRM_BACKLOG",
-     11
+     13
     ],
     [
      "DRAFT_READY",
