@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 02:33:36",
+ "at": "2026-12-18 02:35:48",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,7 +9,7 @@
    {
     "code": "G3-44",
     "title": "부산 제야의 종 2026 용두산공원 12월 31일, 지",
-    "min": 584,
+    "min": 586,
     "lvl": "red"
    }
   ],
@@ -162,24 +162,24 @@
     "code": "G3-42",
     "title": "울산 성남동 눈꽃축제 12월 24~27일, 14~20시",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-18",
-    "last_at": "",
+    "last_at": "2026-12-18",
     "lvl": "amber"
    },
    {
@@ -552,7 +552,7 @@
   {
    "p": 1,
    "what": "결재 뒤 미발행 G3-44 부산 제야의 종 2026 용두산공원 12월 31일, 지",
-   "min": 584,
+   "min": 586,
    "owner": "이부장"
   },
   {
@@ -868,7 +868,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 3,
+   "last_min": 0,
    "cur": "🚀 G3-42 발행 — 울산 성남동 눈꽃축제 12월 24~27",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -877,7 +877,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4821,
+   "last_min": 4823,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -916,7 +916,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 3,
+   "last_min": 0,
    "cur": "🚀 G3-42 발행 — 울산 성남동 눈꽃축제 12월 24~27",
    "lvl": "ok"
   },
@@ -924,7 +924,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 92,
+   "last_min": 94,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -932,7 +932,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4821,
+   "last_min": 4823,
    "cur": "",
    "lvl": "ok"
   },
@@ -940,7 +940,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 66,
+   "last_min": 68,
    "cur": "[이부장 접수 01:27] 이대리 01:1x aroma-dai",
    "lvl": "ok"
   },
@@ -1118,6 +1118,13 @@
   "naver": {
    "done": [
     {
+     "code": "G3-42",
+     "title": "울산 성남동 눈꽃축제 12월 24~27일, 14~20시",
+     "url": "https://blog.naver.com/magsori8975/224521029143",
+     "at": "2026-12-18",
+     "who": "lee"
+    },
+    {
      "code": "C2-41",
      "title": "2027 의료급여 입원 식대 수가 4,230→4,810",
      "url": "https://blog.naver.com/magsori8975/224520947949",
@@ -1237,12 +1244,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "G3-42",
-     "title": "울산 성남동 눈꽃축제 12월 24~27일, 14~20시"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1481,6 +1483,13 @@
    "code": "C2-41",
    "stage": "naver",
    "at": "2026-12-18 00:28:19",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
+   "code": "G3-42",
+   "stage": "naver",
+   "at": "2026-12-18 02:35:34",
    "src": "now_log 게시 URL",
    "who": "lee"
   },
@@ -1775,13 +1784,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
-  "ok": 6,
-  "stale": 1,
-  "bad": 0,
+  "state": "bad",
+  "ok": 4,
+  "stale": 2,
+  "bad": 1,
   "na": 0,
-  "at": "2026-12-18 02:30:15",
-  "age_min": 3
+  "at": "2026-12-18 02:35:12",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
