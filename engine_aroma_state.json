@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17 12:04:04",
+ "at": "2026-12-17 12:06:10",
  "errors": [],
  "rows": [],
  "old_inflight": [],
@@ -381,7 +381,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-17 12:03:36",
+   "last_at": "2026-12-17 12:06:08",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -428,7 +428,7 @@
    "node": "이대리 🙋·⏸·👤 → 이부장 즉시",
    "last_at": "2026-12-17 05:37:18",
    "src": "now_log(bid=aroma)",
-   "today_n": 24,
+   "today_n": 25,
    "note": "횟수는 전체 세션",
    "at_node": ""
   },
@@ -453,10 +453,10 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "대기",
+  "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 161,
-  "cur": "✔ 이부장 접수 09:2x: 이대리 09:20 ⏸ 사장님 결재",
+  "last_min": 1,
+  "cur": "12:0x ⏸ 대기 — aroma-pe039u-1217: wa",
   "lvl": "ok"
  },
  "open_requests": [],
@@ -1325,7 +1325,7 @@
   "today": "2026-12-17",
   "done_today": 4,
   "published_today": 4,
-  "boss_wait": 1,
+  "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1341,16 +1341,16 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 1,
+  "age_min": 2,
   "lvl": "ok"
  },
  "units": [
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 161,
-   "cur": "✔ 이부장 접수 09:2x: 이대리 09:20 ⏸ 사장님 결재",
+   "last_min": 1,
+   "cur": "12:0x ⏸ 대기 — aroma-pe039u-1217: wa",
    "lvl": "ok"
   },
   {
@@ -1362,10 +1362,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 161,
-   "cur": "✔ 이부장 접수 09:2x: 이대리 09:20 ⏸ 사장님 결재",
+   "last_min": 1,
+   "cur": "12:0x ⏸ 대기 — aroma-pe039u-1217: wa",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1385,7 +1385,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 1건"
+   "state": "대기"
   }
  ],
  "suppliers": [
@@ -1421,27 +1421,19 @@
    ]
   }
  ],
- "approvals": [
-  {
-   "kind": "aroma",
-   "id": "aroma-pe038u-1217",
-   "what": "【권고】아가사 게시 글에 업데이트 박스 한 개 추가 【근거】12/17 09시 NOL 화면 상단 「3차 티켓오픈 12/18 13:00」, 안내문 ",
-   "by": "이대리",
-   "waited": ""
-  }
- ],
+ "approvals": [],
  "edits": [],
  "today_events": [
-  {
-   "code": "AM-DG-039",
-   "stage": "proc",
-   "at": "2026-12-17 02:18:49",
-   "src": "파일 수정 시각"
-  },
   {
    "code": "AM-PE-038",
    "stage": "proc",
    "at": "2026-12-17 09:07:53",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-033",
+   "stage": "proc",
+   "at": "2026-12-17 02:18:52",
    "src": "파일 수정 시각"
   },
   {
@@ -1451,15 +1443,15 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-PE-039",
+   "code": "AM-DG-039",
    "stage": "proc",
-   "at": "2026-12-17 02:18:46",
+   "at": "2026-12-17 02:18:49",
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-BO-033",
+   "code": "AM-PE-039",
    "stage": "proc",
-   "at": "2026-12-17 02:18:52",
+   "at": "2026-12-17 02:18:46",
    "src": "파일 수정 시각"
   },
   {
@@ -1488,6 +1480,12 @@
   },
   {
    "code": "aroma-pe039u-1217",
+   "stage": "boss",
+   "at": "2026-12-17 12:04:50",
+   "src": "결재 커밋 시각"
+  },
+  {
+   "code": "aroma-pe038u-1217",
    "stage": "boss",
    "at": "",
    "src": "watch done_at(날짜뿐)"
@@ -1550,7 +1548,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-17 12:03:36",
+     "chip": "2026-12-17 12:06:08",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1581,7 +1579,7 @@
      "head": "ASIDE_ALERT",
      "lvl": "ok",
      "chip": "2026-12-17 05:37:18",
-     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 24회 · 횟수는 전체 세션"
+     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 25회 · 횟수는 전체 세션"
     },
     {
      "head": "ROUTINE_DONE",
