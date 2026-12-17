@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 03:45:03",
+ "at": "2026-12-18 03:47:17",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -131,24 +131,24 @@
     "code": "G3-44",
     "title": "부산 제야의 종 2026 용두산공원 12월 31일, 지",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-18",
-    "last_at": "",
+    "last_at": "2026-12-18",
     "lvl": "amber"
    },
    {
@@ -770,7 +770,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 5,
+   "last_min": 7,
    "cur": "🚀 A2-58 발행 — 아동수당 소급, 60일 넘겼다면 심의가",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -779,7 +779,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4892,
+   "last_min": 4894,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -819,7 +819,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 5,
+   "last_min": 7,
    "cur": "🚀 A2-58 발행 — 아동수당 소급, 60일 넘겼다면 심의가",
    "lvl": "ok"
   },
@@ -827,7 +827,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 6,
+   "last_min": 8,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -835,7 +835,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 4892,
+   "last_min": 4894,
    "cur": "",
    "lvl": "ok"
   },
@@ -843,7 +843,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 11,
+   "last_min": 14,
    "cur": "12-18 04:0x 결재 5건 게시 완료: PE-034(22",
    "lvl": "ok"
   },
@@ -1054,6 +1054,13 @@
      "who": "lee"
     },
     {
+     "code": "G3-44",
+     "title": "부산 제야의 종 2026 용두산공원 12월 31일, 지",
+     "url": "https://blog.naver.com/magsori8975/224521059331",
+     "at": "2026-12-18",
+     "who": "lee"
+    },
+    {
      "code": "A2-58",
      "title": "아동수당 소급, 60일 넘겼다면 심의가 갈림길 (202",
      "url": "https://blog.naver.com/magsori8975/224520108891",
@@ -1166,12 +1173,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "G3-44",
-     "title": "부산 제야의 종 2026 용두산공원 12월 31일, 지"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1482,6 +1484,13 @@
   },
   {
    "code": "G3-44",
+   "stage": "naver",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
+   "code": "G3-44",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -1720,8 +1729,8 @@
   "stale": 1,
   "bad": 1,
   "na": 0,
-  "at": "2026-12-18 03:43:29",
-  "age_min": 1
+  "at": "2026-12-18 03:46:58",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
