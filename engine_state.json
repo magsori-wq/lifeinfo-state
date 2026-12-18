@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 21:29:40",
+ "at": "2026-12-18 21:32:20",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -731,68 +731,11 @@
  ],
  "suppliers": [
   {
-   "who": "3.세션",
-   "kind": "글감",
-   "ran": true,
-   "at": "21:15",
-   "note": "🙋 이부장: 루틴4 후보 부족분 1편 — F·엔터·G·H 칸 중 원문으로 확인되는 것 1건 · 막힌 경로: 출국납부금(미확정)",
-   "today": 2,
-   "order": null,
-   "lvl": "ok"
-  },
-  {
-   "who": "이부장 급유(에이전트)",
-   "kind": "글감",
+   "who": "공급자",
+   "kind": "?",
    "ran": false,
-   "at": "",
-   "note": "",
-   "today": 0,
-   "lvl": "idle"
-  },
-  {
-   "who": "루틴2 글감(정보)",
-   "kind": "글감",
-   "ran": true,
-   "at": "09:19",
-   "note": "[조사장부] 목록 4 · 원문 2 · 후보 1 · 탈락 2 · 검색어 2 — 추천 A3-24 제안 등록(홈판형). 부족분: A",
-   "today": 1,
-   "lvl": "ok"
-  },
-  {
-   "who": "루틴4 글감(여행·행사)",
-   "kind": "글감",
-   "ran": true,
-   "at": "21:16",
-   "note": "[조사장부] 목록 2 · 원문 1 · 후보 1 · 탈락 0 · 검색어 0 — 추천 F4-54 KTX·SRT 통합 2개월(원문 ",
-   "today": 1,
-   "lvl": "ok"
-  },
-  {
-   "who": "루틴6 글감·발행보조",
-   "kind": "글감",
-   "ran": true,
-   "at": "00:54",
-   "note": "[조사장부] 목록 2 · 원문 0 · 후보 0 · 탈락 2 · 검색어 0 · 유입 0 — 부족분: 후보 C칸(건강·의료) 1편",
-   "today": 1,
-   "lvl": "ok"
-  },
-  {
-   "who": "루틴8 상품(아침)",
-   "kind": "상품",
-   "ran": true,
-   "at": "07:13",
-   "note": "이슈상품 회차 막힘 — 토스 상품정보 API 거부(SHARELINK_OPENAPI_PARTNER_NOT_AUTHORIZED) ",
-   "today": 0,
-   "lvl": "ok"
-  },
-  {
-   "who": "루틴9 상품(오후)",
-   "kind": "상품",
-   "ran": false,
-   "at": "",
-   "note": "",
-   "today": 0,
-   "lvl": "idle"
+   "note": "읽기 실패 [Errno 13] Permission denied: 'C:\\\\lifei",
+   "lvl": "amber"
   }
  ],
  "drivers": [
@@ -800,7 +743,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "✍️ F4-54 초안 — KTX·SRT 통합 2개월 — 운임 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -809,7 +752,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5957,
+   "last_min": 5960,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -856,7 +799,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "✍️ F4-54 초안 — KTX·SRT 통합 2개월 — 운임 ",
    "lvl": "ok"
   },
@@ -864,7 +807,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 13,
+   "last_min": 16,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -872,7 +815,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5957,
+   "last_min": 5960,
    "cur": "",
    "lvl": "ok"
   },
@@ -880,7 +823,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 7,
+   "last_min": 10,
    "cur": "[21:2x 이부장 문의 답] ① 진행 중 없음·막힘 1건: ",
    "lvl": "ok"
   },
@@ -2111,7 +2054,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-18 21:26:51",
-  "age_min": 2
+  "age_min": 5
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2223,11 +2166,11 @@
  "fired": [
   {
    "day": "2026-12-18",
-   "total": 486,
+   "total": 488,
    "kinds": [
     [
      "TOWER_OWED",
-     211
+     212
     ],
     [
      "ASIDE_ALERT",
@@ -2247,7 +2190,7 @@
     ],
     [
      "CHKMON_REPORT",
-     21
+     22
     ],
     [
      "CONFIRM_BACKLOG",
