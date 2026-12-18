@@ -1,24 +1,7 @@
 {
- "at": "2026-12-19 03:58:15",
+ "at": "2026-12-19 04:00:37",
  "errors": [],
- "rows": [
-  {
-   "code": "AM-SP-048",
-   "approvals": [
-    {
-     "id": "aroma-am-sp-048-approve-1219",
-     "state": "done",
-     "kind": "approve",
-     "at": "2026-12-19"
-    }
-   ],
-   "title": "V리그순위 1219",
-   "last_file_at": "2026-12-19 03:41",
-   "stage": "approved",
-   "label": "승인됨(게시 전)",
-   "detail": "watch done + 커밋 ad91903c9"
-  }
- ],
+ "rows": [],
  "old_inflight": [],
  "discarded": [
   {
@@ -73,6 +56,22 @@
    "detail": "2026-12-19"
   },
   {
+   "code": "AM-SP-048",
+   "approvals": [
+    {
+     "id": "aroma-am-sp-048-approve-1219",
+     "state": "done",
+     "kind": "approve",
+     "at": "2026-12-19"
+    }
+   ],
+   "title": "V리그 순위 지금 1위는 어디? 남자부 승점 1점 차, 여자부 2·3위 동률",
+   "last_file_at": "2026-12-19 03:41",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-19"
+  },
+  {
    "code": "AM-BO-034",
    "approvals": [],
    "title": "2026 가요대축제 라인업, 28개 이름 중 11개는 SBS·MBC에 없다",
@@ -89,18 +88,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-18"
-  },
-  {
-   "code": "AM-PE-040",
-   "approvals": [],
-   "title": "오페라의 유령 티켓팅 12월 24일 오후 2시, 2월 6~28일 마지막 오픈",
-   "last_file_at": "2026-12-18 10:47",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-18"
   }
  ],
- "published_total": 161,
+ "published_total": 162,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -115,14 +105,14 @@
    ],
    [
     "스포츠",
-    1
+    2
    ],
    [
     "디지털 콘텐츠·여가",
     2
    ]
   ],
-  "total": 7
+  "total": 8
  },
  "share": {
   "state": "active",
@@ -402,7 +392,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-19 03:58:12",
+   "last_at": "2026-12-19 04:00:11",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -476,8 +466,8 @@
   "who": "이대리",
   "state": "대기(보고 완료·다음 지시 기다림)",
   "jobs": 0,
-  "last_min": 9,
-  "cur": "AM-PE-041 게시 완료 https://blog.naver",
+  "last_min": 0,
+  "cur": "12-19 새 글 4편 게시·검증 완료: PE-041 2245",
   "lvl": "ok"
  },
  "open_requests": [],
@@ -486,14 +476,7 @@
   "v0": [],
   "boss": [],
   "deploy": [],
-  "publish": [
-   {
-    "code": "AM-SP-048",
-    "title": "V리그순위 1219",
-    "min": 16,
-    "lvl": "ok"
-   }
-  ],
+  "publish": [],
   "osmu": []
  },
  "channels": {
@@ -588,6 +571,11 @@
      "code": "AM-BO-035",
      "title": "드라마 시청률 순위, 전국 1위와 수도권 1위가 왜 다를까?",
      "url": "https://blog.naver.com/aroma-mag/224522343212"
+    },
+    {
+     "code": "AM-SP-048",
+     "title": "V리그 순위 지금 1위는 어디? 남자부 승점 1점 차, 여자부 2·3위 동률",
+     "url": "https://blog.naver.com/aroma-mag/224522344592"
     },
     {
      "code": "AM-BO-034",
@@ -1380,11 +1368,7 @@
      "url": "https://blog.naver.com/aroma-mag/224454765191"
     }
    ],
-   "wait": [
-    {
-     "code": "AM-SP-048"
-    }
-   ]
+   "wait": []
   }
  },
  "topics": [],
@@ -1396,8 +1380,8 @@
  },
  "kpi": {
   "today": "2026-12-19",
-  "done_today": 3,
-  "published_today": 3,
+  "done_today": 4,
+  "published_today": 4,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1422,8 +1406,8 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 9,
-   "cur": "AM-PE-041 게시 완료 https://blog.naver",
+   "last_min": 0,
+   "cur": "12-19 새 글 4편 게시·검증 완료: PE-041 2245",
    "lvl": "ok"
   },
   {
@@ -1437,8 +1421,8 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 9,
-   "cur": "AM-PE-041 게시 완료 https://blog.naver",
+   "last_min": 0,
+   "cur": "12-19 새 글 4편 게시·검증 완료: PE-041 2245",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1484,7 +1468,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 3편 · 파일이 움직인 글 4편",
+   "made": "오늘 새 글 게시 4편 · 파일이 움직인 글 4편",
    "codes": [
     "AM-BO-035",
     "AM-DG-041",
@@ -1497,6 +1481,12 @@
  "edits": [],
  "today_events": [
   {
+   "code": "AM-DG-041",
+   "stage": "proc",
+   "at": "2026-12-19 00:26:55",
+   "src": "파일 수정 시각"
+  },
+  {
    "code": "AM-SP-048",
    "stage": "proc",
    "at": "2026-12-19 00:30:50",
@@ -1506,12 +1496,6 @@
    "code": "AM-BO-035",
    "stage": "proc",
    "at": "2026-12-19 00:35:08",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-DG-041",
-   "stage": "proc",
-   "at": "2026-12-19 00:26:55",
    "src": "파일 수정 시각"
   },
   {
@@ -1561,6 +1545,12 @@
    "stage": "naver",
    "at": "",
    "src": "db.json published(날짜만)"
+  },
+  {
+   "code": "AM-SP-048",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1569,7 +1559,7 @@
  "room_extra": [
   {
    "title": "📊 카테고리 4개 · 최근 14일 게시",
-   "sub": "합계 7편 · 일률분배 몫 1.8편",
+   "sub": "합계 8편 · 일률분배 몫 2.0편",
    "rows": [
     {
      "head": "방송·OTT",
@@ -1581,7 +1571,7 @@
     },
     {
      "head": "스포츠",
-     "chip": "1편"
+     "chip": "2편"
     },
     {
      "head": "디지털 콘텐츠·여가",
@@ -1596,7 +1586,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-19 03:58:12",
+     "chip": "2026-12-19 04:00:11",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1827,7 +1817,7 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 161편",
+   "title": "✅ 최근 게시 · 전체 162편",
    "empty": "게시 기록 없음",
    "rows": [
     {
@@ -1846,6 +1836,11 @@
      "sub": "드라마 시청률 순위, 전국 1위와 수도권 1위가 왜 다를까?"
     },
     {
+     "head": "AM-SP-048",
+     "chip": "2026-12-19",
+     "sub": "V리그 순위 지금 1위는 어디? 남자부 승점 1점 차, 여자부 2·3위 동률"
+    },
+    {
      "head": "AM-BO-034",
      "chip": "2026-12-18",
      "sub": "2026 가요대축제 라인업, 28개 이름 중 11개는 SBS·MBC에 없다"
@@ -1854,11 +1849,6 @@
      "head": "AM-PE-040",
      "chip": "2026-12-18",
      "sub": "오페라의 유령 티켓팅 12월 24일 오후 2시, 2월 6~28일 마지막 오픈"
-    },
-    {
-     "head": "AM-SP-047",
-     "chip": "2026-12-18",
-     "sub": "ACL2 16강 서울 강원 격돌, 1차전 2월 10~11일, 8강 한 팀은 확정"
     }
    ]
   }
