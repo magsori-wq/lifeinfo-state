@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 01:10:01",
+ "at": "2026-12-19 01:12:02",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,7 +7,7 @@
    {
     "code": "D5-39",
     "title": "산불 피해 의료비 비급여·간병비까지 — 경북·경남·울산",
-    "min": 17,
+    "min": 19,
     "lvl": "ok"
    }
   ],
@@ -643,8 +643,8 @@
    "who": "3.세션",
    "kind": "글감",
    "ran": true,
-   "at": "00:15",
-   "note": "🙋 이부장: [00:3x] (1) 법제처 2027-01 시행분 시도: Aside 읽기(tools/aside_read.py, 1",
+   "at": "01:11",
+   "note": "🙋 이부장: [01:1x 착수] 00:54 덧붙임(C칸 건강·의료 후보 부족 1편 — 좁힌 경로 ①복지부·질병청 12-18~1",
    "today": 0,
    "order": null,
    "lvl": "ok"
@@ -709,7 +709,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 19,
+   "last_min": 21,
    "cur": "✍️ F4-54 초안 — KTX·SRT 통합 2개월 — 운임 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -718,7 +718,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6177,
+   "last_min": 6179,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -756,15 +756,15 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 19,
+   "last_min": 21,
    "cur": "✍️ F4-54 초안 — KTX·SRT 통합 2개월 — 운임 ",
    "lvl": "ok"
   },
   {
    "who": "3.세션",
-   "state": "대기(상시 업무만)",
+   "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 54,
+   "last_min": 0,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -772,7 +772,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6177,
+   "last_min": 6179,
    "cur": "",
    "lvl": "ok"
   },
@@ -780,7 +780,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 33,
+   "last_min": 35,
    "cur": "[이부장 접수 00:36] 이대리 00:35 보고(루틴10 F",
    "lvl": "ok"
   },
@@ -1590,7 +1590,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-19 01:07:24",
-  "age_min": 2
+  "age_min": 4
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1703,7 +1703,7 @@
  "fired": [
   {
    "day": "2026-12-19",
-   "total": 43,
+   "total": 44,
    "kinds": [
     [
      "CODE_UNVERIFIED",
@@ -1730,11 +1730,11 @@
      2
     ],
     [
-     "TOWER_CONFIRM_STALL",
+     "REPORT_UNACKED",
      2
     ],
     [
-     "TOWER_OWED",
+     "TOWER_CONFIRM_STALL",
      2
     ]
    ]
