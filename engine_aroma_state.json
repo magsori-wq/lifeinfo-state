@@ -1,7 +1,43 @@
 {
- "at": "2026-12-19 00:26:26",
+ "at": "2026-12-19 00:29:09",
  "errors": [],
- "rows": [],
+ "rows": [
+  {
+   "code": "AM-PE-041",
+   "approvals": [
+    {
+     "id": "aroma-am-pe-041-approve-1219",
+     "state": "todo",
+     "kind": "approve",
+     "at": "2026-12-19"
+    }
+   ],
+   "title": "박스오피스순위역전",
+   "last_file_at": "2026-12-19 00:27",
+   "stage": "boss_wait",
+   "label": "결재 대기",
+   "detail": "aroma-am-pe-041-approve-1219",
+   "no_preview": false
+  },
+  {
+   "code": "AM-BO-035",
+   "approvals": [],
+   "title": "드라마시청률 전국수도권",
+   "last_file_at": "2026-12-19 00:28",
+   "stage": "v0",
+   "label": "V0 단계",
+   "detail": "_v0_AM-BO-035_20261219.md · PASS"
+  },
+  {
+   "code": "AM-DG-041",
+   "approvals": [],
+   "title": "제미나이유료무료차이",
+   "last_file_at": "2026-12-19 00:27",
+   "stage": "v0",
+   "label": "V0 단계",
+   "detail": "_v0_AM-DG-041_20261219.md · PASS"
+  }
+ ],
  "old_inflight": [],
  "discarded": [
   {
@@ -392,7 +428,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-19 00:26:03",
+   "last_at": "2026-12-19 00:29:05",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -455,10 +491,10 @@
   {
    "name": "aromapv 자동 동기",
    "node": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사)",
-   "last_at": "2026-12-18 18:00",
+   "last_at": "2026-12-19 00:28",
    "src": "webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다)",
    "today_n": null,
-   "note": "복사된 미리보기 197개",
+   "note": "복사된 미리보기 200개",
    "at_node": "boss"
   }
  ],
@@ -466,15 +502,35 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 7,
-  "cur": "[이부장 접수 00:18] 이대리 00:0x 보고(루틴10 1",
+  "last_min": -1,
+  "cur": "AM-BO-035 방송·OTT 검색형 초안·썸네일·미리보기·V",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
   "draft": [],
-  "v0": [],
-  "boss": [],
+  "v0": [
+   {
+    "code": "AM-BO-035",
+    "title": "드라마시청률 전국수도권",
+    "min": 1,
+    "lvl": "ok"
+   },
+   {
+    "code": "AM-DG-041",
+    "title": "제미나이유료무료차이",
+    "min": 2,
+    "lvl": "ok"
+   }
+  ],
+  "boss": [
+   {
+    "code": "AM-PE-041",
+    "title": "박스오피스순위역전",
+    "min": 2,
+    "lvl": "ok"
+   }
+  ],
   "deploy": [],
   "publish": [],
   "osmu": []
@@ -1362,7 +1418,7 @@
   "today": "2026-12-19",
   "done_today": 0,
   "published_today": 0,
-  "boss_wait": 0,
+  "boss_wait": 2,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1378,7 +1434,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 1,
+  "age_min": 2,
   "lvl": "ok"
  },
  "units": [
@@ -1386,8 +1442,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 7,
-   "cur": "[이부장 접수 00:18] 이대리 00:0x 보고(루틴10 1",
+   "last_min": -1,
+   "cur": "AM-BO-035 방송·OTT 검색형 초안·썸네일·미리보기·V",
    "lvl": "ok"
   },
   {
@@ -1401,8 +1457,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 7,
-   "cur": "[이부장 접수 00:18] 이대리 00:0x 보고(루틴10 1",
+   "last_min": -1,
+   "cur": "AM-BO-035 방송·OTT 검색형 초안·썸네일·미리보기·V",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1422,19 +1478,19 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "대기"
+   "state": "결재 대기 2건"
   }
  ],
  "suppliers": [
   {
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
-   "ran": false,
-   "at": "",
-   "today": 0,
-   "lvl": "idle",
+   "ran": true,
+   "at": "00:28",
+   "today": 3,
+   "lvl": "ok",
    "order": null,
-   "note": "오늘 파일(drafts·previews)이 움직인 글 0편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
+   "note": "오늘 파일(drafts·previews)이 움직인 글 3편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
   },
   {
    "who": "루틴10(aroma 야간 글감)",
@@ -1448,13 +1504,51 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 0편",
-   "codes": []
+   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 3편",
+   "codes": [
+    "AM-BO-035",
+    "AM-DG-041",
+    "AM-PE-041"
+   ]
   }
  ],
- "approvals": [],
+ "approvals": [
+  {
+   "kind": "aroma",
+   "id": "aroma-am-pe-041-approve-1219",
+   "what": "【권고】AM-PE-041(공연·연예, 홈판형, 티켓·예매형 아님) 게시 승인. 제목「박스오피스 순위, 관객 7~9위 세 영화는 왜 매출 순위가 ",
+   "by": "이대리",
+   "waited": ""
+  },
+  {
+   "kind": "aroma",
+   "id": "aroma-dg041-1219",
+   "what": "【권고】 AM-DG-041(디지털 콘텐츠·여가, 비게임·홈판형) 신규 게시 승인. 제목: 제미나이 유료 무료 차이, 월 7,500원이면 한도가 ",
+   "by": "이대리",
+   "waited": ""
+  }
+ ],
  "edits": [],
- "today_events": [],
+ "today_events": [
+  {
+   "code": "AM-BO-035",
+   "stage": "proc",
+   "at": "2026-12-19 00:27:51",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-PE-041",
+   "stage": "proc",
+   "at": "2026-12-19 00:26:42",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-041",
+   "stage": "proc",
+   "at": "2026-12-19 00:26:55",
+   "src": "파일 수정 시각"
+  }
+ ],
  "incidents": [],
  "stage_of": {},
  "design_signals": [],
@@ -1488,7 +1582,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-19 00:26:03",
+     "chip": "2026-12-19 00:29:05",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1530,8 +1624,8 @@
     {
      "head": "aromapv 자동 동기",
      "lvl": "ok",
-     "chip": "2026-12-18 18:00",
-     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 197개"
+     "chip": "2026-12-19 00:28",
+     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 200개"
     }
    ]
   },
