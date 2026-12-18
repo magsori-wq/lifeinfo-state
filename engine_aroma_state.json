@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 03:39:33",
+ "at": "2026-12-19 03:41:47",
  "errors": [],
  "rows": [
   {
@@ -12,8 +12,8 @@
      "at": "2026-12-19"
     }
    ],
-   "title": "박스오피스순위역전",
-   "last_file_at": "2026-12-19 00:30",
+   "title": "seg1",
+   "last_file_at": "2026-12-19 03:40",
    "stage": "approved",
    "label": "승인됨(게시 전)",
    "detail": "watch done + 커밋 33cdfbb6a"
@@ -23,23 +23,22 @@
    "approvals": [
     {
      "id": "aroma-am-sp-048-approve-1219",
-     "state": "todo",
+     "state": "done",
      "kind": "approve",
      "at": "2026-12-19"
     }
    ],
    "title": "V리그순위 1219",
-   "last_file_at": "2026-12-19 00:31",
-   "stage": "boss_wait",
-   "label": "결재 대기",
-   "detail": "aroma-am-sp-048-approve-1219",
-   "no_preview": false
+   "last_file_at": "2026-12-19 03:41",
+   "stage": "approved_unverified",
+   "label": "승인 확인 중",
+   "detail": "watch done 이나 [사장님]/회수 커밋 못 찾음(미확인)"
   },
   {
    "code": "AM-BO-035",
    "approvals": [],
-   "title": "드라마시청률 전국수도권",
-   "last_file_at": "2026-12-19 00:35",
+   "title": "seg1",
+   "last_file_at": "2026-12-19 03:41",
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-BO-035_20261219.md · PASS"
@@ -47,8 +46,8 @@
   {
    "code": "AM-DG-041",
    "approvals": [],
-   "title": "제미나이유료무료차이",
-   "last_file_at": "2026-12-19 00:31",
+   "title": "seg1",
+   "last_file_at": "2026-12-19 03:41",
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-DG-041_20261219.md · PASS"
@@ -444,7 +443,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-19 03:39:09",
+   "last_at": "2026-12-19 03:41:42",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -518,7 +517,7 @@
   "who": "이대리",
   "state": "대기",
   "jobs": 0,
-  "last_min": 183,
+  "last_min": 185,
   "cur": "[이부장 접수 00:36] 이대리 00:35 보고(루틴10 F",
   "lvl": "ok"
  },
@@ -528,32 +527,31 @@
   "v0": [
    {
     "code": "AM-BO-035",
-    "title": "드라마시청률 전국수도권",
-    "min": 184,
+    "title": "seg1",
+    "min": 0,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-041",
-    "title": "제미나이유료무료차이",
-    "min": 188,
+    "title": "seg1",
+    "min": 0,
     "lvl": "ok"
    }
   ],
-  "boss": [
-   {
-    "code": "AM-SP-048",
-    "title": "V리그순위 1219",
-    "min": 188,
-    "lvl": "ok"
-   }
-  ],
+  "boss": [],
   "deploy": [],
   "publish": [
    {
     "code": "AM-PE-041",
-    "title": "박스오피스순위역전",
-    "min": 0,
+    "title": "seg1",
+    "min": 3,
     "lvl": "ok"
+   },
+   {
+    "code": "AM-SP-048",
+    "title": "V리그순위 1219 · ⚠️ 승인 시각 미상(커밋·처음 본 시각 없음 — 지연 판정 불가)",
+    "min": null,
+    "lvl": "amber"
    }
   ],
   "osmu": []
@@ -1430,6 +1428,9 @@
    "wait": [
     {
      "code": "AM-PE-041"
+    },
+    {
+     "code": "AM-SP-048"
     }
    ]
   }
@@ -1445,7 +1446,7 @@
   "today": "2026-12-19",
   "done_today": 0,
   "published_today": 0,
-  "boss_wait": 2,
+  "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1469,7 +1470,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 183,
+   "last_min": 185,
    "cur": "[이부장 접수 00:36] 이대리 00:35 보고(루틴10 F",
    "lvl": "ok"
   },
@@ -1484,7 +1485,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 183,
+   "last_min": 185,
    "cur": "[이부장 접수 00:36] 이대리 00:35 보고(루틴10 F",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1505,7 +1506,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 2건"
+   "state": "대기"
   }
  ],
  "suppliers": [
@@ -1513,7 +1514,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "00:35",
+   "at": "03:41",
    "today": 4,
    "lvl": "ok",
    "order": null,
@@ -1540,30 +1541,9 @@
    ]
   }
  ],
- "approvals": [
-  {
-   "kind": "aroma",
-   "id": "aroma-bo035-1219",
-   "what": "【권고】AM-BO-035(방송·OTT·검색형) 승인. 제목「드라마 시청률 순위, 전국 1위와 수도권 1위가 왜 다를까?」(33자). 【근거】의문",
-   "by": "이대리",
-   "waited": ""
-  },
-  {
-   "kind": "aroma",
-   "id": "aroma-am-sp-048-approve-1219",
-   "what": "【권고】AM-SP-048(스포츠·검색형) 게시 승인. 제목: V리그 순위 지금 1위는 어디? 남자부 승점 1점 차, 여자부 2·3위 동률(42자",
-   "by": "이대리",
-   "waited": ""
-  }
- ],
+ "approvals": [],
  "edits": [],
  "today_events": [
-  {
-   "code": "AM-BO-035",
-   "stage": "proc",
-   "at": "2026-12-19 00:35:08",
-   "src": "파일 수정 시각"
-  },
   {
    "code": "AM-SP-048",
    "stage": "proc",
@@ -1583,6 +1563,12 @@
    "src": "파일 수정 시각"
   },
   {
+   "code": "AM-BO-035",
+   "stage": "proc",
+   "at": "2026-12-19 00:35:08",
+   "src": "파일 수정 시각"
+  },
+  {
    "code": "AM-PE-041",
    "stage": "boss",
    "at": "2026-12-19 03:38:47",
@@ -1590,6 +1576,18 @@
   },
   {
    "code": "aroma-dg041-1219",
+   "stage": "boss",
+   "at": "2026-12-19 03:39:36",
+   "src": "결재 커밋 시각"
+  },
+  {
+   "code": "aroma-bo035-1219",
+   "stage": "boss",
+   "at": "2026-12-19 03:40:37",
+   "src": "결재 커밋 시각"
+  },
+  {
+   "code": "AM-SP-048",
    "stage": "boss",
    "at": "",
    "src": "watch done_at(날짜뿐)"
@@ -1628,7 +1626,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-19 03:39:09",
+     "chip": "2026-12-19 03:41:42",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
