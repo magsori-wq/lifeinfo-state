@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 11:11:22",
+ "at": "2026-12-18 11:13:23",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,20 +11,19 @@
     "code": "A3-24",
     "title": "장애인 하이패스 감면 12월 21일부터, 모바일 장애인",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": "lee"
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-18",
@@ -720,7 +719,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 7,
+   "last_min": -1,
    "cur": "🚀 A3-24 발행 — 장애인 하이패스 감면 12월 21일부터",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -729,7 +728,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5339,
+   "last_min": 5341,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -776,7 +775,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 7,
+   "last_min": -1,
    "cur": "🚀 A3-24 발행 — 장애인 하이패스 감면 12월 21일부터",
    "lvl": "ok"
   },
@@ -784,7 +783,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 110,
+   "last_min": 112,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -792,7 +791,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5339,
+   "last_min": 5341,
    "cur": "",
    "lvl": "ok"
   },
@@ -800,7 +799,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 4,
+   "last_min": 6,
    "cur": "쓰레드 판정 4건 기록: BO-034 해당(카드 aroma-t",
    "lvl": "ok"
   },
@@ -1163,6 +1162,13 @@
   "insta": {
    "done": [
     {
+     "code": "A3-24",
+     "title": "장애인 하이패스 감면 12월 21일부터, 모바일 장애인",
+     "url": "https://www.instagram.com/p/DhEpk6AkesV/",
+     "at": "2026-12-18",
+     "who": "lee"
+    },
+    {
      "code": "B4-49",
      "title": "가상자산 과세 유예 국회 통과, 2029년부터 — 아직",
      "url": "https://www.instagram.com/p/DhES3DlkQq1/",
@@ -1296,12 +1302,7 @@
      "who": ""
     }
    ],
-   "wait": [
-    {
-     "code": "A3-24",
-     "title": "장애인 하이패스 감면 12월 21일부터, 모바일 장애인"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -1609,6 +1610,13 @@
    "who": "lee"
   },
   {
+   "code": "A3-24",
+   "stage": "insta",
+   "at": "2026-12-18 11:13:23",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "A2-58",
    "stage": "threads",
    "at": "",
@@ -1886,12 +1894,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 5,
-  "stale": 2,
+  "ok": 6,
+  "stale": 1,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-18 11:04:08",
-  "age_min": 7
+  "at": "2026-12-18 11:12:22",
+  "age_min": 1
  },
  "design_signals": [
   "ALERT_CLASS",
