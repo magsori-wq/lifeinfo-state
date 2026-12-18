@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 03:53:15",
+ "at": "2026-12-19 03:56:04",
  "errors": [],
  "rows": [
   {
@@ -17,15 +17,6 @@
    "stage": "approved",
    "label": "승인됨(게시 전)",
    "detail": "watch done + 커밋 ad91903c9"
-  },
-  {
-   "code": "AM-BO-035",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-19 03:41",
-   "stage": "v0",
-   "label": "V0 단계",
-   "detail": "_v0_AM-BO-035_20261219.md · PASS"
   }
  ],
  "old_inflight": [],
@@ -47,6 +38,15 @@
   }
  ],
  "recent_published": [
+  {
+   "code": "AM-BO-035",
+   "approvals": [],
+   "title": "드라마 시청률 순위, 전국 1위와 수도권 1위가 왜 다를까?",
+   "last_file_at": "2026-12-19 03:41",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-19"
+  },
   {
    "code": "AM-DG-041",
    "approvals": [],
@@ -98,25 +98,16 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-18"
-  },
-  {
-   "code": "AM-SP-047",
-   "approvals": [],
-   "title": "ACL2 16강 서울 강원 격돌, 1차전 2월 10~11일, 8강 한 팀은 확정",
-   "last_file_at": "2026-12-18 14:31",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-18"
   }
  ],
- "published_total": 160,
+ "published_total": 161,
  "rev_wait": [],
  "cats": {
   "window": 14,
   "rows": [
    [
     "방송·OTT",
-    1
+    2
    ],
    [
     "공연·연예",
@@ -131,7 +122,7 @@
     2
    ]
   ],
-  "total": 6
+  "total": 7
  },
  "share": {
   "state": "active",
@@ -411,7 +402,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-19 03:53:10",
+   "last_at": "2026-12-19 03:55:40",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -485,28 +476,21 @@
   "who": "이대리",
   "state": "대기(보고 완료·다음 지시 기다림)",
   "jobs": 0,
-  "last_min": 4,
+  "last_min": 7,
   "cur": "AM-PE-041 게시 완료 https://blog.naver",
   "lvl": "ok"
  },
  "open_requests": [],
  "nodes": {
   "draft": [],
-  "v0": [
-   {
-    "code": "AM-BO-035",
-    "title": "seg1",
-    "min": 12,
-    "lvl": "ok"
-   }
-  ],
+  "v0": [],
   "boss": [],
   "deploy": [],
   "publish": [
    {
     "code": "AM-SP-048",
     "title": "V리그순위 1219",
-    "min": 11,
+    "min": 14,
     "lvl": "ok"
    }
   ],
@@ -599,6 +583,11 @@
      "code": "AM-DG-041",
      "title": "제미나이 유료 무료 차이, 월 7,500원이면 한도가 2배가 될까",
      "url": "https://blog.naver.com/aroma-mag/224522341977"
+    },
+    {
+     "code": "AM-BO-035",
+     "title": "드라마 시청률 순위, 전국 1위와 수도권 1위가 왜 다를까?",
+     "url": "https://blog.naver.com/aroma-mag/224522343212"
     },
     {
      "code": "AM-BO-034",
@@ -1407,8 +1396,8 @@
  },
  "kpi": {
   "today": "2026-12-19",
-  "done_today": 2,
-  "published_today": 2,
+  "done_today": 3,
+  "published_today": 3,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1433,7 +1422,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 4,
+   "last_min": 7,
    "cur": "AM-PE-041 게시 완료 https://blog.naver",
    "lvl": "ok"
   },
@@ -1448,7 +1437,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 4,
+   "last_min": 7,
    "cur": "AM-PE-041 게시 완료 https://blog.naver",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1495,7 +1484,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 2편 · 파일이 움직인 글 4편",
+   "made": "오늘 새 글 게시 3편 · 파일이 움직인 글 4편",
    "codes": [
     "AM-BO-035",
     "AM-DG-041",
@@ -1508,9 +1497,9 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-SP-048",
+   "code": "AM-BO-035",
    "stage": "proc",
-   "at": "2026-12-19 00:30:50",
+   "at": "2026-12-19 00:35:08",
    "src": "파일 수정 시각"
   },
   {
@@ -1520,15 +1509,15 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-DG-041",
+   "code": "AM-SP-048",
    "stage": "proc",
-   "at": "2026-12-19 00:26:55",
+   "at": "2026-12-19 00:30:50",
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-BO-035",
+   "code": "AM-DG-041",
    "stage": "proc",
-   "at": "2026-12-19 00:35:08",
+   "at": "2026-12-19 00:26:55",
    "src": "파일 수정 시각"
   },
   {
@@ -1566,6 +1555,12 @@
    "stage": "naver",
    "at": "",
    "src": "db.json published(날짜만)"
+  },
+  {
+   "code": "AM-BO-035",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1574,11 +1569,11 @@
  "room_extra": [
   {
    "title": "📊 카테고리 4개 · 최근 14일 게시",
-   "sub": "합계 6편 · 일률분배 몫 1.5편",
+   "sub": "합계 7편 · 일률분배 몫 1.8편",
    "rows": [
     {
      "head": "방송·OTT",
-     "chip": "1편"
+     "chip": "2편"
     },
     {
      "head": "공연·연예",
@@ -1601,7 +1596,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-19 03:53:10",
+     "chip": "2026-12-19 03:55:40",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1832,7 +1827,7 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 160편",
+   "title": "✅ 최근 게시 · 전체 161편",
    "empty": "게시 기록 없음",
    "rows": [
     {
@@ -1844,6 +1839,11 @@
      "head": "AM-DG-041",
      "chip": "2026-12-19",
      "sub": "제미나이 유료 무료 차이, 월 7,500원이면 한도가 2배가 될까"
+    },
+    {
+     "head": "AM-BO-035",
+     "chip": "2026-12-19",
+     "sub": "드라마 시청률 순위, 전국 1위와 수도권 1위가 왜 다를까?"
     },
     {
      "head": "AM-BO-034",
@@ -1859,11 +1859,6 @@
      "head": "AM-SP-047",
      "chip": "2026-12-18",
      "sub": "ACL2 16강 서울 강원 격돌, 1차전 2월 10~11일, 8강 한 팀은 확정"
-    },
-    {
-     "head": "AM-DG-040",
-     "chip": "2026-12-18",
-     "sub": "롤 2027 시즌 시작일 대신 1월 뉴 던, 아이언 IV지만 MMR 유지"
     }
    ]
   }
