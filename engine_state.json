@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 18:24:14",
+ "at": "2026-12-18 18:26:14",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,24 +11,24 @@
     "code": "B4-53",
     "title": "현금영수증 의무발급 2027, 하숙비·놀이방 10만 원",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-18",
-    "last_at": "",
+    "last_at": "2026-12-18",
     "lvl": "amber"
    }
   ],
@@ -743,7 +743,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 6,
+   "last_min": 8,
    "cur": "🚀 B4-53 발행 — 현금영수증 의무발급 2027, 하숙비·",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -752,7 +752,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5771,
+   "last_min": 5773,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -799,7 +799,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 6,
+   "last_min": 8,
    "cur": "🚀 B4-53 발행 — 현금영수증 의무발급 2027, 하숙비·",
    "lvl": "ok"
   },
@@ -807,7 +807,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 27,
+   "last_min": 29,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -815,7 +815,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5771,
+   "last_min": 5773,
    "cur": "",
    "lvl": "ok"
   },
@@ -823,7 +823,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "[이부장 접수 18:21] 이대리 18:16 일일보고 결재 확",
    "lvl": "ok"
   },
@@ -1091,6 +1091,13 @@
      "who": "lee"
     },
     {
+     "code": "B4-53",
+     "title": "현금영수증 의무발급 2027, 하숙비·놀이방 10만 원",
+     "url": "https://blog.naver.com/magsori8975/224521942433",
+     "at": "2026-12-18",
+     "who": "lee"
+    },
+    {
      "code": "A2-58",
      "title": "아동수당 소급, 60일 넘겼다면 심의가 갈림길 (202",
      "url": "https://blog.naver.com/magsori8975/224520108891",
@@ -1203,12 +1210,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "B4-53",
-     "title": "현금영수증 의무발급 2027, 하숙비·놀이방 10만 원"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1720,6 +1722,13 @@
   },
   {
    "code": "B4-53",
+   "stage": "naver",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
+   "code": "B4-53",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -2001,7 +2010,7 @@
   "bad": 1,
   "na": 0,
   "at": "2026-12-18 18:14:43",
-  "age_min": 9
+  "age_min": 11
  },
  "design_signals": [
   "ALERT_CLASS",
