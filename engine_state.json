@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 04:58:46",
+ "at": "2026-12-19 05:00:48",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -439,7 +439,7 @@
  },
  "index": {
   "requested": 234,
-  "todo": 81,
+  "todo": 82,
   "indexed": 0
  },
  "limit": {
@@ -693,7 +693,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "🚀 F4-54 발행 — KTX SRT 통합 두 달, 공공할인 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -702,7 +702,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6406,
+   "last_min": 6408,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -741,7 +741,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "🚀 F4-54 발행 — KTX SRT 통합 두 달, 공공할인 ",
    "lvl": "ok"
   },
@@ -749,7 +749,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 94,
+   "last_min": 96,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -757,7 +757,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6406,
+   "last_min": 6408,
    "cur": "",
    "lvl": "ok"
   },
@@ -765,7 +765,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 19,
+   "last_min": 21,
    "cur": "[이부장 접수 04:38] 이대리 12-19 새 글 4편 게시",
    "lvl": "ok"
   },
@@ -1616,13 +1616,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 4,
-  "stale": 1,
-  "bad": 0,
-  "na": 2,
-  "at": "2026-12-18 19:51:19",
-  "age_min": 7
+  "stale": 2,
+  "bad": 1,
+  "na": 0,
+  "at": "2026-12-19 04:59:07",
+  "age_min": 1
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1735,7 +1735,7 @@
  "fired": [
   {
    "day": "2026-12-19",
-   "total": 107,
+   "total": 112,
    "kinds": [
     [
      "ASIDE_ALERT",
@@ -1746,6 +1746,10 @@
      14
     ],
     [
+     "CHKMON_REPORT",
+     8
+    ],
+    [
      "CODE_UNVERIFIED",
      8
     ],
@@ -1754,20 +1758,16 @@
      8
     ],
     [
-     "CHKMON_REPORT",
+     "REPORT_UNACKED",
      7
     ],
     [
-     "CONFIRM_BACKLOG",
-     5
-    ],
-    [
      "FUEL_LOW",
-     5
+     6
     ],
     [
-     "REPORT_UNACKED",
-     5
+     "WAKE_SESSION",
+     6
     ]
    ]
   },
