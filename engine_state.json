@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 03:44:09",
+ "at": "2026-12-19 03:46:48",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -35,20 +35,19 @@
     "code": "D5-39",
     "title": "산불 피해 의료비 비급여·간병비까지 — 경북·경남·울산",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": "lee"
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-19",
@@ -702,7 +701,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "🚀 D5-39 발행 — 산불 피해 의료비 비급여·간병비까지 —",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -711,7 +710,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6331,
+   "last_min": 6334,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -749,7 +748,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "🚀 D5-39 발행 — 산불 피해 의료비 비급여·간병비까지 —",
    "lvl": "ok"
   },
@@ -757,7 +756,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 19,
+   "last_min": 22,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -765,7 +764,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6331,
+   "last_min": 6334,
    "cur": "",
    "lvl": "ok"
   },
@@ -773,7 +772,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 187,
+   "last_min": 190,
    "cur": "[이부장 접수 00:36] 이대리 00:35 보고(루틴10 F",
    "lvl": "ok"
   },
@@ -1077,6 +1076,13 @@
   "insta": {
    "done": [
     {
+     "code": "D5-39",
+     "title": "산불 피해 의료비 비급여·간병비까지 — 경북·경남·울산",
+     "url": "https://www.instagram.com/p/DhGbS6QESpL/",
+     "at": "2026-12-19",
+     "who": "lee"
+    },
+    {
      "code": "A2-58",
      "title": "아동수당 소급, 60일 넘겼다면 심의가 갈림길 (202",
      "url": "https://www.instagram.com/p/DhD5I9YEzzu/",
@@ -1186,10 +1192,6 @@
     {
      "code": "B4-53",
      "title": "현금영수증 의무발급 2027, 하숙비·놀이방 10만 원"
-    },
-    {
-     "code": "D5-39",
-     "title": "산불 피해 의료비 비급여·간병비까지 — 경북·경남·울산"
     }
    ]
   },
@@ -1373,6 +1375,13 @@
    "stage": "naver",
    "at": "2026-12-19 02:30:40",
    "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
+   "code": "D5-39",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
    "who": "lee"
   }
  ],
@@ -1584,7 +1593,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-19 03:43:14",
-  "age_min": 0
+  "age_min": 3
  },
  "design_signals": [
   "ALERT_CLASS",
