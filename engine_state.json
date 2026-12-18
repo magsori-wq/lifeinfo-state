@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 05:14:49",
+ "at": "2026-12-19 05:17:40",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -35,24 +35,24 @@
     "code": "F4-54",
     "title": "KTX SRT 통합 두 달, 공공할인 SRT 구간까지 ",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-19",
-    "last_at": "",
+    "last_at": "2026-12-19",
     "lvl": "amber"
    }
   ],
@@ -715,7 +715,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 5,
+   "last_min": 0,
    "cur": "🚀 F4-54 발행 — KTX SRT 통합 두 달, 공공할인 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -724,7 +724,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6422,
+   "last_min": 6425,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -763,7 +763,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 5,
+   "last_min": 0,
    "cur": "🚀 F4-54 발행 — KTX SRT 통합 두 달, 공공할인 ",
    "lvl": "ok"
   },
@@ -771,7 +771,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 10,
+   "last_min": 13,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -779,7 +779,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6422,
+   "last_min": 6425,
    "cur": "",
    "lvl": "ok"
   },
@@ -787,7 +787,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 35,
+   "last_min": 38,
    "cur": "[이부장 접수 04:38] 이대리 12-19 새 글 4편 게시",
    "lvl": "ok"
   },
@@ -976,6 +976,13 @@
   "naver": {
    "done": [
     {
+     "code": "F4-54",
+     "title": "KTX SRT 통합 두 달, 공공할인 SRT 구간까지 ",
+     "url": "https://blog.naver.com/magsori8975/224522366523",
+     "at": "2026-12-19",
+     "who": "lee"
+    },
+    {
      "code": "D5-39",
      "title": "산불 피해 의료비 비급여·간병비까지 — 경북·경남·울산",
      "url": "https://blog.naver.com/magsori8975/224522314591",
@@ -1095,12 +1102,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "F4-54",
-     "title": "KTX SRT 통합 두 달, 공공할인 SRT 구간까지 "
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1439,6 +1441,13 @@
   },
   {
    "code": "F4-54",
+   "stage": "naver",
+   "at": "2026-12-19 05:16:51",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
+   "code": "F4-54",
    "stage": "blog",
    "at": "",
    "src": "pub_dates(날짜뿐)"
@@ -1655,13 +1664,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "bad",
-  "ok": 4,
+  "state": "stale",
+  "ok": 5,
   "stale": 2,
-  "bad": 1,
+  "bad": 0,
   "na": 0,
-  "at": "2026-12-19 05:09:08",
-  "age_min": 5
+  "at": "2026-12-19 05:17:23",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
