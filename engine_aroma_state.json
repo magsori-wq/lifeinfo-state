@@ -1,16 +1,7 @@
 {
- "at": "2026-12-18 10:55:28",
+ "at": "2026-12-18 10:57:36",
  "errors": [],
  "rows": [
-  {
-   "code": "AM-BO-034",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-18 10:46",
-   "stage": "v0",
-   "label": "V0 단계",
-   "detail": "_v0_AM-BO-034_20261218.md · REVISE"
-  },
   {
    "code": "AM-DG-040",
    "approvals": [],
@@ -21,19 +12,10 @@
    "detail": "_v0_AM-DG-040_20261218.md · REVISE"
   },
   {
-   "code": "AM-PE-040",
-   "approvals": [],
-   "title": "seg1",
-   "last_file_at": "2026-12-18 10:47",
-   "stage": "v0",
-   "label": "V0 단계",
-   "detail": "_v0_AM-PE-040_20261218.md · PASS 92점"
-  },
-  {
    "code": "AM-SP-047",
    "approvals": [],
    "title": "ACL2 16강 서울강원",
-   "last_file_at": "2026-12-18 09:20",
+   "last_file_at": "2026-12-18 10:56",
    "stage": "v0",
    "label": "V0 단계",
    "detail": "_v0_AM-SP-047_20261218.md · REVISE"
@@ -58,6 +40,24 @@
   }
  ],
  "recent_published": [
+  {
+   "code": "AM-BO-034",
+   "approvals": [],
+   "title": "2026 가요대축제 라인업, 28개 이름 중 11개는 SBS·MBC에 없다",
+   "last_file_at": "2026-12-18 10:46",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-18"
+  },
+  {
+   "code": "AM-PE-040",
+   "approvals": [],
+   "title": "오페라의 유령 티켓팅 12월 24일 오후 2시, 2월 6~28일 마지막 오픈",
+   "last_file_at": "2026-12-18 10:47",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-18"
+  },
   {
    "code": "AM-BO-033",
    "approvals": [
@@ -121,38 +121,20 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-17"
-  },
-  {
-   "code": "AM-BO-032",
-   "approvals": [],
-   "title": "천천히 강렬하게 넷플릭스 한국 1위, 글로벌은 기프트가 앞섰다",
-   "last_file_at": "2026-12-16 12:19",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-16"
-  },
-  {
-   "code": "AM-DG-038",
-   "approvals": [],
-   "title": "닌텐도 스위치2 가격, 커비 98,000원·젤다무쌍 83,000원",
-   "last_file_at": "2026-12-18 03:18",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-16"
   }
  ],
- "published_total": 154,
+ "published_total": 156,
  "rev_wait": [],
  "cats": {
   "window": 14,
   "rows": [
    [
     "방송·OTT",
-    0
+    1
    ],
    [
     "공연·연예",
-    0
+    1
    ],
    [
     "스포츠",
@@ -163,7 +145,7 @@
     0
    ]
   ],
-  "total": 0
+  "total": 2
  },
  "share": {
   "state": "active",
@@ -492,7 +474,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 1,
-  "last_min": 103,
+  "last_min": 1,
   "cur": "CP 결재 4건 승인 확인 전달 — aroma-dg040-12",
   "lvl": "ok"
  },
@@ -507,27 +489,15 @@
   "draft": [],
   "v0": [
    {
-    "code": "AM-BO-034",
-    "title": "seg1",
-    "min": 9,
-    "lvl": "ok"
-   },
-   {
     "code": "AM-DG-040",
     "title": "롤2027시즌1월초기화",
-    "min": 95,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-PE-040",
-    "title": "seg1",
-    "min": 8,
+    "min": 97,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-047",
     "title": "ACL2 16강 서울강원",
-    "min": 95,
+    "min": 1,
     "lvl": "ok"
    }
   ],
@@ -608,6 +578,16 @@
   },
   "naver": {
    "done": [
+    {
+     "code": "AM-BO-034",
+     "title": "2026 가요대축제 라인업, 28개 이름 중 11개는 SBS·MBC에 없다",
+     "url": "https://blog.naver.com/aroma-mag/224521351820"
+    },
+    {
+     "code": "AM-PE-040",
+     "title": "오페라의 유령 티켓팅 12월 24일 오후 2시, 2월 6~28일 마지막 오픈",
+     "url": "https://blog.naver.com/aroma-mag/224521355031"
+    },
     {
      "code": "AM-SP-046",
      "title": "이강인 경기일정 한국시간, 17일 새벽 5시부터 1월까지",
@@ -1391,8 +1371,8 @@
  },
  "kpi": {
   "today": "2026-12-18",
-  "done_today": 0,
-  "published_today": 0,
+  "done_today": 2,
+  "published_today": 2,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1417,7 +1397,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 103,
+   "last_min": 1,
    "cur": "CP 결재 4건 승인 확인 전달 — aroma-dg040-12",
    "lvl": "ok"
   },
@@ -1432,7 +1412,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 103,
+   "last_min": 1,
    "cur": "CP 결재 4건 승인 확인 전달 — aroma-dg040-12",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1461,7 +1441,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "10:47",
+   "at": "10:56",
    "today": 12,
    "lvl": "ok",
    "order": null,
@@ -1479,7 +1459,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 12편",
+   "made": "오늘 새 글 게시 2편 · 파일이 움직인 글 12편",
    "codes": [
     "AM-BO-028",
     "AM-BO-033",
@@ -1500,31 +1480,19 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-SP-044",
+   "code": "AM-DG-040",
    "stage": "proc",
-   "at": "2026-12-18 03:51:11",
+   "at": "2026-12-18 08:51:44",
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-PE-040",
+   "code": "AM-PE-028",
    "stage": "proc",
-   "at": "2026-12-18 08:28:11",
+   "at": "2026-12-18 03:27:42",
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-BO-033",
-   "stage": "proc",
-   "at": "2026-12-18 03:09:45",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-DG-038",
-   "stage": "proc",
-   "at": "2026-12-18 03:17:28",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-BO-028",
+   "code": "AM-SP-046",
    "stage": "proc",
    "at": "2026-12-18 03:17:28",
    "src": "파일 수정 시각"
@@ -1536,9 +1504,9 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-PE-028",
+   "code": "AM-BO-033",
    "stage": "proc",
-   "at": "2026-12-18 03:27:42",
+   "at": "2026-12-18 03:09:45",
    "src": "파일 수정 시각"
   },
   {
@@ -1548,27 +1516,39 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-BO-034",
-   "stage": "proc",
-   "at": "2026-12-18 08:50:57",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-SP-046",
+   "code": "AM-BO-028",
    "stage": "proc",
    "at": "2026-12-18 03:17:28",
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-DG-040",
+   "code": "AM-SP-044",
    "stage": "proc",
-   "at": "2026-12-18 08:51:44",
+   "at": "2026-12-18 03:51:11",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-038",
+   "stage": "proc",
+   "at": "2026-12-18 03:17:28",
    "src": "파일 수정 시각"
   },
   {
    "code": "AM-DG-039",
    "stage": "proc",
    "at": "2026-12-18 03:00:32",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-PE-040",
+   "stage": "proc",
+   "at": "2026-12-18 08:28:11",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-034",
+   "stage": "proc",
+   "at": "2026-12-18 08:50:57",
    "src": "파일 수정 시각"
   },
   {
@@ -1648,6 +1628,18 @@
    "stage": "boss",
    "at": "2026-12-18 10:44:42",
    "src": "결재 커밋 시각"
+  },
+  {
+   "code": "AM-BO-034",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
+  },
+  {
+   "code": "AM-PE-040",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1656,15 +1648,15 @@
  "room_extra": [
   {
    "title": "📊 카테고리 4개 · 최근 14일 게시",
-   "sub": "합계 0편 · 일률분배 몫 0.0편",
+   "sub": "합계 2편 · 일률분배 몫 0.5편",
    "rows": [
     {
      "head": "방송·OTT",
-     "chip": "0편"
+     "chip": "1편"
     },
     {
      "head": "공연·연예",
-     "chip": "0편"
+     "chip": "1편"
     },
     {
      "head": "스포츠",
@@ -1901,9 +1893,19 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 154편",
+   "title": "✅ 최근 게시 · 전체 156편",
    "empty": "게시 기록 없음",
    "rows": [
+    {
+     "head": "AM-BO-034",
+     "chip": "2026-12-18",
+     "sub": "2026 가요대축제 라인업, 28개 이름 중 11개는 SBS·MBC에 없다"
+    },
+    {
+     "head": "AM-PE-040",
+     "chip": "2026-12-18",
+     "sub": "오페라의 유령 티켓팅 12월 24일 오후 2시, 2월 6~28일 마지막 오픈"
+    },
     {
      "head": "AM-SP-046",
      "chip": "2026-12-17",
@@ -1923,16 +1925,6 @@
      "head": "AM-BO-033",
      "chip": "2026-12-17",
      "sub": "2026 KBS 연기대상 방청 신청, 12월 24일까지 받는 법"
-    },
-    {
-     "head": "AM-PE-038",
-     "chip": "2026-12-16",
-     "sub": "아가사 뮤지컬 예매 12/18 11시, 안내문 날짜가 서로 다르다"
-    },
-    {
-     "head": "AM-DG-038",
-     "chip": "2026-12-16",
-     "sub": "닌텐도 스위치2 가격, 커비 98,000원·젤다무쌍 83,000원"
     }
    ]
   }
