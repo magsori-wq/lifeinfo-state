@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 21:25:00",
+ "at": "2026-12-18 21:27:41",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -789,7 +789,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 3,
+   "last_min": 0,
    "cur": "✍️ F4-54 초안 — KTX·SRT 통합 2개월 — 운임 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -798,7 +798,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5952,
+   "last_min": 5955,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -845,7 +845,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 3,
+   "last_min": 0,
    "cur": "✍️ F4-54 초안 — KTX·SRT 통합 2개월 — 운임 ",
    "lvl": "ok"
   },
@@ -853,7 +853,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 9,
+   "last_min": 11,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -861,7 +861,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5952,
+   "last_min": 5955,
    "cur": "",
    "lvl": "ok"
   },
@@ -869,7 +869,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "[21:2x 이부장 문의 답] ① 진행 중 없음·막힘 1건: ",
    "lvl": "ok"
   },
@@ -2086,13 +2086,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "bad",
-  "ok": 4,
+  "state": "stale",
+  "ok": 5,
   "stale": 2,
-  "bad": 1,
+  "bad": 0,
   "na": 0,
-  "at": "2026-12-18 21:21:04",
-  "age_min": 3
+  "at": "2026-12-18 21:26:51",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
