@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 10:57:24",
+ "at": "2026-12-18 11:00:03",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -475,7 +475,7 @@
  },
  "index": {
   "requested": 231,
-  "todo": 81,
+  "todo": 82,
   "indexed": 0
  },
  "limit": {
@@ -716,7 +716,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 11,
+   "last_min": 14,
    "cur": "🚀 A3-24 발행 — 장애인 하이패스 감면 12월 21일부터",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -725,7 +725,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5325,
+   "last_min": 5327,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -772,7 +772,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 5,
-   "last_min": 11,
+   "last_min": 14,
    "cur": "🚀 A3-24 발행 — 장애인 하이패스 감면 12월 21일부터",
    "lvl": "ok"
   },
@@ -780,7 +780,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 96,
+   "last_min": 99,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -788,7 +788,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 5325,
+   "last_min": 5327,
    "cur": "",
    "lvl": "ok"
   },
@@ -796,7 +796,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 1,
+   "last_min": 4,
    "cur": "CP 결재 4건 승인 확인 전달 — aroma-dg040-12",
    "lvl": "ok"
   },
@@ -1863,13 +1863,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 4,
-  "stale": 1,
-  "bad": 0,
-  "na": 2,
-  "at": "2026-12-18 01:55:21",
-  "age_min": 2
+  "stale": 2,
+  "bad": 1,
+  "na": 0,
+  "at": "2026-12-18 10:58:41",
+  "age_min": 1
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1979,7 +1979,7 @@
  "fired": [
   {
    "day": "2026-12-18",
-   "total": 158,
+   "total": 163,
    "kinds": [
     [
      "TOWER_OWED",
@@ -2003,11 +2003,11 @@
     ],
     [
      "CONFIRM_BACKLOG",
-     7
+     8
     ],
     [
      "RLOG_BLOCKED_STALE",
-     6
+     7
     ],
     [
      "NEW_BOSS_ITEM",
