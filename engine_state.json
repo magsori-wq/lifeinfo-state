@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 03:46:48",
+ "at": "2026-12-19 03:49:04",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -701,7 +701,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 4,
+   "last_min": 7,
    "cur": "🚀 D5-39 발행 — 산불 피해 의료비 비급여·간병비까지 —",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -710,7 +710,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6334,
+   "last_min": 6336,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -748,7 +748,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 4,
+   "last_min": 7,
    "cur": "🚀 D5-39 발행 — 산불 피해 의료비 비급여·간병비까지 —",
    "lvl": "ok"
   },
@@ -756,7 +756,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 22,
+   "last_min": 24,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -764,16 +764,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6334,
+   "last_min": 6336,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 190,
-   "cur": "[이부장 접수 00:36] 이대리 00:35 보고(루틴10 F",
+   "last_min": 0,
+   "cur": "AM-PE-041 게시 완료 https://blog.naver",
    "lvl": "ok"
   },
   {
@@ -1587,13 +1587,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 5,
-  "stale": 2,
-  "bad": 0,
+  "stale": 1,
+  "bad": 1,
   "na": 0,
-  "at": "2026-12-19 03:43:14",
-  "age_min": 3
+  "at": "2026-12-19 03:47:00",
+  "age_min": 2
  },
  "design_signals": [
   "ALERT_CLASS",

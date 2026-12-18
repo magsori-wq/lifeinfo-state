@@ -1,23 +1,7 @@
 {
- "at": "2026-12-19 03:46:59",
+ "at": "2026-12-19 03:49:11",
  "errors": [],
  "rows": [
-  {
-   "code": "AM-PE-041",
-   "approvals": [
-    {
-     "id": "aroma-am-pe-041-approve-1219",
-     "state": "done",
-     "kind": "approve",
-     "at": "2026-12-19"
-    }
-   ],
-   "title": "seg1",
-   "last_file_at": "2026-12-19 03:40",
-   "stage": "approved",
-   "label": "승인됨(게시 전)",
-   "detail": "watch done + 커밋 33cdfbb6a"
-  },
   {
    "code": "AM-SP-048",
    "approvals": [
@@ -73,6 +57,22 @@
  ],
  "recent_published": [
   {
+   "code": "AM-PE-041",
+   "approvals": [
+    {
+     "id": "aroma-am-pe-041-approve-1219",
+     "state": "done",
+     "kind": "approve",
+     "at": "2026-12-19"
+    }
+   ],
+   "title": "박스오피스 순위, 관객 7~9위 세 영화는 왜 매출 순위가 뒤집혔을까?",
+   "last_file_at": "2026-12-19 03:40",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-19"
+  },
+  {
    "code": "AM-BO-034",
    "approvals": [],
    "title": "2026 가요대축제 라인업, 28개 이름 중 11개는 SBS·MBC에 없다",
@@ -123,25 +123,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-17"
-  },
-  {
-   "code": "AM-DG-039",
-   "approvals": [
-    {
-     "id": "aroma-am-dg-039-approve-1216",
-     "state": "done",
-     "kind": "approve",
-     "at": "2026-12-17"
-    }
-   ],
-   "title": "메이플 쇼케이스 선물 17일 점검 뒤 5가지, 수령은 30일 밤 11시 59분까지",
-   "last_file_at": "2026-12-18 03:00",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-17"
   }
  ],
- "published_total": 158,
+ "published_total": 159,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -152,7 +136,7 @@
    ],
    [
     "공연·연예",
-    1
+    2
    ],
    [
     "스포츠",
@@ -163,7 +147,7 @@
     1
    ]
   ],
-  "total": 4
+  "total": 5
  },
  "share": {
   "state": "active",
@@ -443,7 +427,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-19 03:46:40",
+   "last_at": "2026-12-19 03:49:10",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -515,10 +499,10 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "대기",
+  "state": "대기(보고 완료·다음 지시 기다림)",
   "jobs": 0,
-  "last_min": 190,
-  "cur": "[이부장 접수 00:36] 이대리 00:35 보고(루틴10 F",
+  "last_min": 0,
+  "cur": "AM-PE-041 게시 완료 https://blog.naver",
   "lvl": "ok"
  },
  "open_requests": [],
@@ -528,13 +512,13 @@
    {
     "code": "AM-BO-035",
     "title": "seg1",
-    "min": 5,
+    "min": 8,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-041",
     "title": "seg1",
-    "min": 5,
+    "min": 8,
     "lvl": "ok"
    }
   ],
@@ -542,15 +526,9 @@
   "deploy": [],
   "publish": [
    {
-    "code": "AM-PE-041",
-    "title": "seg1",
-    "min": 8,
-    "lvl": "ok"
-   },
-   {
     "code": "AM-SP-048",
     "title": "V리그순위 1219",
-    "min": 5,
+    "min": 7,
     "lvl": "ok"
    }
   ],
@@ -634,6 +612,11 @@
   },
   "naver": {
    "done": [
+    {
+     "code": "AM-PE-041",
+     "title": "박스오피스 순위, 관객 7~9위 세 영화는 왜 매출 순위가 뒤집혔을까?",
+     "url": "https://blog.naver.com/aroma-mag/224522340824"
+    },
     {
      "code": "AM-BO-034",
      "title": "2026 가요대축제 라인업, 28개 이름 중 11개는 SBS·MBC에 없다",
@@ -1427,9 +1410,6 @@
    ],
    "wait": [
     {
-     "code": "AM-PE-041"
-    },
-    {
      "code": "AM-SP-048"
     }
    ]
@@ -1444,8 +1424,8 @@
  },
  "kpi": {
   "today": "2026-12-19",
-  "done_today": 0,
-  "published_today": 0,
+  "done_today": 1,
+  "published_today": 1,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1462,16 +1442,16 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 0,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 190,
-   "cur": "[이부장 접수 00:36] 이대리 00:35 보고(루틴10 F",
+   "last_min": 0,
+   "cur": "AM-PE-041 게시 완료 https://blog.naver",
    "lvl": "ok"
   },
   {
@@ -1483,10 +1463,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "대기",
+   "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 190,
-   "cur": "[이부장 접수 00:36] 이대리 00:35 보고(루틴10 F",
+   "last_min": 0,
+   "cur": "AM-PE-041 게시 완료 https://blog.naver",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1532,7 +1512,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 4편",
+   "made": "오늘 새 글 게시 1편 · 파일이 움직인 글 4편",
    "codes": [
     "AM-BO-035",
     "AM-DG-041",
@@ -1545,9 +1525,9 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-DG-041",
+   "code": "AM-PE-041",
    "stage": "proc",
-   "at": "2026-12-19 00:26:55",
+   "at": "2026-12-19 00:30:36",
    "src": "파일 수정 시각"
   },
   {
@@ -1557,15 +1537,15 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-PE-041",
-   "stage": "proc",
-   "at": "2026-12-19 00:30:36",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-SP-048",
    "stage": "proc",
    "at": "2026-12-19 00:30:50",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-041",
+   "stage": "proc",
+   "at": "2026-12-19 00:26:55",
    "src": "파일 수정 시각"
   },
   {
@@ -1591,6 +1571,12 @@
    "stage": "boss",
    "at": "2026-12-19 03:41:56",
    "src": "결재 커밋 시각"
+  },
+  {
+   "code": "AM-PE-041",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1599,7 +1585,7 @@
  "room_extra": [
   {
    "title": "📊 카테고리 4개 · 최근 14일 게시",
-   "sub": "합계 4편 · 일률분배 몫 1.0편",
+   "sub": "합계 5편 · 일률분배 몫 1.2편",
    "rows": [
     {
      "head": "방송·OTT",
@@ -1607,7 +1593,7 @@
     },
     {
      "head": "공연·연예",
-     "chip": "1편"
+     "chip": "2편"
     },
     {
      "head": "스포츠",
@@ -1626,7 +1612,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-19 03:46:40",
+     "chip": "2026-12-19 03:49:10",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1857,9 +1843,14 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 158편",
+   "title": "✅ 최근 게시 · 전체 159편",
    "empty": "게시 기록 없음",
    "rows": [
+    {
+     "head": "AM-PE-041",
+     "chip": "2026-12-19",
+     "sub": "박스오피스 순위, 관객 7~9위 세 영화는 왜 매출 순위가 뒤집혔을까?"
+    },
     {
      "head": "AM-BO-034",
      "chip": "2026-12-18",
@@ -1884,11 +1875,6 @@
      "head": "AM-SP-046",
      "chip": "2026-12-17",
      "sub": "이강인 경기일정 한국시간, 17일 새벽 5시부터 1월까지"
-    },
-    {
-     "head": "AM-PE-039",
-     "chip": "2026-12-17",
-     "sub": "슬립노모어 서울 12월 폐막 발표 뒤 1월 연장, 처음이면 이렇게"
     }
    ]
   }
