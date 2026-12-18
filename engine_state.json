@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 05:17:40",
+ "at": "2026-12-19 05:19:50",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -715,7 +715,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 0,
+   "last_min": -1,
    "cur": "🚀 F4-54 발행 — KTX SRT 통합 두 달, 공공할인 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -724,7 +724,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6425,
+   "last_min": 6427,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -763,7 +763,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 0,
+   "last_min": -1,
    "cur": "🚀 F4-54 발행 — KTX SRT 통합 두 달, 공공할인 ",
    "lvl": "ok"
   },
@@ -771,7 +771,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 13,
+   "last_min": 15,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -779,7 +779,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6425,
+   "last_min": 6427,
    "cur": "",
    "lvl": "ok"
   },
@@ -787,7 +787,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 38,
+   "last_min": 40,
    "cur": "[이부장 접수 04:38] 이대리 12-19 새 글 4편 게시",
    "lvl": "ok"
   },
@@ -1670,7 +1670,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-19 05:17:23",
-  "age_min": 0
+  "age_min": 2
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1783,11 +1783,11 @@
  "fired": [
   {
    "day": "2026-12-19",
-   "total": 116,
+   "total": 120,
    "kinds": [
     [
      "ASIDE_ALERT",
-     20
+     21
     ],
     [
      "BOSS_APPROVAL",
@@ -1807,7 +1807,7 @@
     ],
     [
      "REPORT_UNACKED",
-     7
+     8
     ],
     [
      "FUEL_LOW",
