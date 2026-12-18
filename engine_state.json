@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 22:42:40",
+ "at": "2026-12-18 22:45:00",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -821,7 +821,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 6,
-   "last_min": 75,
+   "last_min": 77,
    "cur": "✍️ F4-54 초안 — KTX·SRT 통합 2개월 — 운임 ",
    "lvl": "amber",
    "role": "②처리·④발행 운전"
@@ -830,7 +830,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6030,
+   "last_min": 6032,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -877,7 +877,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 6,
-   "last_min": 75,
+   "last_min": 77,
    "cur": "✍️ F4-54 초안 — KTX·SRT 통합 2개월 — 운임 ",
    "lvl": "amber"
   },
@@ -885,7 +885,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 9,
+   "last_min": 11,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -893,7 +893,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6030,
+   "last_min": 6032,
    "cur": "",
    "lvl": "ok"
   },
@@ -901,7 +901,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 58,
+   "last_min": 61,
    "cur": "[이부장 접수 21:43] 21:21 이대리 현황 문의 답 접",
    "lvl": "ok"
   },
@@ -2132,7 +2132,7 @@
   "bad": 1,
   "na": 0,
   "at": "2026-12-18 22:41:54",
-  "age_min": 0
+  "age_min": 3
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2245,7 +2245,7 @@
  "fired": [
   {
    "day": "2026-12-18",
-   "total": 502,
+   "total": 503,
    "kinds": [
     [
      "TOWER_OWED",
@@ -2269,7 +2269,7 @@
     ],
     [
      "CHKMON_REPORT",
-     22
+     23
     ],
     [
      "CONFIRM_BACKLOG",
