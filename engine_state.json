@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 14:27:46",
+ "at": "2026-12-19 14:30:03",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -766,7 +766,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 7,
+   "last_min": 0,
    "cur": "🚀 B4-53 발행 — 현금영수증 의무발급 2027, 하숙비·",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -775,7 +775,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6975,
+   "last_min": 6977,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -816,7 +816,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 7,
+   "last_min": 0,
    "cur": "🚀 B4-53 발행 — 현금영수증 의무발급 2027, 하숙비·",
    "lvl": "ok"
   },
@@ -824,7 +824,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 18,
+   "last_min": 20,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -832,7 +832,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6975,
+   "last_min": 6977,
    "cur": "",
    "lvl": "ok"
   },
@@ -840,7 +840,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "14:2x 정상 대기(막힌 것 없음): 오늘 4칸 4편 게시 ",
    "lvl": "ok"
   },
@@ -1183,6 +1183,13 @@
   "insta": {
    "done": [
     {
+     "code": "B4-53",
+     "title": "현금영수증 의무발급 2027, 하숙비·놀이방 10만 원",
+     "url": "https://www.instagram.com/p/DhHki8mkYwi/",
+     "at": "2026-12-19",
+     "who": "lee"
+    },
+    {
      "code": "D3-24",
      "title": "토지거래허가구역 연장, 서울 전역·경기 12곳 6월 말",
      "url": "https://www.instagram.com/p/DhHb1maEeEd/",
@@ -1200,13 +1207,6 @@
      "code": "D5-39",
      "title": "산불 피해 의료비 비급여·간병비까지 — 경북·경남·울산",
      "url": "https://www.instagram.com/p/DhGbS6QESpL/",
-     "at": "2026-12-19",
-     "who": "lee"
-    },
-    {
-     "code": "B4-53",
-     "title": "현금영수증 의무발급 2027, 하숙비·놀이방 10만 원",
-     "url": "https://www.instagram.com/p/DhHki8mkYwi/",
      "at": "2026-12-19",
      "who": "lee"
     },
@@ -1580,8 +1580,8 @@
   {
    "code": "B4-53",
    "stage": "insta",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
+   "at": "2026-12-19 14:29:11",
+   "src": "now_log 게시 URL",
    "who": "lee"
   },
   {
@@ -1837,7 +1837,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-19 14:27:43",
-  "age_min": 0
+  "age_min": 2
  },
  "design_signals": [
   "ALERT_CLASS",
