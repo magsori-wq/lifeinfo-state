@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20 05:02:26",
+ "at": "2026-12-20 05:05:05",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -500,7 +500,7 @@
  },
  "index": {
   "requested": 237,
-  "todo": 81,
+  "todo": 82,
   "indexed": 0
  },
  "limit": {
@@ -927,7 +927,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": -1,
+   "last_min": 2,
    "cur": "🚀 A1-36 발행 — 2027 산림복지서비스이용권 상반기 신",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -936,7 +936,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7850,
+   "last_min": 7852,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -974,7 +974,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": -1,
+   "last_min": 2,
    "cur": "🚀 A1-36 발행 — 2027 산림복지서비스이용권 상반기 신",
    "lvl": "ok"
   },
@@ -982,7 +982,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 43,
+   "last_min": 45,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -990,7 +990,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7850,
+   "last_min": 7852,
    "cur": "",
    "lvl": "ok"
   },
@@ -998,8 +998,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 2,
-   "cur": "05:1x AM-SP-048 12-19 경기 반영 업데이트 박",
+   "last_min": 0,
+   "cur": "[이부장 접수 05:05] 05:00 SP-048 박스 게시·",
    "lvl": "ok"
   },
   {
@@ -1851,7 +1851,7 @@
   "bad": 1,
   "na": 0,
   "at": "2026-12-20 05:00:20",
-  "age_min": 2
+  "age_min": 4
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1966,7 +1966,7 @@
  "fired": [
   {
    "day": "2026-12-20",
-   "total": 30,
+   "total": 33,
    "kinds": [
     [
      "ASIDE_ALERT",
@@ -1977,15 +1977,19 @@
      6
     ],
     [
+     "CHKMON_REPORT",
+     3
+    ],
+    [
      "BOSS_REMIND",
      2
     ],
     [
-     "CHKMON_REPORT",
+     "FUEL_HANDOFF_STALE",
      2
     ],
     [
-     "FUEL_HANDOFF_STALE",
+     "REPORT_UNACKED",
      2
     ],
     [
@@ -1994,10 +1998,6 @@
     ],
     [
      "CONFIRM_BACKLOG",
-     1
-    ],
-    [
-     "DAYCLOCK_APPROVAL",
      1
     ]
    ]
