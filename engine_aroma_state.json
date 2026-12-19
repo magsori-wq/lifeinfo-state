@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 23:59:26",
+ "at": "2026-12-20 00:01:52",
  "errors": [],
  "rows": [
   {
@@ -30,7 +30,7 @@
     }
    ],
    "title": "유튜브프리미엄라이트차이",
-   "last_file_at": "2026-12-19 23:54",
+   "last_file_at": "2026-12-19 23:59",
    "stage": "boss_wait",
    "label": "결재 대기",
    "detail": "aroma-am-dg-042-approve-1220",
@@ -64,7 +64,7 @@
     }
    ],
    "title": "박싱데이 1220",
-   "last_file_at": "2026-12-19 23:52",
+   "last_file_at": "2026-12-20 00:01",
    "stage": "boss_wait",
    "label": "결재 대기",
    "detail": "aroma-am-sp-049-approve-1220",
@@ -461,7 +461,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-19 23:59:23",
+   "last_at": "2026-12-20 00:01:24",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -490,7 +490,7 @@
    "node": "요청 → 이행(30분)·활동 공백(09~23시 중 3시간 · 열린 요청 STALL 이 없을 때만 1회)",
    "last_at": "2026-12-19 21:50",
    "src": "idaeri_idle_at(공백 알림만)",
-   "today_n": 4,
+   "today_n": 0,
    "note": "열린 요청 0건",
    "at_node": ""
   },
@@ -500,7 +500,7 @@
    "last_at": "",
    "src": "tick owed(aroma 건)",
    "today_n": null,
-   "note": "aroma 건은 울린 적 없음 — 장부에 미처리 aroma 건 없음 · 오늘 88회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)",
+   "note": "aroma 건은 울린 적 없음 — 장부에 미처리 aroma 건 없음",
    "at_node": ""
   },
   {
@@ -508,7 +508,7 @@
    "node": "이대리 🙋·⏸·👤 → 이부장 즉시",
    "last_at": "2026-12-19 18:50:20",
    "src": "now_log(bid=aroma)",
-   "today_n": 59,
+   "today_n": 0,
    "note": "횟수는 전체 세션",
    "at_node": ""
   },
@@ -517,7 +517,7 @@
    "node": "루틴10 → CP",
    "last_at": "",
    "src": "시각 저장 없음(루틴10 꺼짐은 설계도 기재)",
-   "today_n": 7,
+   "today_n": 0,
    "note": "횟수는 lifeinfo 루틴 전체",
    "at_node": ""
   },
@@ -535,8 +535,8 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 8,
-  "cur": "23:5x 야간 루틴이 12-20 초안 4편(BO-036·DG",
+  "last_min": 0,
+  "cur": "[이부장 접수 00:01] 이대리 야간 글감 4/4 보고(23",
   "lvl": "ok"
  },
  "open_requests": [],
@@ -547,25 +547,25 @@
    {
     "code": "AM-BO-036",
     "title": "문무결방 신의구슬편성",
-    "min": 1,
+    "min": 3,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-042",
     "title": "유튜브프리미엄라이트차이",
-    "min": 5,
+    "min": 2,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-042",
     "title": "2027시상식일정",
-    "min": 4,
+    "min": 6,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-049",
     "title": "박싱데이 1220",
-    "min": 7,
+    "min": 0,
     "lvl": "ok"
    }
   ],
@@ -1473,9 +1473,9 @@
   ]
  },
  "kpi": {
-  "today": "2026-12-19",
-  "done_today": 4,
-  "published_today": 4,
+  "today": "2026-12-20",
+  "done_today": 0,
+  "published_today": 0,
   "boss_wait": 5,
   "incidents_by_code": {
    "0": 0,
@@ -1500,8 +1500,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 8,
-   "cur": "23:5x 야간 루틴이 12-20 초안 4편(BO-036·DG",
+   "last_min": 0,
+   "cur": "[이부장 접수 00:01] 이대리 야간 글감 4/4 보고(23",
    "lvl": "ok"
   },
   {
@@ -1515,8 +1515,8 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 8,
-   "cur": "23:5x 야간 루틴이 12-20 초안 4편(BO-036·DG",
+   "last_min": 0,
+   "cur": "[이부장 접수 00:01] 이대리 야간 글감 4/4 보고(23",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1544,11 +1544,11 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "23:58",
-   "today": 8,
+   "at": "00:01",
+   "today": 1,
    "lvl": "ok",
    "order": null,
-   "note": "오늘 파일(drafts·previews)이 움직인 글 8편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
+   "note": "오늘 파일(drafts·previews)이 움직인 글 1편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
   },
   {
    "who": "루틴10(aroma 야간 글감)",
@@ -1562,15 +1562,8 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 4편 · 파일이 움직인 글 8편",
+   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 1편",
    "codes": [
-    "AM-BO-035",
-    "AM-BO-036",
-    "AM-DG-041",
-    "AM-DG-042",
-    "AM-PE-041",
-    "AM-PE-042",
-    "AM-SP-048",
     "AM-SP-049"
    ]
   }
@@ -1615,106 +1608,10 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-PE-042",
-   "stage": "proc",
-   "at": "2026-12-19 23:53:47",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-SP-049",
    "stage": "proc",
-   "at": "2026-12-19 23:26:53",
+   "at": "2026-12-20 00:01:47",
    "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-SP-048",
-   "stage": "proc",
-   "at": "2026-12-19 00:30:50",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-BO-036",
-   "stage": "proc",
-   "at": "2026-12-19 23:37:50",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-BO-035",
-   "stage": "proc",
-   "at": "2026-12-19 00:35:08",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-PE-041",
-   "stage": "proc",
-   "at": "2026-12-19 00:30:36",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-DG-042",
-   "stage": "proc",
-   "at": "2026-12-19 23:51:39",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-DG-041",
-   "stage": "proc",
-   "at": "2026-12-19 00:26:55",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-PE-041",
-   "stage": "boss",
-   "at": "2026-12-19 03:38:47",
-   "src": "결재 커밋 시각"
-  },
-  {
-   "code": "aroma-dg041-1219",
-   "stage": "boss",
-   "at": "2026-12-19 03:39:36",
-   "src": "결재 커밋 시각"
-  },
-  {
-   "code": "aroma-bo035-1219",
-   "stage": "boss",
-   "at": "2026-12-19 03:40:37",
-   "src": "결재 커밋 시각"
-  },
-  {
-   "code": "AM-SP-048",
-   "stage": "boss",
-   "at": "2026-12-19 03:41:56",
-   "src": "결재 커밋 시각"
-  },
-  {
-   "code": "aroma-daily-1219",
-   "stage": "boss",
-   "at": "2026-12-19 18:04:56",
-   "src": "결재 커밋 시각"
-  },
-  {
-   "code": "AM-PE-041",
-   "stage": "naver",
-   "at": "",
-   "src": "db.json published(날짜만)"
-  },
-  {
-   "code": "AM-DG-041",
-   "stage": "naver",
-   "at": "",
-   "src": "db.json published(날짜만)"
-  },
-  {
-   "code": "AM-BO-035",
-   "stage": "naver",
-   "at": "",
-   "src": "db.json published(날짜만)"
-  },
-  {
-   "code": "AM-SP-048",
-   "stage": "naver",
-   "at": "",
-   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1750,7 +1647,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-19 23:59:23",
+     "chip": "2026-12-20 00:01:24",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1769,25 +1666,25 @@
      "head": "IDAERI_STALL",
      "lvl": "ok",
      "chip": "2026-12-19 21:50",
-     "sub": "요청 → 이행(30분)·활동 공백(09~23시 중 3시간 · 열린 요청 STALL 이 없을 때만 1회) · 출처 idaeri_idle_at(공백 알림만) · 오늘 4회 · 열린 요청 0건"
+     "sub": "요청 → 이행(30분)·활동 공백(09~23시 중 3시간 · 열린 요청 STALL 이 없을 때만 1회) · 출처 idaeri_idle_at(공백 알림만) · 오늘 0회 · 열린 요청 0건"
     },
     {
      "head": "TOWER_OWED",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "이대리 🙋·⏸ → 이부장(15분 안에 처리 기록이 없으면 · 같은 건 30분 간격 재알림) · 출처 tick owed(aroma 건) · aroma 건은 울린 적 없음 — 장부에 미처리 aroma 건 없음 · 오늘 88회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)"
+     "sub": "이대리 🙋·⏸ → 이부장(15분 안에 처리 기록이 없으면 · 같은 건 30분 간격 재알림) · 출처 tick owed(aroma 건) · aroma 건은 울린 적 없음 — 장부에 미처리 aroma 건 없음"
     },
     {
      "head": "ASIDE_ALERT",
      "lvl": "ok",
      "chip": "2026-12-19 18:50:20",
-     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 59회 · 횟수는 전체 세션"
+     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 0회 · 횟수는 전체 세션"
     },
     {
      "head": "ROUTINE_DONE",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "루틴10 → CP · 출처 시각 저장 없음(루틴10 꺼짐은 설계도 기재) · 오늘 7회 · 횟수는 lifeinfo 루틴 전체"
+     "sub": "루틴10 → CP · 출처 시각 저장 없음(루틴10 꺼짐은 설계도 기재) · 오늘 0회 · 횟수는 lifeinfo 루틴 전체"
     },
     {
      "head": "aromapv 자동 동기",
