@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 18:16:18",
+ "at": "2026-12-19 18:18:26",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,7 +9,7 @@
    {
     "code": "A1-36",
     "title": "⏳ 자정 발행 예정 · 2027 산림복지서비스이용권 상반기 신청 —",
-    "min": 12,
+    "min": 14,
     "lvl": "ok"
    }
   ],
@@ -18,20 +18,19 @@
     "code": "A1-35",
     "title": "지방 국립대 등록금 전액, 2027 신입생 1월 7일까",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-19",
@@ -888,7 +887,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "🚀 B4-53 발행 — 현금영수증 의무발급 2027, 하숙비·",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -897,7 +896,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7203,
+   "last_min": 7206,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -940,7 +939,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "🚀 B4-53 발행 — 현금영수증 의무발급 2027, 하숙비·",
    "lvl": "ok"
   },
@@ -948,7 +947,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 97,
+   "last_min": 99,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -956,7 +955,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7203,
+   "last_min": 7206,
    "cur": "",
    "lvl": "ok"
   },
@@ -964,7 +963,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 10,
+   "last_min": 12,
    "cur": "aroma-daily-1219 사장님 승인 확인(watch.j",
    "lvl": "ok"
   },
@@ -1369,6 +1368,13 @@
      "who": "lee"
     },
     {
+     "code": "A1-35",
+     "title": "지방 국립대 등록금 전액, 2027 신입생 1월 7일까",
+     "url": "https://www.instagram.com/magsori8975/p/DhH_BSmEdmq/",
+     "at": "2026-12-19",
+     "who": ""
+    },
+    {
      "code": "A2-58",
      "title": "아동수당 소급, 60일 넘겼다면 심의가 갈림길 (202",
      "url": "https://www.instagram.com/p/DhD5I9YEzzu/",
@@ -1474,12 +1480,7 @@
      "who": ""
     }
    ],
-   "wait": [
-    {
-     "code": "A1-35",
-     "title": "지방 국립대 등록금 전액, 2027 신입생 1월 7일까"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -1811,6 +1812,13 @@
    "src": "결재 도장"
   },
   {
+   "code": "A1-35",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": ""
+  },
+  {
    "code": "D3-24",
    "stage": "threads",
    "at": "",
@@ -2068,12 +2076,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 5,
-  "stale": 2,
+  "ok": 4,
+  "stale": 3,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-19 18:09:45",
-  "age_min": 6
+  "at": "2026-12-19 18:18:33",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
