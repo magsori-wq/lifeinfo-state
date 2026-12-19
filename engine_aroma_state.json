@@ -1,23 +1,7 @@
 {
- "at": "2026-12-20 05:17:21",
+ "at": "2026-12-20 05:20:04",
  "errors": [],
  "rows": [
-  {
-   "code": "AM-DG-042",
-   "approvals": [
-    {
-     "id": "aroma-am-dg-042-approve-1220",
-     "state": "done",
-     "kind": "approve",
-     "at": "2026-12-20"
-    }
-   ],
-   "title": "seg1",
-   "last_file_at": "2026-12-20 05:04",
-   "stage": "approved",
-   "label": "승인됨(게시 전)",
-   "detail": "watch done + 커밋 8ba247234"
-  },
   {
    "code": "AM-PE-042",
    "approvals": [
@@ -71,6 +55,22 @@
    "detail": "2026-12-20"
   },
   {
+   "code": "AM-DG-042",
+   "approvals": [
+    {
+     "id": "aroma-am-dg-042-approve-1220",
+     "state": "done",
+     "kind": "approve",
+     "at": "2026-12-20"
+    }
+   ],
+   "title": "유튜브 프리미엄 라이트 차이, 월 6,400원 아끼면 광고는 어디서 남을까",
+   "last_file_at": "2026-12-20 05:04",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-20"
+  },
+  {
    "code": "AM-SP-049",
    "approvals": [
     {
@@ -119,25 +119,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-19"
-  },
-  {
-   "code": "AM-SP-048",
-   "approvals": [
-    {
-     "id": "aroma-am-sp-048-approve-1219",
-     "state": "done",
-     "kind": "approve",
-     "at": "2026-12-19"
-    }
-   ],
-   "title": "V리그 순위 지금 1위는 어디? 남자부 승점 1점 차, 여자부 2·3위 동률",
-   "last_file_at": "2026-12-20 04:51",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-19"
   }
  ],
- "published_total": 164,
+ "published_total": 165,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -156,10 +140,10 @@
    ],
    [
     "디지털 콘텐츠·여가",
-    2
+    3
    ]
   ],
-  "total": 10
+  "total": 11
  },
  "share": {
   "state": "active",
@@ -439,7 +423,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-20 05:17:06",
+   "last_at": "2026-12-20 05:19:35",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -449,7 +433,7 @@
    "name": "AROMA_PUBLISH_STALL",
    "node": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖)",
    "last_at": "",
-   "src": "시각 저장 없음(진행 중 3건)",
+   "src": "시각 저장 없음(진행 중 2건)",
    "today_n": 0,
    "note": "",
    "at_node": "pub"
@@ -478,7 +462,7 @@
    "last_at": "",
    "src": "tick owed(aroma 건)",
    "today_n": null,
-   "note": "aroma 건은 울린 적 없음 — 장부에 미처리 aroma 건 없음 · 오늘 1회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)",
+   "note": "aroma 건은 울린 적 없음 — 장부에 미처리 aroma 건 없음 · 오늘 2회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)",
    "at_node": ""
   },
   {
@@ -486,7 +470,7 @@
    "node": "이대리 🙋·⏸·👤 → 이부장 즉시",
    "last_at": "2026-12-20 04:52:23",
    "src": "now_log(bid=aroma)",
-   "today_n": 7,
+   "today_n": 8,
    "note": "횟수는 전체 세션",
    "at_node": ""
   },
@@ -513,7 +497,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 12,
+  "last_min": 14,
   "cur": "[이부장 접수 05:05] 05:00 SP-048 박스 게시·",
   "lvl": "ok"
  },
@@ -525,15 +509,9 @@
   "deploy": [],
   "publish": [
    {
-    "code": "AM-DG-042",
-    "title": "seg1",
-    "min": 27,
-    "lvl": "ok"
-   },
-   {
     "code": "AM-PE-042",
     "title": "2027시상식일정",
-    "min": 20,
+    "min": 22,
     "lvl": "ok"
    }
   ],
@@ -626,6 +604,11 @@
      "code": "AM-SP-049",
      "title": "프리미어리그 박싱데이 한국시간, 26일은 1경기뿐 나머지 9경기는 27·28일",
      "url": "https://blog.naver.com/aroma-mag/224523471250"
+    },
+    {
+     "code": "AM-DG-042",
+     "title": "유튜브 프리미엄 라이트 차이, 월 6,400원 아끼면 광고는 어디서 남을까",
+     "url": "https://blog.naver.com/aroma-mag/224523472881"
     },
     {
      "code": "AM-PE-041",
@@ -1440,9 +1423,6 @@
    ],
    "wait": [
     {
-     "code": "AM-DG-042"
-    },
-    {
      "code": "AM-PE-042"
     }
    ]
@@ -1457,8 +1437,8 @@
  },
  "kpi": {
   "today": "2026-12-20",
-  "done_today": 2,
-  "published_today": 2,
+  "done_today": 3,
+  "published_today": 3,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1483,7 +1463,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 12,
+   "last_min": 14,
    "cur": "[이부장 접수 05:05] 05:00 SP-048 박스 게시·",
    "lvl": "ok"
   },
@@ -1498,7 +1478,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 12,
+   "last_min": 14,
    "cur": "[이부장 접수 05:05] 05:00 SP-048 박스 게시·",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1545,7 +1525,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 2편 · 파일이 움직인 글 5편",
+   "made": "오늘 새 글 게시 3편 · 파일이 움직인 글 5편",
    "codes": [
     "AM-BO-036",
     "AM-DG-042",
@@ -1559,12 +1539,6 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-SP-048",
-   "stage": "proc",
-   "at": "2026-12-20 04:51:14",
-   "src": "파일 수정 시각"
-  },
-  {
    "code": "AM-DG-042",
    "stage": "proc",
    "at": "2026-12-20 00:04:38",
@@ -1577,15 +1551,21 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-BO-036",
+   "code": "AM-SP-048",
    "stage": "proc",
-   "at": "2026-12-20 00:04:32",
+   "at": "2026-12-20 04:51:14",
    "src": "파일 수정 시각"
   },
   {
    "code": "AM-PE-042",
    "stage": "proc",
    "at": "2026-12-20 00:09:43",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-036",
+   "stage": "proc",
+   "at": "2026-12-20 00:04:32",
    "src": "파일 수정 시각"
   },
   {
@@ -1629,6 +1609,12 @@
    "stage": "naver",
    "at": "",
    "src": "db.json published(날짜만)"
+  },
+  {
+   "code": "AM-DG-042",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1637,7 +1623,7 @@
  "room_extra": [
   {
    "title": "📊 카테고리 4개 · 최근 14일 게시",
-   "sub": "합계 10편 · 일률분배 몫 2.5편",
+   "sub": "합계 11편 · 일률분배 몫 2.8편",
    "rows": [
     {
      "head": "방송·OTT",
@@ -1653,7 +1639,7 @@
     },
     {
      "head": "디지털 콘텐츠·여가",
-     "chip": "2편"
+     "chip": "3편"
     }
    ]
   },
@@ -1664,14 +1650,14 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-20 05:17:06",
+     "chip": "2026-12-20 05:19:35",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
      "head": "AROMA_PUBLISH_STALL",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖) · 출처 시각 저장 없음(진행 중 3건) · 오늘 0회"
+     "sub": "승인 → 게시(승인 뒤 240분 넘게 게시 없으면 · 재알림 60분 · 72시간 뒤 포기 · 취침 중 보류 · update/rev 결재는 감시 밖) · 출처 시각 저장 없음(진행 중 2건) · 오늘 0회"
     },
     {
      "head": "AROMA_PUBLISH_RESOLVED",
@@ -1689,13 +1675,13 @@
      "head": "TOWER_OWED",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "이대리 🙋·⏸ → 이부장(15분 안에 처리 기록이 없으면 · 같은 건 30분 간격 재알림) · 출처 tick owed(aroma 건) · aroma 건은 울린 적 없음 — 장부에 미처리 aroma 건 없음 · 오늘 1회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)"
+     "sub": "이대리 🙋·⏸ → 이부장(15분 안에 처리 기록이 없으면 · 같은 건 30분 간격 재알림) · 출처 tick owed(aroma 건) · aroma 건은 울린 적 없음 — 장부에 미처리 aroma 건 없음 · 오늘 2회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)"
     },
     {
      "head": "ASIDE_ALERT",
      "lvl": "ok",
      "chip": "2026-12-20 04:52:23",
-     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 7회 · 횟수는 전체 세션"
+     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 8회 · 횟수는 전체 세션"
     },
     {
      "head": "ROUTINE_DONE",
@@ -1895,7 +1881,7 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 164편",
+   "title": "✅ 최근 게시 · 전체 165편",
    "empty": "게시 기록 없음",
    "rows": [
     {
@@ -1907,6 +1893,11 @@
      "head": "AM-SP-049",
      "chip": "2026-12-20",
      "sub": "프리미어리그 박싱데이 한국시간, 26일은 1경기뿐 나머지 9경기는 27·28일"
+    },
+    {
+     "head": "AM-DG-042",
+     "chip": "2026-12-20",
+     "sub": "유튜브 프리미엄 라이트 차이, 월 6,400원 아끼면 광고는 어디서 남을까"
     },
     {
      "head": "AM-PE-041",
@@ -1922,11 +1913,6 @@
      "head": "AM-BO-035",
      "chip": "2026-12-19",
      "sub": "드라마 시청률 순위, 전국 1위와 수도권 1위가 왜 다를까?"
-    },
-    {
-     "head": "AM-SP-048",
-     "chip": "2026-12-19",
-     "sub": "V리그 순위 지금 1위는 어디? 남자부 승점 1점 차, 여자부 2·3위 동률"
     }
    ]
   }

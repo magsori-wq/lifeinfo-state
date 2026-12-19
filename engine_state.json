@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20 05:17:06",
+ "at": "2026-12-20 05:19:47",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -920,7 +920,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 4,
+   "last_min": 0,
    "cur": "🚀 A1-36 발행 — 2027 산림복지서비스이용권 상반기 신",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -929,7 +929,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7864,
+   "last_min": 7867,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -967,7 +967,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 4,
+   "last_min": 0,
    "cur": "🚀 A1-36 발행 — 2027 산림복지서비스이용권 상반기 신",
    "lvl": "ok"
   },
@@ -975,7 +975,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -983,7 +983,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7864,
+   "last_min": 7867,
    "cur": "",
    "lvl": "ok"
   },
@@ -991,7 +991,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 12,
+   "last_min": 14,
    "cur": "[이부장 접수 05:05] 05:00 SP-048 박스 게시·",
    "lvl": "ok"
   },
@@ -1844,7 +1844,7 @@
   "bad": 0,
   "na": 0,
   "at": "2026-12-20 05:12:13",
-  "age_min": 4
+  "age_min": 7
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1959,11 +1959,11 @@
  "fired": [
   {
    "day": "2026-12-20",
-   "total": 34,
+   "total": 37,
    "kinds": [
     [
      "ASIDE_ALERT",
-     7
+     8
     ],
     [
      "BOSS_APPROVAL",
@@ -1986,11 +1986,11 @@
      2
     ],
     [
-     "CODE_UNVERIFIED",
-     1
+     "TOWER_OWED",
+     2
     ],
     [
-     "CONFIRM_BACKLOG",
+     "ASIDE_DRAFT",
      1
     ]
    ]
