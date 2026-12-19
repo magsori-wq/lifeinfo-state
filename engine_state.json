@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20 05:31:05",
+ "at": "2026-12-20 05:33:43",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,20 +11,19 @@
     "code": "A1-36",
     "title": "2027 산림복지서비스이용권 상반기 신청 — 12월 8",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": ""
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-20",
@@ -920,7 +919,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "🚀 A1-36 발행 — 2027 산림복지서비스이용권 상반기 신",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -929,7 +928,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7878,
+   "last_min": 7881,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -967,7 +966,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "🚀 A1-36 발행 — 2027 산림복지서비스이용권 상반기 신",
    "lvl": "ok"
   },
@@ -975,7 +974,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 15,
+   "last_min": 0,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -983,7 +982,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7878,
+   "last_min": 7881,
    "cur": "",
    "lvl": "ok"
   },
@@ -991,7 +990,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 5,
+   "last_min": 8,
    "cur": "06:0x 12-20 새 글 4편 게시 완료·공개 검증(제목·",
    "lvl": "ok"
   },
@@ -1329,6 +1328,13 @@
   "insta": {
    "done": [
     {
+     "code": "A1-36",
+     "title": "2027 산림복지서비스이용권 상반기 신청 — 12월 8",
+     "url": "https://www.instagram.com/magsori8975/p/DhJMVxYkSYb/",
+     "at": "2026-12-20",
+     "who": ""
+    },
+    {
      "code": "A1-35",
      "title": "지방 국립대 등록금 전액, 2027 신입생 1월 7일까",
      "url": "https://www.instagram.com/magsori8975/p/DhH_BSmEdmq/",
@@ -1469,12 +1475,7 @@
      "who": ""
     }
    ],
-   "wait": [
-    {
-     "code": "A1-36",
-     "title": "2027 산림복지서비스이용권 상반기 신청 — 12월 8"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -1640,6 +1641,13 @@
    "at": "2026-12-20 05:28:35",
    "src": "now_log 게시 URL",
    "who": "lee"
+  },
+  {
+   "code": "A1-36",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": ""
   }
  ],
  "approvals": [],
@@ -1852,8 +1860,8 @@
   "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-20 05:29:44",
-  "age_min": 1
+  "at": "2026-12-20 05:33:46",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
