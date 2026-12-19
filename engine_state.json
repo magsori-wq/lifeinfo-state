@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 18:08:57",
+ "at": "2026-12-19 18:11:28",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,7 +9,7 @@
    {
     "code": "A1-36",
     "title": "⏳ 자정 발행 예정 · 2027 산림복지서비스이용권 상반기 신청 —",
-    "min": 5,
+    "min": 7,
     "lvl": "ok"
    }
   ],
@@ -897,7 +897,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7196,
+   "last_min": 7199,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -948,7 +948,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 90,
+   "last_min": 92,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -956,7 +956,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7196,
+   "last_min": 7199,
    "cur": "",
    "lvl": "ok"
   },
@@ -964,7 +964,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 2,
+   "last_min": 5,
    "cur": "aroma-daily-1219 사장님 승인 확인(watch.j",
    "lvl": "ok"
   },
@@ -2068,11 +2068,11 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 4,
-  "stale": 3,
+  "ok": 5,
+  "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-19 18:07:16",
+  "at": "2026-12-19 18:09:45",
   "age_min": 1
  },
  "design_signals": [
@@ -2188,15 +2188,15 @@
  "fired": [
   {
    "day": "2026-12-19",
-   "total": 368,
+   "total": 371,
    "kinds": [
     [
      "TOWER_OWED",
-     81
+     82
     ],
     [
      "ASIDE_ALERT",
-     51
+     52
     ],
     [
      "BOSS_APPROVAL",
