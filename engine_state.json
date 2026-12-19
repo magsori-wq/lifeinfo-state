@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 17:02:08",
+ "at": "2026-12-19 17:04:39",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -9,7 +9,7 @@
    {
     "code": "A1-35",
     "title": "지방 국립대 등록금 전액, 2027 신입생 1월 7일까",
-    "min": 8,
+    "min": 11,
     "lvl": "ok"
    }
   ],
@@ -832,7 +832,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 17,
+   "last_min": 19,
    "cur": "🚀 B4-53 발행 — 현금영수증 의무발급 2027, 하숙비·",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -841,7 +841,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7129,
+   "last_min": 7132,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -883,7 +883,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 17,
+   "last_min": 19,
    "cur": "🚀 B4-53 발행 — 현금영수증 의무발급 2027, 하숙비·",
    "lvl": "ok"
   },
@@ -891,7 +891,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 23,
+   "last_min": 25,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -899,7 +899,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7129,
+   "last_min": 7132,
    "cur": "",
    "lvl": "ok"
   },
@@ -907,7 +907,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 145,
+   "last_min": 147,
    "cur": "[이부장 접수 14:36] 14:25·14:34 이대리 정상 ",
    "lvl": "ok"
   },
@@ -1968,11 +1968,11 @@
  "reflect": {
   "state": "stale",
   "ok": 4,
-  "stale": 3,
+  "stale": 1,
   "bad": 0,
-  "na": 0,
-  "at": "2026-12-19 16:58:33",
-  "age_min": 3
+  "na": 2,
+  "at": "2026-12-19 03:24:17",
+  "age_min": 280
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2087,22 +2087,22 @@
  "fired": [
   {
    "day": "2026-12-19",
-   "total": 336,
+   "total": 338,
    "kinds": [
     [
      "TOWER_OWED",
-     75
+     76
     ],
     [
      "ASIDE_ALERT",
      45
     ],
     [
-     "BOSS_APPROVAL",
-     29
+     "CODE_UNVERIFIED",
+     30
     ],
     [
-     "CODE_UNVERIFIED",
+     "BOSS_APPROVAL",
      29
     ],
     [
