@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19 14:25:43",
+ "at": "2026-12-19 14:27:46",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,24 +11,23 @@
     "code": "B4-53",
     "title": "현금영수증 의무발급 2027, 하숙비·놀이방 10만 원",
     "left": [
-     "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
      "naver": true,
-     "insta": false,
+     "insta": true,
      "threads": false
     },
     "who": {
-     "naver": "lee"
+     "naver": "lee",
+     "insta": "lee"
     },
     "plan": {
-     "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-18",
-    "last_at": "2026-12-18",
+    "last_at": "2026-12-19",
     "lvl": "amber"
    }
   ],
@@ -767,7 +766,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 5,
+   "last_min": 7,
    "cur": "🚀 B4-53 발행 — 현금영수증 의무발급 2027, 하숙비·",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -776,7 +775,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6973,
+   "last_min": 6975,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -798,8 +797,9 @@
  "producers": [
   {
    "who": "이과장",
-   "made": "새 글 초안·발행 3편 · 개선 반영 0편",
+   "made": "새 글 초안·발행 4편 · 개선 반영 0편",
    "codes": [
+    "B4-53",
     "D3-24",
     "D5-39",
     "F4-54"
@@ -816,7 +816,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 6,
-   "last_min": 5,
+   "last_min": 7,
    "cur": "🚀 B4-53 발행 — 현금영수증 의무발급 2027, 하숙비·",
    "lvl": "ok"
   },
@@ -824,7 +824,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 16,
+   "last_min": 18,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -832,7 +832,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 6973,
+   "last_min": 6975,
    "cur": "",
    "lvl": "ok"
   },
@@ -840,7 +840,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "14:2x 정상 대기(막힌 것 없음): 오늘 4칸 4편 게시 ",
    "lvl": "ok"
   },
@@ -894,7 +894,7 @@
    "D5-39",
    "F4-54"
   ],
-  "published_today": 3,
+  "published_today": 4,
   "boss_wait": 11,
   "incidents_by_code": {
    "0": 0,
@@ -1204,6 +1204,13 @@
      "who": "lee"
     },
     {
+     "code": "B4-53",
+     "title": "현금영수증 의무발급 2027, 하숙비·놀이방 10만 원",
+     "url": "https://www.instagram.com/p/DhHki8mkYwi/",
+     "at": "2026-12-19",
+     "who": "lee"
+    },
+    {
      "code": "A2-58",
      "title": "아동수당 소급, 60일 넘겼다면 심의가 갈림길 (202",
      "url": "https://www.instagram.com/p/DhD5I9YEzzu/",
@@ -1309,12 +1316,7 @@
      "who": ""
     }
    ],
-   "wait": [
-    {
-     "code": "B4-53",
-     "title": "현금영수증 의무발급 2027, 하숙비·놀이방 10만 원"
-    }
-   ]
+   "wait": []
   },
   "threads": {
    "done": [
@@ -1576,6 +1578,13 @@
    "src": "topicprop 선별"
   },
   {
+   "code": "B4-53",
+   "stage": "insta",
+   "at": "",
+   "src": "DB osmu_at(날짜뿐)",
+   "who": "lee"
+  },
+  {
    "code": "D3-24",
    "stage": "threads",
    "at": "",
@@ -1822,13 +1831,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "bad",
-  "ok": 4,
-  "stale": 2,
-  "bad": 1,
+  "state": "stale",
+  "ok": 6,
+  "stale": 1,
+  "bad": 0,
   "na": 0,
-  "at": "2026-12-19 14:18:31",
-  "age_min": 7
+  "at": "2026-12-19 14:27:43",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
