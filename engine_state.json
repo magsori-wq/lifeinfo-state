@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20 05:26:43",
+ "at": "2026-12-20 05:28:46",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -11,24 +11,24 @@
     "code": "A1-36",
     "title": "2027 산림복지서비스이용권 상반기 신청 — 12월 8",
     "left": [
-     "네이버",
      "인스타",
      "쓰레드"
     ],
     "ch": {
      "blog": true,
-     "naver": false,
+     "naver": true,
      "insta": false,
      "threads": false
     },
-    "who": {},
+    "who": {
+     "naver": "lee"
+    },
     "plan": {
-     "naver": "lee",
      "insta": "lee",
      "threads": "lee"
     },
     "pub": "2026-12-20",
-    "last_at": "",
+    "last_at": "2026-12-20",
     "lvl": "amber"
    }
   ],
@@ -920,7 +920,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 7,
+   "last_min": 0,
    "cur": "🚀 A1-36 발행 — 2027 산림복지서비스이용권 상반기 신",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -929,7 +929,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7874,
+   "last_min": 7876,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -967,7 +967,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 7,
-   "last_min": 7,
+   "last_min": 0,
    "cur": "🚀 A1-36 발행 — 2027 산림복지서비스이용권 상반기 신",
    "lvl": "ok"
   },
@@ -975,7 +975,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 10,
+   "last_min": 12,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -983,7 +983,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 7874,
+   "last_min": 7876,
    "cur": "",
    "lvl": "ok"
   },
@@ -991,7 +991,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "06:0x 12-20 새 글 4편 게시 완료·공개 검증(제목·",
    "lvl": "ok"
   },
@@ -1177,6 +1177,13 @@
   "naver": {
    "done": [
     {
+     "code": "A1-36",
+     "title": "2027 산림복지서비스이용권 상반기 신청 — 12월 8",
+     "url": "https://blog.naver.com/magsori8975/224523475791",
+     "at": "2026-12-20",
+     "who": "lee"
+    },
+    {
      "code": "A1-35",
      "title": "지방 국립대 등록금 전액, 2027 신입생 1월 7일까",
      "url": "https://blog.naver.com/magsori8975/224522949038",
@@ -1317,12 +1324,7 @@
      "who": "lee"
     }
    ],
-   "wait": [
-    {
-     "code": "A1-36",
-     "title": "2027 산림복지서비스이용권 상반기 신청 — 12월 8"
-    }
-   ]
+   "wait": []
   },
   "insta": {
    "done": [
@@ -1631,6 +1633,13 @@
    "stage": "blog",
    "at": "2026-12-20 05:02:06",
    "src": "now_log 발행 완료"
+  },
+  {
+   "code": "A1-36",
+   "stage": "naver",
+   "at": "2026-12-20 05:28:35",
+   "src": "now_log 게시 URL",
+   "who": "lee"
   }
  ],
  "approvals": [],
@@ -1839,12 +1848,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 5,
-  "stale": 2,
+  "ok": 4,
+  "stale": 3,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-20 05:22:57",
-  "age_min": 3
+  "at": "2026-12-20 05:28:06",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
