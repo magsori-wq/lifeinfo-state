@@ -1,12 +1,12 @@
 {
- "at": "2026-12-20 16:52:02",
+ "at": "2026-12-20 16:54:20",
  "nodes": {
   "draft": [],
   "v0": [
    {
     "code": "H1-60",
     "title": "흑백요리사 시즌3 1월 5일 공개 — 이번엔 식당 4인",
-    "min": 1012,
+    "min": 1014,
     "lvl": "red"
    }
   ],
@@ -663,7 +663,7 @@
   {
    "p": 1,
    "what": "V0 지연 H1-60 흑백요리사 시즌3 1월 5일 공개 — 이번엔 식당 4인",
-   "min": 1012,
+   "min": 1014,
    "owner": "이부장"
   },
   {
@@ -1083,7 +1083,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 13,
-   "last_min": 6,
+   "last_min": -1,
    "cur": "🚀 B5-18 발행 — 비거주 1주택자 전세대출 1월 1일부터",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -1092,7 +1092,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 8559,
+   "last_min": 8562,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -1137,7 +1137,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 13,
-   "last_min": 6,
+   "last_min": -1,
    "cur": "🚀 B5-18 발행 — 비거주 1주택자 전세대출 1월 1일부터",
    "lvl": "ok"
   },
@@ -1145,7 +1145,7 @@
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 107,
+   "last_min": 109,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -1153,7 +1153,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 8559,
+   "last_min": 8562,
    "cur": "",
    "lvl": "ok"
   },
@@ -1161,7 +1161,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "[이부장 접수 16:50] 이대리 16:4x 대기 중 회신(진",
    "lvl": "ok"
   },
@@ -1674,6 +1674,13 @@
   "insta": {
    "done": [
     {
+     "code": "B5-18",
+     "title": "비거주 1주택자 전세대출 1월 1일부터 원칙 금지 — ",
+     "url": "https://www.instagram.com/magsori8975/p/DhKZ6XMJGR4/",
+     "at": "2026-12-20",
+     "who": ""
+    },
+    {
      "code": "D3-25",
      "title": "표준주택 공시가격 의견제출 1월 4일 마감 — 25만 ",
      "url": "https://www.instagram.com/magsori8975/p/DhKTzbzEbCY/",
@@ -1705,13 +1712,6 @@
      "code": "A1-36",
      "title": "2027 산림복지서비스이용권 상반기 신청 — 12월 8",
      "url": "https://www.instagram.com/magsori8975/p/DhJMVxYkSYb/",
-     "at": "2026-12-20",
-     "who": ""
-    },
-    {
-     "code": "B5-18",
-     "title": "비거주 1주택자 전세대출 1월 1일부터 원칙 금지 — ",
-     "url": "https://www.instagram.com/magsori8975/p/DhKZ6XMJGR4/",
      "at": "2026-12-20",
      "who": ""
     },
@@ -2351,6 +2351,13 @@
    "who": "lee"
   },
   {
+   "code": "B5-18",
+   "stage": "insta",
+   "at": "2026-12-20 16:52:44",
+   "src": "now_log 게시 URL",
+   "who": ""
+  },
+  {
    "code": "A1-36",
    "stage": "threads",
    "at": "",
@@ -2363,13 +2370,6 @@
    "at": "",
    "src": "DB osmu_at(날짜뿐)",
    "who": "lee"
-  },
-  {
-   "code": "B5-18",
-   "stage": "insta",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": ""
   },
   {
    "code": "B5-43",
@@ -2694,11 +2694,11 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 4,
-  "stale": 3,
+  "ok": 5,
+  "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-20 16:51:38",
+  "at": "2026-12-20 16:53:21",
   "age_min": 0
  },
  "design_signals": [
