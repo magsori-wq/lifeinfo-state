@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21 04:23:46",
+ "at": "2026-12-21 04:26:24",
  "errors": [],
  "rows": [
   {
@@ -17,22 +17,6 @@
    "stage": "approved",
    "label": "승인됨(게시 전)",
    "detail": "watch done + 커밋 f3a0d3d91"
-  },
-  {
-   "code": "AM-DG-043",
-   "approvals": [
-    {
-     "id": "aroma-am-dg-043-approve-1221",
-     "state": "done",
-     "kind": "approve",
-     "at": "2026-12-21"
-    }
-   ],
-   "title": "seg1",
-   "last_file_at": "2026-12-21 04:21",
-   "stage": "approved",
-   "label": "승인됨(게시 전)",
-   "detail": "watch done + 커밋 5e2c91ae6"
   },
   {
    "code": "AM-PE-043",
@@ -70,6 +54,22 @@
   }
  ],
  "recent_published": [
+  {
+   "code": "AM-DG-043",
+   "approvals": [
+    {
+     "id": "aroma-am-dg-043-approve-1221",
+     "state": "done",
+     "kind": "approve",
+     "at": "2026-12-21"
+    }
+   ],
+   "title": "카카오톡 조용히 업데이트, 프로필 바꿔도 친구 소식에 안 뜰까",
+   "last_file_at": "2026-12-21 04:21",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-21"
+  },
   {
    "code": "AM-SP-050",
    "approvals": [
@@ -149,18 +149,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-20"
-  },
-  {
-   "code": "AM-BO-035",
-   "approvals": [],
-   "title": "드라마 시청률 순위, 전국 1위와 수도권 1위가 왜 다를까?",
-   "last_file_at": "2026-12-19 03:41",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-19"
   }
  ],
- "published_total": 167,
+ "published_total": 168,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -179,10 +170,10 @@
    ],
    [
     "디지털 콘텐츠·여가",
-    3
+    4
    ]
   ],
-  "total": 13
+  "total": 14
  },
  "share": {
   "state": "active",
@@ -536,7 +527,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 0,
+  "last_min": 2,
   "cur": "[이부장 접수 04:23] 이대리 04:20 SP-050 네이",
   "lvl": "ok"
  },
@@ -550,19 +541,13 @@
    {
     "code": "AM-BO-037",
     "title": "seg1",
-    "min": 15,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-DG-043",
-    "title": "seg1",
     "min": 17,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-043",
     "title": "개봉4일한회당관객",
-    "min": 16,
+    "min": 18,
     "lvl": "ok"
    }
   ],
@@ -650,6 +635,11 @@
      "code": "AM-SP-050",
      "title": "2027 프로야구 개막전, 두산·롯데·NC·한화·키움 첫 홈경기는 언제일까?",
      "url": "https://blog.naver.com/aroma-mag/224524507901"
+    },
+    {
+     "code": "AM-DG-043",
+     "title": "카카오톡 조용히 업데이트, 프로필 바꿔도 친구 소식에 안 뜰까",
+     "url": "https://blog.naver.com/aroma-mag/224524509207"
     },
     {
      "code": "AM-BO-036",
@@ -1487,9 +1477,6 @@
      "code": "AM-BO-037"
     },
     {
-     "code": "AM-DG-043"
-    },
-    {
      "code": "AM-PE-043"
     }
    ]
@@ -1504,8 +1491,8 @@
  },
  "kpi": {
   "today": "2026-12-21",
-  "done_today": 1,
-  "published_today": 1,
+  "done_today": 2,
+  "published_today": 2,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1530,7 +1517,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "[이부장 접수 04:23] 이대리 04:20 SP-050 네이",
    "lvl": "ok"
   },
@@ -1545,7 +1532,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 0,
+   "last_min": 2,
    "cur": "[이부장 접수 04:23] 이대리 04:20 SP-050 네이",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1592,7 +1579,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 1편 · 파일이 움직인 글 2편",
+   "made": "오늘 새 글 게시 2편 · 파일이 움직인 글 2편",
    "codes": [
     "AM-DG-043",
     "AM-SP-050"
@@ -1649,6 +1636,12 @@
    "stage": "naver",
    "at": "",
    "src": "db.json published(날짜만)"
+  },
+  {
+   "code": "AM-DG-043",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1657,7 +1650,7 @@
  "room_extra": [
   {
    "title": "📊 카테고리 4개 · 최근 14일 게시",
-   "sub": "합계 13편 · 일률분배 몫 3.2편",
+   "sub": "합계 14편 · 일률분배 몫 3.5편",
    "rows": [
     {
      "head": "방송·OTT",
@@ -1673,7 +1666,7 @@
     },
     {
      "head": "디지털 콘텐츠·여가",
-     "chip": "3편"
+     "chip": "4편"
     }
    ]
   },
@@ -1915,13 +1908,18 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 167편",
+   "title": "✅ 최근 게시 · 전체 168편",
    "empty": "게시 기록 없음",
    "rows": [
     {
      "head": "AM-SP-050",
      "chip": "2026-12-21",
      "sub": "2027 프로야구 개막전, 두산·롯데·NC·한화·키움 첫 홈경기는 언제일까?"
+    },
+    {
+     "head": "AM-DG-043",
+     "chip": "2026-12-21",
+     "sub": "카카오톡 조용히 업데이트, 프로필 바꿔도 친구 소식에 안 뜰까"
     },
     {
      "head": "AM-BO-036",
@@ -1942,11 +1940,6 @@
      "head": "AM-PE-042",
      "chip": "2026-12-20",
      "sub": "2027 시상식 일정, 1월에 한국에서 열리는 곳은 어디?"
-    },
-    {
-     "head": "AM-PE-041",
-     "chip": "2026-12-19",
-     "sub": "박스오피스 순위, 관객 7~9위 세 영화는 왜 매출 순위가 뒤집혔을까?"
     }
    ]
   }
