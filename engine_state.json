@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20 14:06:53",
+ "at": "2026-12-20 14:11:18",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -972,8 +972,8 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 11,
-   "last_min": 8,
-   "cur": "✍️ A3-25 초안 — 청년 생애 첫 연금보험료 지원 — 2",
+   "last_min": -1,
+   "cur": "✍️ D3-25 초안 — 표준주택·표준지 공시가격(안) 의견 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
   },
@@ -981,7 +981,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 8394,
+   "last_min": 8398,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -1022,15 +1022,15 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 11,
-   "last_min": 8,
-   "cur": "✍️ A3-25 초안 — 청년 생애 첫 연금보험료 지원 — 2",
+   "last_min": -1,
+   "cur": "✍️ D3-25 초안 — 표준주택·표준지 공시가격(안) 의견 ",
    "lvl": "ok"
   },
   {
    "who": "3.세션",
    "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 112,
+   "last_min": 116,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -1038,7 +1038,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 8394,
+   "last_min": 8398,
    "cur": "",
    "lvl": "ok"
   },
@@ -1046,7 +1046,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 38,
+   "last_min": 42,
    "cur": "[이부장 접수 13:28] 이대리 13:27 대기 보고 접수(",
    "lvl": "ok"
   },
@@ -1336,6 +1336,13 @@
   "naver": {
    "done": [
     {
+     "code": "D1-37",
+     "title": "병역판정검사 본인선택, 1월 7일 10시 2008년생 ",
+     "url": "https://blog.naver.com/magsori8975/224523801152",
+     "at": "2026-12-20",
+     "who": "lee"
+    },
+    {
      "code": "B5-43",
      "title": "삼성전자 배당 기준일 12월 31일 휴장 — 12월 2",
      "url": "https://blog.naver.com/magsori8975/224523822051",
@@ -1353,13 +1360,6 @@
      "code": "A1-36",
      "title": "2027 산림복지서비스이용권 상반기 신청 — 12월 8",
      "url": "https://blog.naver.com/magsori8975/224523475791",
-     "at": "2026-12-20",
-     "who": "lee"
-    },
-    {
-     "code": "D1-37",
-     "title": "병역판정검사 본인선택, 1월 7일 10시 2008년생 ",
-     "url": "https://blog.naver.com/magsori8975/224523801152",
      "at": "2026-12-20",
      "who": "lee"
     },
@@ -1682,6 +1682,13 @@
   "threads": {
    "done": [
     {
+     "code": "D1-37",
+     "title": "병역판정검사 본인선택, 1월 7일 10시 2008년생 ",
+     "url": "https://www.threads.com/@magsori8975/post/DhKDso1AS5d",
+     "at": "2026-12-20",
+     "who": "lee"
+    },
+    {
      "code": "A1-36",
      "title": "2027 산림복지서비스이용권 상반기 신청 — 12월 8",
      "url": "https://www.threads.com/@magsori8975/post/DhJM9Q0Euml",
@@ -1699,13 +1706,6 @@
      "code": "B5-43",
      "title": "삼성전자 배당 기준일 12월 31일 휴장 — 12월 2",
      "url": "https://www.threads.com/@magsori8975/post/DhKGb18AQaK",
-     "at": "2026-12-20",
-     "who": "lee"
-    },
-    {
-     "code": "D1-37",
-     "title": "병역판정검사 본인선택, 1월 7일 10시 2008년생 ",
-     "url": "https://www.threads.com/@magsori8975/post/DhKDso1AS5d",
      "at": "2026-12-20",
      "who": "lee"
     },
@@ -2078,6 +2078,20 @@
    "who": "lee"
   },
   {
+   "code": "D1-37",
+   "stage": "naver",
+   "at": "2026-12-20 14:07:10",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
+   "code": "D1-37",
+   "stage": "threads",
+   "at": "2026-12-20 14:07:10",
+   "src": "now_log 게시 URL",
+   "who": "lee"
+  },
+  {
    "code": "A1-36",
    "stage": "threads",
    "at": "",
@@ -2093,20 +2107,6 @@
   },
   {
    "code": "B5-43",
-   "stage": "threads",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": "lee"
-  },
-  {
-   "code": "D1-37",
-   "stage": "naver",
-   "at": "",
-   "src": "DB osmu_at(날짜뿐)",
-   "who": "lee"
-  },
-  {
-   "code": "D1-37",
    "stage": "threads",
    "at": "",
    "src": "DB osmu_at(날짜뿐)",
@@ -2423,8 +2423,8 @@
   "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-20 14:04:37",
-  "age_min": 2
+  "at": "2026-12-20 14:09:58",
+  "age_min": 1
  },
  "design_signals": [
   "ALERT_CLASS",
