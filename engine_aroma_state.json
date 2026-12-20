@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21 04:19:02",
+ "at": "2026-12-21 04:21:09",
  "errors": [],
  "rows": [
   {
@@ -49,22 +49,6 @@
    "stage": "approved",
    "label": "승인됨(게시 전)",
    "detail": "watch done + 커밋 b7b940294"
-  },
-  {
-   "code": "AM-SP-050",
-   "approvals": [
-    {
-     "id": "aroma-am-sp-050-approve-1221",
-     "state": "done",
-     "kind": "approve",
-     "at": "2026-12-21"
-    }
-   ],
-   "title": "seg1",
-   "last_file_at": "2026-12-21 04:12",
-   "stage": "approved",
-   "label": "승인됨(게시 전)",
-   "detail": "watch done + 커밋 f325bfdd7"
   }
  ],
  "old_inflight": [],
@@ -86,6 +70,22 @@
   }
  ],
  "recent_published": [
+  {
+   "code": "AM-SP-050",
+   "approvals": [
+    {
+     "id": "aroma-am-sp-050-approve-1221",
+     "state": "done",
+     "kind": "approve",
+     "at": "2026-12-21"
+    }
+   ],
+   "title": "2027 프로야구 개막전, 두산·롯데·NC·한화·키움 첫 홈경기는 언제일까?",
+   "last_file_at": "2026-12-21 04:12",
+   "stage": "published",
+   "label": "게시됨",
+   "detail": "2026-12-21"
+  },
   {
    "code": "AM-BO-036",
    "approvals": [
@@ -158,18 +158,9 @@
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-19"
-  },
-  {
-   "code": "AM-DG-041",
-   "approvals": [],
-   "title": "제미나이 유료 무료 차이, 월 7,500원이면 한도가 2배가 될까",
-   "last_file_at": "2026-12-19 03:41",
-   "stage": "published",
-   "label": "게시됨",
-   "detail": "2026-12-19"
   }
  ],
- "published_total": 166,
+ "published_total": 167,
  "rev_wait": [],
  "cats": {
   "window": 14,
@@ -184,14 +175,14 @@
    ],
    [
     "스포츠",
-    3
+    4
    ],
    [
     "디지털 콘텐츠·여가",
     3
    ]
   ],
-  "total": 12
+  "total": 13
  },
  "share": {
   "state": "active",
@@ -543,10 +534,10 @@
  ],
  "unit": {
   "who": "이대리",
-  "state": "현장(진행)",
+  "state": "대기(보고 완료·다음 지시 기다림)",
   "jobs": 0,
-  "last_min": 2,
-  "cur": "[이부장 접수 04:16] 이대리 04:0x ⏸대기 접수 — ",
+  "last_min": 0,
+  "cur": "04:3x 12-21 SP-050 게시 완료 https://b",
   "lvl": "ok"
  },
  "open_requests": [],
@@ -559,25 +550,19 @@
    {
     "code": "AM-BO-037",
     "title": "seg1",
-    "min": 10,
+    "min": 12,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-043",
     "title": "카카오톡업데이트조용히",
-    "min": 12,
+    "min": 14,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-043",
     "title": "개봉4일한회당관객",
-    "min": 11,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-SP-050",
-    "title": "seg1",
-    "min": 14,
+    "min": 13,
     "lvl": "ok"
    }
   ],
@@ -661,6 +646,11 @@
   },
   "naver": {
    "done": [
+    {
+     "code": "AM-SP-050",
+     "title": "2027 프로야구 개막전, 두산·롯데·NC·한화·키움 첫 홈경기는 언제일까?",
+     "url": "https://blog.naver.com/aroma-mag/224524507901"
+    },
     {
      "code": "AM-BO-036",
      "title": "문무 결방 12월 26일, 신의 구슬 재방송 편성표는 그대로일까?",
@@ -1501,9 +1491,6 @@
     },
     {
      "code": "AM-PE-043"
-    },
-    {
-     "code": "AM-SP-050"
     }
    ]
   }
@@ -1517,8 +1504,8 @@
  },
  "kpi": {
   "today": "2026-12-21",
-  "done_today": 0,
-  "published_today": 0,
+  "done_today": 1,
+  "published_today": 1,
   "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
@@ -1541,10 +1528,10 @@
  "units": [
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 2,
-   "cur": "[이부장 접수 04:16] 이대리 04:0x ⏸대기 접수 — ",
+   "last_min": 0,
+   "cur": "04:3x 12-21 SP-050 게시 완료 https://b",
    "lvl": "ok"
   },
   {
@@ -1556,10 +1543,10 @@
  "drivers": [
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 2,
-   "cur": "[이부장 접수 04:16] 이대리 04:0x ⏸대기 접수 — ",
+   "last_min": 0,
+   "cur": "04:3x 12-21 SP-050 게시 완료 https://b",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
   },
@@ -1605,7 +1592,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 1편",
+   "made": "오늘 새 글 게시 1편 · 파일이 움직인 글 1편",
    "codes": [
     "AM-SP-050"
    ]
@@ -1649,6 +1636,12 @@
    "stage": "boss",
    "at": "2026-12-21 04:08:33",
    "src": "결재 커밋 시각"
+  },
+  {
+   "code": "AM-SP-050",
+   "stage": "naver",
+   "at": "",
+   "src": "db.json published(날짜만)"
   }
  ],
  "incidents": [],
@@ -1657,7 +1650,7 @@
  "room_extra": [
   {
    "title": "📊 카테고리 4개 · 최근 14일 게시",
-   "sub": "합계 12편 · 일률분배 몫 3.0편",
+   "sub": "합계 13편 · 일률분배 몫 3.2편",
    "rows": [
     {
      "head": "방송·OTT",
@@ -1669,7 +1662,7 @@
     },
     {
      "head": "스포츠",
-     "chip": "3편"
+     "chip": "4편"
     },
     {
      "head": "디지털 콘텐츠·여가",
@@ -1915,9 +1908,14 @@
    ]
   },
   {
-   "title": "✅ 최근 게시 · 전체 166편",
+   "title": "✅ 최근 게시 · 전체 167편",
    "empty": "게시 기록 없음",
    "rows": [
+    {
+     "head": "AM-SP-050",
+     "chip": "2026-12-21",
+     "sub": "2027 프로야구 개막전, 두산·롯데·NC·한화·키움 첫 홈경기는 언제일까?"
+    },
     {
      "head": "AM-BO-036",
      "chip": "2026-12-20",
@@ -1942,11 +1940,6 @@
      "head": "AM-PE-041",
      "chip": "2026-12-19",
      "sub": "박스오피스 순위, 관객 7~9위 세 영화는 왜 매출 순위가 뒤집혔을까?"
-    },
-    {
-     "head": "AM-DG-041",
-     "chip": "2026-12-19",
-     "sub": "제미나이 유료 무료 차이, 월 7,500원이면 한도가 2배가 될까"
     }
    ]
   }
