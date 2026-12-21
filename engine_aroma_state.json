@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21 13:34:27",
+ "at": "2026-12-21 13:36:34",
  "errors": [],
  "rows": [
   {
@@ -12,8 +12,8 @@
      "at": "2026-12-21"
     }
    ],
-   "title": "개봉4일한회당관객",
-   "last_file_at": "2026-12-21 04:34",
+   "title": "seg1",
+   "last_file_at": "2026-12-21 13:36",
    "stage": "approved",
    "label": "승인됨(게시 전)",
    "detail": "watch done + 커밋 b7b940294"
@@ -437,7 +437,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-21 13:34:13",
+   "last_at": "2026-12-21 13:36:15",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -511,7 +511,7 @@
   "who": "이대리",
   "state": "대기",
   "jobs": 0,
-  "last_min": 42,
+  "last_min": 44,
   "cur": "이부장 ack rf0cbbb — 확인: 개정판 카드는 사장님 ",
   "lvl": "ok"
  },
@@ -524,8 +524,8 @@
   "publish": [
    {
     "code": "AM-PE-043",
-    "title": "개봉4일한회당관객",
-    "min": 566,
+    "title": "seg1",
+    "min": 569,
     "lvl": "amber"
    }
   ],
@@ -1473,7 +1473,7 @@
   "today": "2026-12-21",
   "done_today": 3,
   "published_today": 3,
-  "boss_wait": 1,
+  "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1497,7 +1497,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 42,
+   "last_min": 44,
    "cur": "이부장 ack rf0cbbb — 확인: 개정판 카드는 사장님 ",
    "lvl": "ok"
   },
@@ -1512,7 +1512,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 42,
+   "last_min": 44,
    "cur": "이부장 ack rf0cbbb — 확인: 개정판 카드는 사장님 ",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1533,7 +1533,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 1건"
+   "state": "대기"
   }
  ],
  "suppliers": [
@@ -1541,7 +1541,7 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "04:34",
+   "at": "13:36",
    "today": 4,
    "lvl": "ok",
    "order": null,
@@ -1568,21 +1568,19 @@
    ]
   }
  ],
- "approvals": [
-  {
-   "kind": "aroma",
-   "id": "aroma-am-pe-043r-approve-1221",
-   "what": "【권고】AM-PE-043 개정판(v2) 어벤져스 둠스데이 관객수 278만, 듄3 55만, 한 회당 관객은 몇 명? 승인(공연·연예·홈판형) 【왜",
-   "by": "이대리",
-   "waited": ""
-  }
- ],
+ "approvals": [],
  "edits": [],
  "today_events": [
   {
    "code": "AM-DG-043",
    "stage": "proc",
    "at": "2026-12-21 04:21:37",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-PE-043",
+   "stage": "proc",
+   "at": "2026-12-21 04:33:34",
    "src": "파일 수정 시각"
   },
   {
@@ -1595,12 +1593,6 @@
    "code": "AM-SP-050",
    "stage": "proc",
    "at": "2026-12-21 04:12:00",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-PE-043",
-   "stage": "proc",
-   "at": "2026-12-21 04:33:34",
    "src": "파일 수정 시각"
   },
   {
@@ -1631,6 +1623,12 @@
    "code": "AM-BO-037",
    "stage": "boss",
    "at": "2026-12-21 04:08:33",
+   "src": "결재 커밋 시각"
+  },
+  {
+   "code": "aroma-am-pe-043r-approve-1221",
+   "stage": "boss",
+   "at": "2026-12-21 13:36:34",
    "src": "결재 커밋 시각"
   },
   {
@@ -1685,7 +1683,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-21 13:34:13",
+     "chip": "2026-12-21 13:36:15",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
