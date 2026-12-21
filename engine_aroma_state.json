@@ -1,7 +1,41 @@
 {
- "at": "2026-12-21 23:38:40",
+ "at": "2026-12-21 23:41:06",
  "errors": [],
  "rows": [
+  {
+   "code": "AM-BO-038",
+   "approvals": [
+    {
+     "id": "aroma-am-bo-038-approve-1221",
+     "state": "todo",
+     "kind": "approve",
+     "at": "2026-12-21"
+    }
+   ],
+   "title": "크리스마스특선영화편성표",
+   "last_file_at": "2026-12-21 23:38",
+   "stage": "boss_wait",
+   "label": "결재 대기",
+   "detail": "aroma-am-bo-038-approve-1221",
+   "no_preview": false
+  },
+  {
+   "code": "AM-DG-044",
+   "approvals": [
+    {
+     "id": "aroma-am-dg-044-approve-1221",
+     "state": "todo",
+     "kind": "approve",
+     "at": "2026-12-21"
+    }
+   ],
+   "title": "스포티파이애플뮤직가격",
+   "last_file_at": "2026-12-21 23:38",
+   "stage": "boss_wait",
+   "label": "결재 대기",
+   "detail": "aroma-am-dg-044-approve-1221",
+   "no_preview": false
+  },
   {
    "code": "AM-PE-044",
    "approvals": [
@@ -20,19 +54,10 @@
    "no_preview": false
   },
   {
-   "code": "AM-BO-038",
+   "code": "AM-SP-051",
    "approvals": [],
-   "title": "크리스마스특선영화편성표",
-   "last_file_at": "2026-12-21 23:34",
-   "stage": "draft",
-   "label": "초안",
-   "detail": "1개 파일"
-  },
-  {
-   "code": "AM-DG-044",
-   "approvals": [],
-   "title": "스포티파이애플뮤직가격",
-   "last_file_at": "2026-12-21 23:36",
+   "title": "NBA크리스마스경기시간",
+   "last_file_at": "2026-12-21 23:39",
    "stage": "draft",
    "label": "초안",
    "detail": "1개 파일"
@@ -456,7 +481,7 @@
   {
    "name": "IDAERI_WAKE",
    "node": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외)",
-   "last_at": "2026-12-21 23:38:36",
+   "last_at": "2026-12-21 23:41:06",
    "src": ".idaeri_wake.json last_run",
    "today_n": null,
    "note": "",
@@ -519,10 +544,10 @@
   {
    "name": "aromapv 자동 동기",
    "node": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사)",
-   "last_at": "2026-12-21 23:36",
+   "last_at": "2026-12-21 23:39",
    "src": "webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다)",
    "today_n": null,
-   "note": "복사된 미리보기 220개",
+   "note": "복사된 미리보기 221개",
    "at_node": "boss"
   }
  ],
@@ -530,7 +555,7 @@
   "who": "이대리",
   "state": "대기(보고 완료·다음 지시 기다림)",
   "jobs": 0,
-  "last_min": 8,
+  "last_min": 10,
   "cur": "[이부장 접수 23:30] 이대리 23:29 수정 3건 반영 ",
   "lvl": "ok"
  },
@@ -538,14 +563,8 @@
  "nodes": {
   "draft": [
    {
-    "code": "AM-BO-038",
-    "title": "크리스마스특선영화편성표",
-    "min": 4,
-    "lvl": "ok"
-   },
-   {
-    "code": "AM-DG-044",
-    "title": "스포티파이애플뮤직가격",
+    "code": "AM-SP-051",
+    "title": "NBA크리스마스경기시간",
     "min": 2,
     "lvl": "ok"
    }
@@ -553,9 +572,21 @@
   "v0": [],
   "boss": [
    {
+    "code": "AM-BO-038",
+    "title": "크리스마스특선영화편성표",
+    "min": 3,
+    "lvl": "ok"
+   },
+   {
+    "code": "AM-DG-044",
+    "title": "스포티파이애플뮤직가격",
+    "min": 3,
+    "lvl": "ok"
+   },
+   {
     "code": "AM-PE-044",
     "title": "서울무료전시회12월",
-    "min": 10,
+    "min": 13,
     "lvl": "ok"
    }
   ],
@@ -1506,7 +1537,7 @@
   "today": "2026-12-21",
   "done_today": 4,
   "published_today": 4,
-  "boss_wait": 1,
+  "boss_wait": 3,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1522,7 +1553,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 0,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
@@ -1530,7 +1561,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 8,
+   "last_min": 10,
    "cur": "[이부장 접수 23:30] 이대리 23:29 수정 3건 반영 ",
    "lvl": "ok"
   },
@@ -1545,7 +1576,7 @@
    "who": "이대리",
    "state": "대기(보고 완료·다음 지시 기다림)",
    "jobs": 0,
-   "last_min": 8,
+   "last_min": 10,
    "cur": "[이부장 접수 23:30] 이대리 23:29 수정 3건 반영 ",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1566,7 +1597,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 1건"
+   "state": "결재 대기 3건"
   }
  ],
  "suppliers": [
@@ -1574,11 +1605,11 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "23:36",
-   "today": 10,
+   "at": "23:39",
+   "today": 11,
    "lvl": "ok",
    "order": null,
-   "note": "오늘 파일(drafts·previews)이 움직인 글 10편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
+   "note": "오늘 파일(drafts·previews)이 움직인 글 11편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
   },
   {
    "who": "루틴10(aroma 야간 글감)",
@@ -1592,7 +1623,7 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 4편 · 파일이 움직인 글 10편",
+   "made": "오늘 새 글 게시 4편 · 파일이 움직인 글 11편",
    "codes": [
     "AM-BO-036",
     "AM-BO-037",
@@ -1603,7 +1634,8 @@
     "AM-PE-044",
     "AM-SP-048",
     "AM-SP-049",
-    "AM-SP-050"
+    "AM-SP-050",
+    "AM-SP-051"
    ]
   }
  ],
@@ -1614,14 +1646,40 @@
    "what": "【권고】AM-PE-044 「서울 무료 전시회 12월, 8천원 서도호전이 0원 되는 시간은?」 승인 【근거】자동완성 「서울 무료 전시회 12월」·",
    "by": "이대리",
    "waited": ""
+  },
+  {
+   "kind": "aroma",
+   "id": "aroma-am-bo-038-approve-1221",
+   "what": "【권고】AM-BO-038 「크리스마스 특선영화 편성표, 25일 지상파에선 영화 몇 편?」 승인 【근거】자동완성 크리스마스 특선영화·KBS SBS",
+   "by": "이대리",
+   "waited": ""
+  },
+  {
+   "kind": "aroma",
+   "id": "aroma-am-dg-044-approve-1221",
+   "what": "【권고】AM-DG-044 「스포티파이 애플뮤직 가격 비교, 3개월 무료 12월 31일·1월 6일 마감」 승인 【근거】자동완성 애플뮤직 가격·스포",
+   "by": "이대리",
+   "waited": ""
   }
  ],
  "edits": [],
  "today_events": [
   {
+   "code": "AM-BO-038",
+   "stage": "proc",
+   "at": "2026-12-21 23:38:46",
+   "src": "파일 수정 시각"
+  },
+  {
    "code": "AM-DG-044",
    "stage": "proc",
-   "at": "2026-12-21 23:36:12",
+   "at": "2026-12-21 23:38:47",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-SP-051",
+   "stage": "proc",
+   "at": "2026-12-21 23:39:19",
    "src": "파일 수정 시각"
   },
   {
@@ -1631,33 +1689,15 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-PE-043",
-   "stage": "proc",
-   "at": "2026-12-21 04:33:34",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-BO-036",
+   "code": "AM-SP-049",
    "stage": "proc",
    "at": "2026-12-21 21:50:48",
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-BO-038",
+   "code": "AM-PE-043",
    "stage": "proc",
-   "at": "2026-12-21 23:34:32",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-SP-048",
-   "stage": "proc",
-   "at": "2026-12-21 21:50:47",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-SP-050",
-   "stage": "proc",
-   "at": "2026-12-21 04:12:00",
+   "at": "2026-12-21 04:33:34",
    "src": "파일 수정 시각"
   },
   {
@@ -1667,15 +1707,27 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-SP-049",
+   "code": "AM-BO-036",
    "stage": "proc",
    "at": "2026-12-21 21:50:48",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-SP-050",
+   "stage": "proc",
+   "at": "2026-12-21 04:12:00",
    "src": "파일 수정 시각"
   },
   {
    "code": "AM-PE-044",
    "stage": "proc",
    "at": "2026-12-21 23:28:07",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-SP-048",
+   "stage": "proc",
+   "at": "2026-12-21 21:50:47",
    "src": "파일 수정 시각"
   },
   {
@@ -1802,7 +1854,7 @@
     {
      "head": "IDAERI_WAKE",
      "lvl": "ok",
-     "chip": "2026-12-21 23:38:36",
+     "chip": "2026-12-21 23:41:06",
      "sub": "승인 → 이대리 깨움(모드가 30초마다 확인 · 사장님 승인·aroma2 챗 보고·이부장 전달·직접 지시·새 요청 · 보류·승인 아님은 제외) · 출처 .idaeri_wake.json last_run"
     },
     {
@@ -1844,8 +1896,8 @@
     {
      "head": "aromapv 자동 동기",
      "lvl": "ok",
-     "chip": "2026-12-21 23:36",
-     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 220개"
+     "chip": "2026-12-21 23:39",
+     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 221개"
     }
    ]
   },
