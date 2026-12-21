@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21 21:44:07",
+ "at": "2026-12-21 21:46:22",
  "errors": [],
  "rows": [],
  "old_inflight": [],
@@ -96,7 +96,7 @@
     }
    ],
    "title": "문무 결방 12월 26일, 신의 구슬 재방송 편성표는 그대로일까?",
-   "last_file_at": "2026-12-20 05:03",
+   "last_file_at": "2026-12-21 21:44",
    "stage": "published",
    "label": "게시됨",
    "detail": "2026-12-20"
@@ -483,10 +483,10 @@
   {
    "name": "aromapv 자동 동기",
    "node": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사)",
-   "last_at": "2026-12-21 21:39",
+   "last_at": "2026-12-21 21:44",
    "src": "webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다)",
    "today_n": null,
-   "note": "복사된 미리보기 214개",
+   "note": "복사된 미리보기 217개",
    "at_node": "boss"
   }
  ],
@@ -494,7 +494,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 2,
+  "last_min": 4,
   "cur": "사장님 12-21 채팅 「권고안대로 진행」(aroma-rule",
   "lvl": "ok"
  },
@@ -1466,7 +1466,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 2,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
@@ -1474,7 +1474,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "사장님 12-21 채팅 「권고안대로 진행」(aroma-rule",
    "lvl": "ok"
   },
@@ -1489,7 +1489,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "사장님 12-21 채팅 「권고안대로 진행」(aroma-rule",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1518,11 +1518,11 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "13:36",
-   "today": 4,
+   "at": "21:44",
+   "today": 7,
    "lvl": "ok",
    "order": null,
-   "note": "오늘 파일(drafts·previews)이 움직인 글 4편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
+   "note": "오늘 파일(drafts·previews)이 움직인 글 7편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
   },
   {
    "who": "루틴10(aroma 야간 글감)",
@@ -1536,11 +1536,14 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 4편 · 파일이 움직인 글 4편",
+   "made": "오늘 새 글 게시 4편 · 파일이 움직인 글 7편",
    "codes": [
+    "AM-BO-036",
     "AM-BO-037",
     "AM-DG-043",
     "AM-PE-043",
+    "AM-SP-048",
+    "AM-SP-049",
     "AM-SP-050"
    ]
   }
@@ -1549,15 +1552,9 @@
  "edits": [],
  "today_events": [
   {
-   "code": "AM-BO-037",
+   "code": "AM-SP-048",
    "stage": "proc",
-   "at": "2026-12-21 04:26:28",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-DG-043",
-   "stage": "proc",
-   "at": "2026-12-21 04:21:37",
+   "at": "2026-12-21 21:44:32",
    "src": "파일 수정 시각"
   },
   {
@@ -1570,6 +1567,30 @@
    "code": "AM-PE-043",
    "stage": "proc",
    "at": "2026-12-21 04:33:34",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-DG-043",
+   "stage": "proc",
+   "at": "2026-12-21 04:21:37",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-SP-049",
+   "stage": "proc",
+   "at": "2026-12-21 21:44:34",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-036",
+   "stage": "proc",
+   "at": "2026-12-21 21:44:33",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-037",
+   "stage": "proc",
+   "at": "2026-12-21 04:26:28",
    "src": "파일 수정 시각"
   },
   {
@@ -1720,8 +1741,8 @@
     {
      "head": "aromapv 자동 동기",
      "lvl": "ok",
-     "chip": "2026-12-21 21:39",
-     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 214개"
+     "chip": "2026-12-21 21:44",
+     "sub": "미리보기 → CP 자동 복사(이대리는 C:/lifeinfo 쓰기 권한이 없다 — towertick 이 틱마다 이대리 previews 의 aromapv_*.html 을 webapp/ 으로 복사) · 출처 webapp/aromapv_*.html 수정 시각(복사 이벤트는 기록되지 않는다) · 복사된 미리보기 217개"
     }
    ]
   },
