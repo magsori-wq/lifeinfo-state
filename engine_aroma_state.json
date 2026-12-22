@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 00:16:06",
+ "at": "2026-12-23 00:18:07",
  "errors": [],
  "rows": [
   {
@@ -504,7 +504,7 @@
    "node": "이대리 🙋·⏸·👤 → 이부장 즉시",
    "last_at": "2026-12-22 21:50:13",
    "src": "now_log(bid=aroma)",
-   "today_n": 1,
+   "today_n": 3,
    "note": "횟수는 전체 세션",
    "at_node": ""
   },
@@ -531,7 +531,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 14,
+  "last_min": 16,
   "cur": "[이부장 접수 00:00] 12-23 게시분 4편 결재 상정 ",
   "lvl": "ok"
  },
@@ -541,25 +541,25 @@
    {
     "code": "AM-BO-039",
     "title": "tvN1월첫방송",
-    "min": 18,
+    "min": 20,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-045",
     "title": "챗GPT유료가격",
-    "min": 18,
+    "min": 20,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-045",
     "title": "1월KSPO돔콘서트",
-    "min": 18,
+    "min": 20,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-052",
     "title": "UFC1월경기한국시간",
-    "min": 18,
+    "min": 20,
     "lvl": "ok"
    }
   ],
@@ -1532,7 +1532,7 @@
   "today": "2026-12-23",
   "done_today": 0,
   "published_today": 0,
-  "boss_wait": 2,
+  "boss_wait": 1,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1556,7 +1556,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 14,
+   "last_min": 16,
    "cur": "[이부장 접수 00:00] 12-23 게시분 4편 결재 상정 ",
    "lvl": "ok"
   },
@@ -1571,7 +1571,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 14,
+   "last_min": 16,
    "cur": "[이부장 접수 00:00] 12-23 게시분 4편 결재 상정 ",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1592,7 +1592,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 2건"
+   "state": "결재 대기 1건"
   }
  ],
  "suppliers": [
@@ -1627,13 +1627,6 @@
  "approvals": [
   {
    "kind": "aroma",
-   "id": "aroma-bo039-approve-1222",
-   "what": "【권고】AM-BO-039 「1월 드라마 신작 tvN 4일 은퇴요원+관리팀, 16일 의원님이 보우하사」 12-23 17:00 예약 게시(방송·OT",
-   "by": "이대리",
-   "waited": ""
-  },
-  {
-   "kind": "aroma",
    "id": "aroma-sp052-approve-1222",
    "what": "【권고】AM-SP-052 「UFC 경기일정 1월 한국시간, 24일만 tvN SPORTS 표기 없어」 12-23 21:00 예약 게시(스포츠, 검",
    "by": "이대리",
@@ -1662,6 +1655,12 @@
   },
   {
    "code": "aroma-pe045-approve-1222",
+   "stage": "boss",
+   "at": "2026-12-23 00:16:16",
+   "src": "결재 커밋 시각"
+  },
+  {
+   "code": "aroma-bo039-approve-1222",
    "stage": "boss",
    "at": "",
    "src": "watch done_at(날짜뿐)"
@@ -1731,7 +1730,7 @@
      "head": "ASIDE_ALERT",
      "lvl": "ok",
      "chip": "2026-12-22 21:50:13",
-     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 1회 · 횟수는 전체 세션"
+     "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 3회 · 횟수는 전체 세션"
     },
     {
      "head": "ROUTINE_DONE",
