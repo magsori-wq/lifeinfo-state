@@ -1,42 +1,42 @@
 {
- "at": "2026-12-23 00:23:59",
+ "at": "2026-12-23 00:26:22",
  "errors": [],
  "rows": [
   {
    "code": "AM-BO-039",
    "approvals": [],
-   "title": "tvN1월첫방송",
-   "last_file_at": "2026-12-22 23:58",
+   "title": "seg1",
+   "last_file_at": "2026-12-23 00:25",
    "stage": "draft",
    "label": "초안",
-   "detail": "1개 파일"
+   "detail": "4개 파일"
   },
   {
    "code": "AM-DG-045",
    "approvals": [],
-   "title": "챗GPT유료가격",
-   "last_file_at": "2026-12-22 23:58",
+   "title": "seg1",
+   "last_file_at": "2026-12-23 00:25",
    "stage": "draft",
    "label": "초안",
-   "detail": "1개 파일"
+   "detail": "3개 파일"
   },
   {
    "code": "AM-PE-045",
    "approvals": [],
    "title": "1월KSPO돔콘서트",
-   "last_file_at": "2026-12-22 23:58",
+   "last_file_at": "2026-12-23 00:25",
    "stage": "draft",
    "label": "초안",
-   "detail": "1개 파일"
+   "detail": "3개 파일"
   },
   {
    "code": "AM-SP-052",
    "approvals": [],
    "title": "UFC1월경기한국시간",
-   "last_file_at": "2026-12-22 23:58",
+   "last_file_at": "2026-12-23 00:25",
    "stage": "draft",
    "label": "초안",
-   "detail": "1개 파일"
+   "detail": "3개 파일"
   }
  ],
  "old_inflight": [],
@@ -496,13 +496,13 @@
    "last_at": "",
    "src": "tick owed(aroma 건)",
    "today_n": null,
-   "note": "aroma 건은 울린 적 없음 — 미처리 1건 · 가장 오래된 2분째 (15분 넘으면 경보) · 오늘 3회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)",
+   "note": "aroma 건은 울린 적 없음 — 미처리 1건 · 가장 오래된 4분째 (15분 넘으면 경보) · 오늘 3회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)",
    "at_node": ""
   },
   {
    "name": "ASIDE_ALERT",
    "node": "이대리 🙋·⏸·👤 → 이부장 즉시",
-   "last_at": "2026-12-23 00:21:36",
+   "last_at": "2026-12-23 00:26:17",
    "src": "now_log(bid=aroma)",
    "today_n": 4,
    "note": "횟수는 전체 세션",
@@ -531,7 +531,7 @@
   "who": "이대리",
   "state": "⏸ 대기(남의 차례)",
   "jobs": 0,
-  "last_min": 2,
+  "last_min": 4,
   "cur": "⏸ sp048 순위 갱신(승인 6c9599181) 게시 지연:",
   "lvl": "ok"
  },
@@ -540,26 +540,26 @@
   "draft": [
    {
     "code": "AM-BO-039",
-    "title": "tvN1월첫방송",
-    "min": 25,
+    "title": "seg1",
+    "min": 1,
     "lvl": "ok"
    },
    {
     "code": "AM-DG-045",
-    "title": "챗GPT유료가격",
-    "min": 25,
+    "title": "seg1",
+    "min": 1,
     "lvl": "ok"
    },
    {
     "code": "AM-PE-045",
     "title": "1월KSPO돔콘서트",
-    "min": 25,
+    "min": 1,
     "lvl": "ok"
    },
    {
     "code": "AM-SP-052",
     "title": "UFC1월경기한국시간",
-    "min": 25,
+    "min": 1,
     "lvl": "ok"
    }
   ],
@@ -1532,7 +1532,7 @@
   "today": "2026-12-23",
   "done_today": 0,
   "published_today": 0,
-  "boss_wait": 0,
+  "boss_wait": 1,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1548,7 +1548,7 @@
   "state": "미확인(aroma 발행챗 상태는 이 방이 읽는 길이 없다)"
  },
  "tower": {
-  "age_min": 0,
+  "age_min": 1,
   "lvl": "ok"
  },
  "units": [
@@ -1556,7 +1556,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "⏸ sp048 순위 갱신(승인 6c9599181) 게시 지연:",
    "lvl": "ok"
   },
@@ -1571,7 +1571,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 2,
+   "last_min": 4,
    "cur": "⏸ sp048 순위 갱신(승인 6c9599181) 게시 지연:",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1592,7 +1592,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "대기"
+   "state": "결재 대기 1건"
   }
  ],
  "suppliers": [
@@ -1600,11 +1600,11 @@
    "who": "이대리(자기점검·CA 검색어·일정 박스)",
    "kind": "글감",
    "ran": true,
-   "at": "00:15",
-   "today": 1,
+   "at": "00:25",
+   "today": 5,
    "lvl": "ok",
    "order": null,
-   "note": "오늘 파일(drafts·previews)이 움직인 글 1편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
+   "note": "오늘 파일(drafts·previews)이 움직인 글 5편 — 글감 제안 기록은 따로 읽는 길이 없다(미확인)"
   },
   {
    "who": "루틴10(aroma 야간 글감)",
@@ -1618,19 +1618,55 @@
  "producers": [
   {
    "who": "이대리",
-   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 1편",
+   "made": "오늘 새 글 게시 0편 · 파일이 움직인 글 5편",
    "codes": [
-    "AM-SP-048"
+    "AM-BO-039",
+    "AM-DG-045",
+    "AM-PE-045",
+    "AM-SP-048",
+    "AM-SP-052"
    ]
   }
  ],
- "approvals": [],
+ "approvals": [
+  {
+   "kind": "aroma",
+   "id": "aroma-direct-publish-1223",
+   "what": "【권고】발행 챗(aroma2)이 브라우저 탭을 못 여는 동안, 오늘(12-23) 승인된 5건(PE-045 08시·DG-045 12시·BO-039",
+   "by": "이대리",
+   "waited": ""
+  }
+ ],
  "edits": [],
  "today_events": [
+  {
+   "code": "AM-DG-045",
+   "stage": "proc",
+   "at": "2026-12-23 00:25:23",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-SP-052",
+   "stage": "proc",
+   "at": "2026-12-23 00:25:31",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-BO-039",
+   "stage": "proc",
+   "at": "2026-12-23 00:25:15",
+   "src": "파일 수정 시각"
+  },
   {
    "code": "AM-SP-048",
    "stage": "proc",
    "at": "2026-12-23 00:15:11",
+   "src": "파일 수정 시각"
+  },
+  {
+   "code": "AM-PE-045",
+   "stage": "proc",
+   "at": "2026-12-23 00:25:19",
    "src": "파일 수정 시각"
   },
   {
@@ -1722,12 +1758,12 @@
      "head": "TOWER_OWED",
      "lvl": "ok",
      "chip": "시각 기록 없음",
-     "sub": "이대리 🙋·⏸ → 이부장(15분 안에 처리 기록이 없으면 · 같은 건 30분 간격 재알림) · 출처 tick owed(aroma 건) · aroma 건은 울린 적 없음 — 미처리 1건 · 가장 오래된 2분째 (15분 넘으면 경보) · 오늘 3회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)"
+     "sub": "이대리 🙋·⏸ → 이부장(15분 안에 처리 기록이 없으면 · 같은 건 30분 간격 재알림) · 출처 tick owed(aroma 건) · aroma 건은 울린 적 없음 — 미처리 1건 · 가장 오래된 4분째 (15분 넘으면 경보) · 오늘 3회는 전체 세션 합계(aroma 몫은 따로 저장되지 않음)"
     },
     {
      "head": "ASIDE_ALERT",
      "lvl": "ok",
-     "chip": "2026-12-23 00:21:36",
+     "chip": "2026-12-23 00:26:17",
      "sub": "이대리 🙋·⏸·👤 → 이부장 즉시 · 출처 now_log(bid=aroma) · 오늘 4회 · 횟수는 전체 세션"
     },
     {
