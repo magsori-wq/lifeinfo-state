@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22 13:53:53",
+ "at": "2026-12-22 13:56:38",
  "nodes": {
   "draft": [],
   "v0": [],
@@ -7,7 +7,7 @@
    {
     "code": "H1-60",
     "title": "흑백요리사 시즌3 1월 5일 공개 — 이번엔 식당 4인",
-    "min": 42,
+    "min": 45,
     "lvl": "amber"
    }
   ],
@@ -380,7 +380,7 @@
   {
    "p": 1,
    "what": "사장님 결재 대기 H1-60 흑백요리사 시즌3 1월 5일 공개 — 이번엔 식당 4인",
-   "min": 42,
+   "min": 45,
    "owner": "사장님"
   },
   {
@@ -640,7 +640,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 14,
-   "last_min": 5,
+   "last_min": 8,
    "cur": "✍️ C3-14 초안 — 비대면진료 12월 24일 본격 시행 ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -649,7 +649,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1535,
+   "last_min": 1537,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -685,7 +685,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 14,
-   "last_min": 5,
+   "last_min": 8,
    "cur": "✍️ C3-14 초안 — 비대면진료 12월 24일 본격 시행 ",
    "lvl": "ok"
   },
@@ -693,7 +693,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 17,
+   "last_min": 20,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -701,7 +701,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1535,
+   "last_min": 1537,
    "cur": "",
    "lvl": "ok"
   },
@@ -709,7 +709,7 @@
    "who": "이대리",
    "state": "대기",
    "jobs": 0,
-   "last_min": 100,
+   "last_min": 103,
    "cur": "[이부장 접수 12:13] DG-044 12:00 예약 발행 ",
    "lvl": "ok"
   },
@@ -1340,9 +1340,9 @@
     "live": null
    },
    "C3-14": {
-    "stage": "none",
-    "icon": "⬜",
-    "label": "미조사",
+    "stage": "no_fit",
+    "icon": "☑️",
+    "label": "붙일 것 없음",
     "links": 0,
     "attached": 0,
     "live": null
@@ -1414,12 +1414,12 @@
  "exec_error": "",
  "reflect": {
   "state": "stale",
-  "ok": 4,
-  "stale": 3,
+  "ok": 5,
+  "stale": 2,
   "bad": 0,
   "na": 0,
-  "at": "2026-12-22 13:47:40",
-  "age_min": 6
+  "at": "2026-12-22 13:56:42",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -1535,7 +1535,7 @@
  "fired": [
   {
    "day": "2026-12-22",
-   "total": 126,
+   "total": 127,
    "kinds": [
     [
      "RLOG_BLOCKED_STALE",
@@ -1543,7 +1543,7 @@
     ],
     [
      "COOP_STALE",
-     21
+     22
     ],
     [
      "CONFIRM_BACKLOG",
