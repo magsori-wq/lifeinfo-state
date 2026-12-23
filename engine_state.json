@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 13:38:22",
+ "at": "2026-12-23 13:40:21",
  "nodes": {
   "draft": [],
   "v0": [
@@ -840,7 +840,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 8,
-   "last_min": 38,
+   "last_min": 40,
    "cur": "🚀 H1-61 발행 — 2027 누구나 클래식 1월 7일 — ",
    "lvl": "amber",
    "role": "②처리·④발행 운전"
@@ -849,7 +849,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1086,
+   "last_min": 1088,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -896,7 +896,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 8,
-   "last_min": 38,
+   "last_min": 40,
    "cur": "🚀 H1-61 발행 — 2027 누구나 클래식 1월 7일 — ",
    "lvl": "amber"
   },
@@ -904,7 +904,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 14,
+   "last_min": 16,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -912,7 +912,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1086,
+   "last_min": 1088,
    "cur": "",
    "lvl": "ok"
   },
@@ -920,7 +920,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 1,
+   "last_min": 3,
    "cur": "PE045 문장 3곳(13:31)·영상(13:36) 반영·공개",
    "lvl": "ok"
   },
@@ -2009,7 +2009,7 @@
   "bad": 2,
   "na": 0,
   "at": "2026-12-23 13:27:14",
-  "age_min": 11
+  "age_min": 13
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2077,6 +2077,7 @@
   "NEW_BOSS_ITEM",
   "ORDER_UNREAD",
   "OTHER_WINDOW_SEC",
+  "PERM_CHAT_LINE",
   "PERM_REAPPROVE",
   "PERM_REAPPROVE_FAIL",
   "PHOTO_REUSE_CROSS",
