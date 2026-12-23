@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 13:13:51",
+ "at": "2026-12-23 13:16:42",
  "nodes": {
   "draft": [],
   "v0": [
@@ -518,7 +518,7 @@
   "direct": "2026-12-31"
  },
  "tower": {
-  "age_min": -1,
+  "age_min": 0,
   "lvl": "ok"
  },
  "index": {
@@ -772,8 +772,8 @@
    "who": "3.세션",
    "kind": "글감",
    "ran": true,
-   "at": "13:13",
-   "note": "13:2x C·E 1차 결과: ✅ C 후보 C1-31 「의료용 마약류 처방 전 DUR 확인 의무화 12월 24일 시행」 — 식",
+   "at": "13:14",
+   "note": "13:2x 남은 칸 A(새 소재 1건, 12:52 이부장)·D(13:02 이부장) 원문 발굴을 source 에이전트 2개로 병",
    "today": 7,
    "order": null,
    "lvl": "ok"
@@ -829,7 +829,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 14,
+   "last_min": 16,
    "cur": "🚀 H1-61 발행 — 2027 누구나 클래식 1월 7일 — ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -838,7 +838,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1061,
+   "last_min": 1064,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -885,7 +885,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 14,
+   "last_min": 16,
    "cur": "🚀 H1-61 발행 — 2027 누구나 클래식 1월 7일 — ",
    "lvl": "ok"
   },
@@ -893,7 +893,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 0,
+   "last_min": 1,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -901,16 +901,16 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1061,
+   "last_min": 1064,
    "cur": "",
    "lvl": "ok"
   },
   {
    "who": "이대리",
-   "state": "현장(진행)",
+   "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 6,
-   "cur": "BO039·SP052 사진 수정 카드 2장 상정. PE045 ",
+   "last_min": 1,
+   "cur": "⏸ PE045 수정 미반영: Aside 새 탭 열기 CDP t",
    "lvl": "ok"
   },
   {
@@ -1982,13 +1982,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "stale",
+  "state": "bad",
   "ok": 4,
-  "stale": 1,
-  "bad": 0,
-  "na": 2,
-  "at": "2026-12-23 04:04:00",
-  "age_min": 9
+  "stale": 2,
+  "bad": 1,
+  "na": 0,
+  "at": "2026-12-23 13:16:02",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2104,11 +2104,11 @@
  "fired": [
   {
    "day": "2026-12-23",
-   "total": 292,
+   "total": 294,
    "kinds": [
     [
      "ASIDE_ALERT",
-     49
+     50
     ],
     [
      "TOWER_OWED",
@@ -2120,7 +2120,7 @@
     ],
     [
      "REPORT_UNACKED",
-     25
+     26
     ],
     [
      "CONFIRM_BACKLOG",
