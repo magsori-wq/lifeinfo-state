@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 13:51:01",
+ "at": "2026-12-23 13:53:44",
  "nodes": {
   "draft": [],
   "v0": [
@@ -829,7 +829,7 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 8,
-   "last_min": 51,
+   "last_min": 53,
    "cur": "🚀 H1-61 발행 — 2027 누구나 클래식 1월 7일 — ",
    "lvl": "amber",
    "role": "②처리·④발행 운전"
@@ -838,7 +838,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1098,
+   "last_min": 1101,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -885,15 +885,15 @@
    "who": "이과장",
    "state": "지연·확인 필요",
    "jobs": 8,
-   "last_min": 51,
+   "last_min": 53,
    "cur": "🚀 H1-61 발행 — 2027 누구나 클래식 1월 7일 — ",
    "lvl": "amber"
   },
   {
    "who": "3.세션",
-   "state": "현장(진행)",
+   "state": "대기(상시 업무만)",
    "jobs": 1,
-   "last_min": 27,
+   "last_min": 30,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -901,7 +901,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1098,
+   "last_min": 1101,
    "cur": "",
    "lvl": "ok"
   },
@@ -909,7 +909,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 6,
+   "last_min": 8,
    "cur": "idaeri-1223-134411 회신. 사진 2건 결재 커밋",
    "lvl": "ok"
   },
@@ -1982,13 +1982,13 @@
  },
  "exec_error": "",
  "reflect": {
-  "state": "bad",
-  "ok": 4,
+  "state": "stale",
+  "ok": 5,
   "stale": 2,
-  "bad": 1,
+  "bad": 0,
   "na": 0,
-  "at": "2026-12-23 13:40:45",
-  "age_min": 10
+  "at": "2026-12-23 13:52:59",
+  "age_min": 0
  },
  "design_signals": [
   "ALERT_CLASS",
