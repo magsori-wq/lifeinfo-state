@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 12:08:37",
+ "at": "2026-12-23 12:10:39",
  "errors": [],
  "rows": [],
  "old_inflight": [],
@@ -466,7 +466,7 @@
   "who": "이대리",
   "state": "현장(진행)",
   "jobs": 0,
-  "last_min": 3,
+  "last_min": 5,
   "cur": "PE045·DG045·BO039 본문 사진 추가 수정 카드 3",
   "lvl": "ok"
  },
@@ -1462,7 +1462,7 @@
   "today": "2026-12-23",
   "done_today": 4,
   "published_today": 4,
-  "boss_wait": 1,
+  "boss_wait": 0,
   "incidents_by_code": {
    "0": 0,
    "1": 0,
@@ -1486,7 +1486,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "PE045·DG045·BO039 본문 사진 추가 수정 카드 3",
    "lvl": "ok"
   },
@@ -1501,7 +1501,7 @@
    "who": "이대리",
    "state": "현장(진행)",
    "jobs": 0,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "PE045·DG045·BO039 본문 사진 추가 수정 카드 3",
    "lvl": "ok",
    "role": "글감·초안·V0·게시 기록"
@@ -1522,7 +1522,7 @@
    "who": "사장님",
    "role": "③ CP 결재",
    "lvl": "ok",
-   "state": "결재 대기 1건"
+   "state": "대기"
   }
  ],
  "suppliers": [
@@ -1558,27 +1558,19 @@
    ]
   }
  ],
- "approvals": [
-  {
-   "kind": "aroma",
-   "id": "aroma-bo039photo-upd-1223",
-   "what": "【권고】AM-BO-039(tvN 1월 첫방송) 게시 글에 본문 사진 1장 추가 승인 【근거】Raimond Spekking CC BY-SA 4.0",
-   "by": "이대리",
-   "waited": ""
-  }
- ],
+ "approvals": [],
  "edits": [],
  "today_events": [
+  {
+   "code": "AM-DG-045",
+   "stage": "proc",
+   "at": "2026-12-23 00:25:23",
+   "src": "파일 수정 시각"
+  },
   {
    "code": "AM-PE-045",
    "stage": "proc",
    "at": "2026-12-23 00:25:19",
-   "src": "파일 수정 시각"
-  },
-  {
-   "code": "AM-SP-048",
-   "stage": "proc",
-   "at": "2026-12-23 00:15:11",
    "src": "파일 수정 시각"
   },
   {
@@ -1594,9 +1586,9 @@
    "src": "파일 수정 시각"
   },
   {
-   "code": "AM-DG-045",
+   "code": "AM-SP-048",
    "stage": "proc",
-   "at": "2026-12-23 00:25:23",
+   "at": "2026-12-23 00:15:11",
    "src": "파일 수정 시각"
   },
   {
@@ -1650,8 +1642,8 @@
   {
    "code": "aroma-dg045photo-upd-1223",
    "stage": "boss",
-   "at": "",
-   "src": "watch done_at(날짜뿐)"
+   "at": "2026-12-23 12:10:20",
+   "src": "결재 커밋 시각"
   },
   {
    "code": "AM-PE-045",
