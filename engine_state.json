@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 13:26:37",
+ "at": "2026-12-23 13:28:46",
  "nodes": {
   "draft": [],
   "v0": [
@@ -829,7 +829,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 26,
+   "last_min": 28,
    "cur": "🚀 H1-61 발행 — 2027 누구나 클래식 1월 7일 — ",
    "lvl": "ok",
    "role": "②처리·④발행 운전"
@@ -838,7 +838,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1074,
+   "last_min": 1076,
    "cur": "",
    "lvl": "ok",
    "role": "애드센스 정비"
@@ -885,7 +885,7 @@
    "who": "이과장",
    "state": "현장(진행)",
    "jobs": 8,
-   "last_min": 26,
+   "last_min": 28,
    "cur": "🚀 H1-61 발행 — 2027 누구나 클래식 1월 7일 — ",
    "lvl": "ok"
   },
@@ -893,7 +893,7 @@
    "who": "3.세션",
    "state": "현장(진행)",
    "jobs": 1,
-   "last_min": 3,
+   "last_min": 5,
    "cur": "⛽ 3. 글감 연료 공급 상시(재고 하한 미만 시)",
    "lvl": "ok"
   },
@@ -901,7 +901,7 @@
    "who": "4.세션",
    "state": "대기",
    "jobs": 0,
-   "last_min": 1074,
+   "last_min": 1076,
    "cur": "",
    "lvl": "ok"
   },
@@ -909,7 +909,7 @@
    "who": "이대리",
    "state": "⏸ 대기(남의 차례)",
    "jobs": 0,
-   "last_min": 10,
+   "last_min": 13,
    "cur": "⏸ PE045 수정 미반영: Aside 새 탭 열기 CDP t",
    "lvl": "ok"
   },
@@ -1983,12 +1983,12 @@
  "exec_error": "",
  "reflect": {
   "state": "bad",
-  "ok": 4,
+  "ok": 3,
   "stale": 2,
-  "bad": 1,
+  "bad": 2,
   "na": 0,
-  "at": "2026-12-23 13:16:02",
-  "age_min": 10
+  "at": "2026-12-23 13:27:14",
+  "age_min": 1
  },
  "design_signals": [
   "ALERT_CLASS",
@@ -2104,11 +2104,11 @@
  "fired": [
   {
    "day": "2026-12-23",
-   "total": 295,
+   "total": 299,
    "kinds": [
     [
      "ASIDE_ALERT",
-     50
+     52
     ],
     [
      "TOWER_OWED",
@@ -2120,7 +2120,7 @@
     ],
     [
      "REPORT_UNACKED",
-     26
+     27
     ],
     [
      "CONFIRM_BACKLOG",
@@ -2136,7 +2136,7 @@
     ],
     [
      "CHKMON_REPORT",
-     14
+     15
     ]
    ]
   },
